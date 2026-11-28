@@ -32,7 +32,7 @@ PRODUCTOS = [
     # archivo, recorte horizontal (0-1), alto en px, centro x, base y, giro (grados), etiqueta
     ("historias-dulces/scandal.png", (308 / 540, 1.0), 560, 285, 1430, 9, "Scandal"),
     ("historias-dulces/lavie.jpg", (0.0, 260 / 540), 560, 800, 1440, -9, "La Vie Est Belle"),
-    ("lanzamientos/ysl-libre-berry-crush-hd.png", (0.0, 1020 / 2200), 620, 545, 1290, 0, "Libre Berry Crush"),
+    ("black-friday-extendido/libre-edp.png", (0.0, 1.0), 620, 545, 1290, 0, "Libre EDP"),
 ]
 ORDEN_DIBUJO = [2, 0, 1]   # el del centro atrás, los inclinados adelante
 
@@ -178,7 +178,7 @@ def main(salida):
         topes[i] = producto(img, recortes[i], alto, cx, base, giro)
 
     # etiquetas (texto arriba, línea que baja hasta cerca del frasco)
-    etiqueta(img, "Libre Berry Crush", 560, 612, topes[2] + 18)
+    etiqueta(img, "Libre EDP", 560, 612, topes[2] + 18)
     etiqueta(img, "Scandal", 120, 790, topes[0] + 70)
     etiqueta(img, "La Vie Est Belle", 735, 775, topes[1] + 60)
 
