@@ -152,13 +152,15 @@ def encabezado(d, cx, chico, y=104):
 
 
 def nombre(d, cx, y, p):
-    f = fuente(40, "Bold")
+    base = fuente(40, "Bold")
+    f = base
     t = p["nombre"].upper()
     while ancho_txt(d, t, f, 4) > W * 0.44:
         f = fuente(f.size - 2, "Bold")
-    txt(d, cx, y, t, f, TEXTO, esp=4)
+    # si el nombre se achica, se baja para que apoye en la misma línea que el del otro lado
+    txt(d, cx, y + (base.getmetrics()[0] - f.getmetrics()[0]), t, f, TEXTO, esp=4)
     fm = fuente(24, "Medium")
-    txt(d, cx, y + alto_linea(f, 0.98), p["marca"].upper(), fm, GRIS, esp=24 * 0.14)
+    txt(d, cx, y + alto_linea(base, 0.98), p["marca"].upper(), fm, GRIS, esp=24 * 0.14)
 
 
 def flecha(img, cx, cy, r=34):

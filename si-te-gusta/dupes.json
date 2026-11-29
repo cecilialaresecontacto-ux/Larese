@@ -95,6 +95,18 @@
     "marca": "Club de Nuit · Armaf",
     "imagen": "armaf-cdn-maleka.png"
    }
+  },
+  {
+   "original": {
+    "nombre": "Coco Mademoiselle",
+    "marca": "L'Eau Privée · Chanel",
+    "imagen": "chanel-coco-mademoiselle.png"
+   },
+   "dupe": {
+    "nombre": "Club de Nuit",
+    "marca": "Woman · Armaf",
+    "imagen": "armaf-cdn-woman.png"
+   }
   }
  ]
 }
