@@ -1,4 +1,6 @@
 {"pares": [
   {"original": {"nombre": "Erba Gold", "marca": "Xerjoff", "imagen": "xerjoff-erba-gold.jpg"},
-   "dupe": {"nombre": "Afeef", "marca": "Lattafa", "imagen": "lattafa-afeef.jpg"}}
+   "dupe": {"nombre": "Afeef", "marca": "Lattafa", "imagen": "lattafa-afeef.jpg"}},
+  {"original": {"nombre": "Paradoxe", "marca": "Prada", "imagen": "prada-paradoxe.png"},
+   "dupe": {"nombre": "Paradox", "marca": "Rome", "imagen": "rome-paradox-recorte.png"}}
 ]}

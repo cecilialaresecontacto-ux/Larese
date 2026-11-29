@@ -41,7 +41,7 @@ COL = (W * 0.25, W * 0.75)       # centro de cada columna
 ARRIBA = 275                     # techo de los frascos
 HORIZONTE = 880                  # base común de los frascos
 ALTO_MAX = HORIZONTE - ARRIBA
-ANCHO_MAX = W * 0.40
+ANCHO_MAX = W * 0.36
 
 
 def frasco(img, prod, cx):
