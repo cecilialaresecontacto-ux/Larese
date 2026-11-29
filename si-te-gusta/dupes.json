@@ -59,6 +59,18 @@
     "marca": "Lattafa Pride",
     "imagen": "lattafa-tharwah-gold.png"
    }
+  },
+  {
+   "original": {
+    "nombre": "Million Gold",
+    "marca": "For Her · Rabanne",
+    "imagen": "rabanne-million-gold.png"
+   },
+   "dupe": {
+    "nombre": "Dalal",
+    "marca": "Lattafa",
+    "imagen": "lattafa-dalal.png"
+   }
   }
  ]
 }

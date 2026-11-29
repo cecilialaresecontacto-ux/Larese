@@ -255,7 +255,7 @@ def portada(spec):
     horizonte = 1030
     marca_agua(img, (y + horizonte) / 2 + 60)
     horizonte_suave(img, horizonte)
-    fila_frascos(img, dupes(spec), horizonte, 430, W - 110)
+    fila_frascos(img, dupes(spec), horizonte, 430, W - 50, gap=8)
     pildora(img, 1145, c.get("boton", "Deslizá"), tam=30, flecha_dcha=True)
     pie_linea(img)
     return img.convert("RGB")
@@ -277,7 +277,7 @@ def cierre(spec):
     horizonte = 900
     marca_agua(img, (y + horizonte) / 2 + 50)
     horizonte_suave(img, horizonte)
-    fila_frascos(img, dupes(spec), horizonte, 340, W - 200)
+    fila_frascos(img, dupes(spec), horizonte, 340, W - 110, gap=10)
 
     yb = pildora(img, 1060, c.get("boton", "Pedí el tuyo por WhatsApp"), tam=34)
     d = ImageDraw.Draw(img)
