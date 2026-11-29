@@ -71,6 +71,18 @@
     "marca": "Lattafa",
     "imagen": "lattafa-dalal.png"
    }
+  },
+  {
+   "original": {
+    "nombre": "Gorgeous Orchid",
+    "marca": "Flora · Gucci",
+    "imagen": "gucci-flora-gorgeous-orchid.png"
+   },
+   "dupe": {
+    "nombre": "Atheeri",
+    "marca": "Lattafa",
+    "imagen": "lattafa-atheeri.png"
+   }
   }
  ]
 }
