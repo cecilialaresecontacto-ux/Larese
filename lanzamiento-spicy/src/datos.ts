@@ -9,13 +9,18 @@ export const textos = {
   intro: "Nuevo en Larese",
   eyebrow: "Armaf Odyssey",
   titulo: "Llegó la\nSpicy Collection",
-  tarjetas: "Tres perfumes,\nun toque picante",
-  web: "Elegí el tuyo\nen la web",
-  frase1: "Comprá tus favoritos",
+  tarjetas: "Los tres,\nya disponibles",
+  pedido: "Así hacés\ntu pedido",
+  bolsa: "Agregá\na la bolsa",
+  datos: "Completá\ntus datos",
+  entrega: "Datos\nde entrega",
+  pago: "Envío\ny pago",
+  frase1: "Finalizá tu pedido",
   frase2: "con un solo",
   frase2Destacado: "clic",
   web_url: "lareseparfums.com.py",
   pie: "100% originales · Envíos a todo Paraguay",
+  contacto: "Te escribimos para\ncoordinar tu compra 🤍",
 };
 
 export const marca = {
@@ -26,8 +31,6 @@ export const marca = {
   isotipo: "marca/isotipo-negro.png",
 };
 
-// Tramos de la grabación de la compra (en segundos)
-export const tramos = {
-  grilla: { desde: 1.0, hasta: 5.0 },
-  ficha: { desde: 5.6, hasta: 11.0 },
-};
+// La grabación (public/compra.mp4) corre sincronizada con la voz: la voz empieza en el segundo
+// DESFASE_VOZ de la grabación, que es el segundo 0 del video.
+export const DESFASE_VOZ = 0.6;

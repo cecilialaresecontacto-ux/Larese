@@ -31,6 +31,23 @@ export const Final: React.FC = () => {
       <div style={{ fontFamily: poppins, fontWeight: 400, fontSize: 36, color: marca.gris, marginTop: 18, opacity: aparecer(frame, 30) }}>
         {textos.pie}
       </div>
+      <div
+        style={{
+          fontFamily: poppins,
+          fontWeight: 600,
+          fontSize: 46,
+          lineHeight: 1.2,
+          textAlign: "center",
+          color: marca.negro,
+          marginTop: 90,
+          width: 860,
+          whiteSpace: "pre-line",
+          opacity: aparecer(frame, 50),
+          translate: `0 ${interpolate(aparecer(frame, 50), [0, 1], [30, 0])}px`,
+        }}
+      >
+        {textos.contacto}
+      </div>
     </AbsoluteFill>
   );
 };

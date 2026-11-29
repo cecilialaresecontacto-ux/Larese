@@ -1,30 +1,37 @@
 import { Audio } from "@remotion/media";
 import { interpolate, Sequence, staticFile, useVideoConfig } from "remotion";
 
-// Momentos (en frames del video completo) en que suena cada efecto.
-// Las escenas empiezan en: intro 0 · celular 63 · tarjetas 201 · celular 339 · frase 457 · final 535
-const efectos: { archivo: string; frame: number; volumen: number }[] = [
-  { archivo: "pop", frame: 2, volumen: 0.5 },
-  { archivo: "whoosh", frame: 60, volumen: 0.55 },
-  { archivo: "pop", frame: 212, volumen: 0.45 },
-  { archivo: "pop", frame: 221, volumen: 0.45 },
-  { archivo: "pop", frame: 230, volumen: 0.45 },
-  { archivo: "whoosh", frame: 336, volumen: 0.55 },
-  { archivo: "clic", frame: 491, volumen: 0.7 },
-  { archivo: "campanita", frame: 539, volumen: 0.35 },
-];
+// La voz de la dueña va de principio a fin; la música queda bajita debajo y sube cuando termina de hablar.
+const FIN_VOZ = 645; // frame en que termina de hablar
+// La música arranca con las tarjetas de los tres perfumes, así su final cae justo al final del video
+const INICIO_MUSICA = 105;
 
-export const VOLUMEN_MUSICA = 0.6;
+// Momentos (en frames del video) en que suena cada efecto
+const efectos: { archivo: string; frame: number; volumen: number }[] = [
+  { archivo: "pop", frame: 2, volumen: 0.3 },
+  { archivo: "whoosh", frame: 34, volumen: 0.3 },
+  { archivo: "pop", frame: 103, volumen: 0.28 },
+  { archivo: "pop", frame: 112, volumen: 0.28 },
+  { archivo: "pop", frame: 121, volumen: 0.28 },
+  { archivo: "whoosh", frame: 184, volumen: 0.3 },
+  { archivo: "whoosh", frame: 342, volumen: 0.25 },
+  { archivo: "clic", frame: 488, volumen: 0.6 },
+  { archivo: "campanita", frame: 527, volumen: 0.25 },
+];
 
 export const Sonido: React.FC<{ duracion: number }> = ({ duracion }) => {
   const { fps } = useVideoConfig();
   return (
     <>
+      <Audio src={staticFile("sonidos/voz.wav")} volume={1} />
       <Audio
         src={staticFile("sonidos/musica.mp3")}
+        from={INICIO_MUSICA}
         volume={(f) =>
-          VOLUMEN_MUSICA *
-          interpolate(f, [0, 10, duracion - 20, duracion], [0, 1, 1, 0], { extrapolateLeft: "clamp", extrapolateRight: "clamp" })
+          interpolate(f + INICIO_MUSICA, [INICIO_MUSICA, INICIO_MUSICA + 10, FIN_VOZ - 10, FIN_VOZ + 10, duracion - 6, duracion], [0, 0.18, 0.18, 0.55, 0.55, 0], {
+            extrapolateLeft: "clamp",
+            extrapolateRight: "clamp",
+          })
         }
       />
       {efectos.map((e, i) => (

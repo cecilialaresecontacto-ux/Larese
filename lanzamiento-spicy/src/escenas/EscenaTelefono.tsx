@@ -5,14 +5,15 @@ import { marca } from "../datos";
 import { poppins } from "../fuentes";
 
 // Celular que entra girando en 3D, con texto arriba. lado = 1 entra desde la derecha, -1 desde la izquierda.
+// titulos: cada uno aparece en su frame (contado desde el inicio de la escena) y reemplaza al anterior
 export const EscenaTelefono: React.FC<{
   eyebrow?: string;
-  titulo: string;
+  titulos: { frame: number; texto: string }[];
   desde: number;
   hasta: number;
   velocidad?: number;
   lado?: 1 | -1;
-}> = ({ eyebrow, titulo, desde, hasta, velocidad = 1, lado = 1 }) => {
+}> = ({ eyebrow, titulos, desde, hasta, velocidad = 1, lado = 1 }) => {
   const frame = useCurrentFrame();
   const { fps } = useVideoConfig();
   const e = spring({ frame: frame - 4, fps, config: { damping: 16, mass: 1.1 } });
@@ -36,22 +37,32 @@ export const EscenaTelefono: React.FC<{
             {eyebrow}
           </div>
         ) : null}
-        <div
-          style={{
-            fontFamily: poppins,
-            fontWeight: 700,
-            fontSize: 88,
-            lineHeight: 1.05,
-            textAlign: "center",
-            color: marca.negro,
-            width: 900,
-            whiteSpace: "pre-line",
-            marginTop: 18,
-            opacity: aparecer(frame, 10),
-            translate: `0 ${interpolate(aparecer(frame, 10, 20), [0, 1], [40, 0])}px`,
-          }}
-        >
-          {titulo}
+        <div style={{ position: "relative", width: 900, height: 200, marginTop: 18 }}>
+          {titulos.map((t, i) => {
+            const fin = titulos[i + 1]?.frame ?? Infinity;
+            const entra = aparecer(frame, t.frame, 12);
+            const sale = fin === Infinity ? 0 : aparecer(frame, fin, 8);
+            return (
+              <div
+                key={t.texto}
+                style={{
+                  position: "absolute",
+                  inset: 0,
+                  fontFamily: poppins,
+                  fontWeight: 700,
+                  fontSize: 88,
+                  lineHeight: 1.05,
+                  textAlign: "center",
+                  color: marca.negro,
+                  whiteSpace: "pre-line",
+                  opacity: entra * (1 - sale),
+                  translate: `0 ${interpolate(entra, [0, 1], [40, 0]) - sale * 30}px`,
+                }}
+              >
+                {t.texto}
+              </div>
+            );
+          })}
         </div>
       </AbsoluteFill>
       <AbsoluteFill style={{ perspective: 2200, alignItems: "center", paddingTop: 455 }}>

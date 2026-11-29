@@ -6,8 +6,8 @@ import { playfair, poppins } from "../fuentes";
 export const Frase: React.FC = () => {
   const frame = useCurrentFrame();
   const { fps } = useVideoConfig();
-  const clic = spring({ frame: frame - 34, fps, config: { damping: 10 } });
-  const onda = interpolate(frame, [46, 70], [0, 1], { extrapolateLeft: "clamp", extrapolateRight: "clamp" });
+  const clic = spring({ frame: frame - 12, fps, config: { damping: 10 } });
+  const onda = interpolate(frame, [16, 40], [0, 1], { extrapolateLeft: "clamp", extrapolateRight: "clamp" });
   return (
     <AbsoluteFill style={{ backgroundColor: "white", justifyContent: "center", alignItems: "center" }}>
       <Brillo tam={820} intensidad={0.45} />
@@ -17,13 +17,13 @@ export const Frase: React.FC = () => {
           fontWeight: 600,
           fontSize: 84,
           color: marca.negro,
-          opacity: aparecer(frame, 2),
-          translate: `0 ${interpolate(aparecer(frame, 2, 20), [0, 1], [40, 0])}px`,
+          opacity: aparecer(frame, 0, 8),
+          translate: `0 ${interpolate(aparecer(frame, 0, 10), [0, 1], [40, 0])}px`,
         }}
       >
         {textos.frase1}
       </div>
-      <div style={{ display: "flex", alignItems: "baseline", gap: 26, marginTop: 10, opacity: aparecer(frame, 18) }}>
+      <div style={{ display: "flex", alignItems: "baseline", gap: 26, marginTop: 10, opacity: aparecer(frame, 6, 10) }}>
         <span style={{ fontFamily: poppins, fontWeight: 600, fontSize: 84, color: marca.negro }}>{textos.frase2}</span>
         <span style={{ position: "relative", display: "inline-block" }}>
           <span
