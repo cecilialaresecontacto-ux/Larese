@@ -64,21 +64,22 @@ def frasco(img, prod, cx):
     img.alpha_composite(p, (px, py))
 
 
-RALEWAY = os.path.join(AQUI, "..", "herramientas", "pieza-fondo-blanco", "assets", "fonts", "raleway", "Raleway.ttf")
+PLAYFAIR = os.path.join(AQUI, "..", "herramientas", "pieza-fondo-blanco", "assets", "fonts", "playfair",
+                        "PlayfairDisplay.ttf")
 
 
-def raleway(tam, peso):
-    """Raleway (fuente variable) en el peso pedido: Medium, SemiBold, Bold, ExtraBold..."""
-    f = ImageFont.truetype(RALEWAY, int(tam))
+def playfair(tam, peso):
+    """Playfair Display (fuente variable) en el peso pedido: Regular, Medium, SemiBold, Bold..."""
+    f = ImageFont.truetype(PLAYFAIR, int(tam))
     f.set_variation_by_name(peso)
     return f
 
 
-def encabezado(d, cx, chico, y=88):
-    f1 = raleway(46, "Medium")
+def encabezado(d, cx, chico, y=84):
+    f1 = playfair(50, "Regular")
     txt(d, cx, y, chico, f1, GRIS)
-    f2 = raleway(76, "Bold")
-    txt(d, cx, y + alto_linea(f1, 0.95), "ESTE", f2, TEXTO, esp=6)
+    f2 = playfair(80, "SemiBold")
+    txt(d, cx, y + alto_linea(f1, 0.88), "ESTE", f2, TEXTO, esp=3)
 
 
 def nombre(d, cx, y, p):
