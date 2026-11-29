@@ -38,7 +38,7 @@ PIE = "WhatsApp 0972 736 002  ·  Envíos a todo Paraguay"
 LINEA = (226, 226, 226)
 
 COL = (W * 0.25, W * 0.75)       # centro de cada columna
-ARRIBA = 300                     # techo de los frascos
+ARRIBA = 275                     # techo de los frascos
 HORIZONTE = 880                  # base común de los frascos
 ALTO_MAX = HORIZONTE - ARRIBA
 ANCHO_MAX = W * 0.40
@@ -67,8 +67,8 @@ def frasco(img, prod, cx):
 def encabezado(d, cx, chico, y=88):
     f1 = fuente(44, "Medium")
     txt(d, cx, y, chico, f1, GRIS)
-    f2 = fuente(104, "Bold")
-    txt(d, cx, y + alto_linea(f1, 0.95), "ESTE", f2, TEXTO, esp=8)
+    f2 = fuente(72, "Bold")
+    txt(d, cx, y + alto_linea(f1, 0.95), "ESTE", f2, TEXTO, esp=6)
 
 
 def nombre(d, cx, y, p):
