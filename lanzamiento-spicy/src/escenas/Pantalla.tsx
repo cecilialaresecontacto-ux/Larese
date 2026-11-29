@@ -19,8 +19,9 @@ const Titulos: React.FC<{ titulos: Titulo[]; hasta: number }> = ({ titulos, hast
       {titulos.map((t, i) => {
         if (!t.texto) return null;
         const fin = titulos[i + 1]?.frame ?? hasta;
-        const entra = aparecer(frame, t.frame, 10);
-        const sale = aparecer(frame, fin - 2, 8);
+        // el anterior sale en 6 frames y recién ahí entra el nuevo, para que no se encimen
+        const entra = aparecer(frame, t.frame + (i > 0 ? 4 : 0), 10);
+        const sale = aparecer(frame, fin - 2, 6);
         return (
           <div
             key={t.texto}

@@ -11,3 +11,6 @@ Config.setRspack(true);
 Config.setVideoImageFormat("jpeg");
 Config.setOverwriteOutput(true);
 Config.setDefaultPremountInSeconds(2);
+
+// Un cuadro por vez: con varios a la vez, algunas fotos no llegaban a dibujarse y el video parpadeaba
+Config.setConcurrency(1);
