@@ -5,6 +5,7 @@ para que diga que sigue hasta el 01/12. Borra los textos viejos (inpainting) y e
 los nuevos con la misma letra, inclinación y color.
 
 Uso: python3 cambiar_fecha.py original-19-al-30.png decants-hasta-01-12.png
+     python3 cambiar_fecha.py original-19-al-30.png decants-ultimo-dia.png ultimo-dia
 """
 import sys
 from pathlib import Path
@@ -53,7 +54,7 @@ def texto_girado(img, texto, fuente, color, centro, grados, espaciado=0):
     return base.convert("RGB")
 
 
-def main(entrada, salida):
+def main(entrada, salida, texto_ovalo="hasta 01/12", texto_linea="HASTA EL 01 DE DICIEMBRE", marcar_1=False):
     img = Image.open(entrada).convert("RGB")
 
     # 1) óvalo: "19 al 30" -> "hasta 01/12"
@@ -66,13 +67,13 @@ def main(entrada, salida):
     trazo = (xx >= 745) & (xx <= 815) & (yy <= 805) & (yy > 769 + 0.5 * (xx - 760))
     n[trazo] = o[trazo]
     img = Image.fromarray(n)
-    img = texto_girado(img, "hasta 01/12", ImageFont.truetype(str(POPPINS), 43), CREMA,
+    img = texto_girado(img, texto_ovalo, ImageFont.truetype(str(POPPINS), 43), CREMA,
                        (868, 760), 6.5)
 
     # 2) línea dorada: "DEL 19 AL 30 DE NOVIEMBRE" -> "HASTA EL 01 DE DICIEMBRE"
     img = borrar(img, [(182, 1258), (662, 1322), (656, 1365), (176, 1300)],
                  lambda a: (a[..., 0] > 75) & (a[..., 0] - a[..., 2] > 22), dilatar=3)
-    img = texto_girado(img, "HASTA EL 01 DE DICIEMBRE", ImageFont.truetype(str(JOST), 29), DORADO,
+    img = texto_girado(img, texto_linea, ImageFont.truetype(str(JOST), 29), DORADO,
                        (420, 1310), 7.96, espaciado=7)
 
     # 3) calendario: 29 -> 30 y 30 -> 1 (las líneas de la grilla quedan por encima)
@@ -83,7 +84,20 @@ def main(entrada, salida):
     img = borrar(img, [(830, 1502), (975, 1502), (975, 1600), (830, 1600)],
                  lambda a: a.sum(axis=2) < 600, dilatar=2)
     ImageDraw.Draw(img).text((902, 1550), "1", font=ImageFont.truetype(INTER, 118), fill=CAFE, anchor="mm")
+    if marcar_1:
+        circulo_a_mano(img, (901, 1554), 64, 72)
     img.save(salida)
+
+
+def circulo_a_mano(img, centro, rx, ry):
+    """Círculo con dos vueltas un poco corridas, como marcado con fibra (mismo estilo del óvalo)."""
+    d = ImageDraw.Draw(img)
+    cx, cy = centro
+    for k, (dx, dy, ex, ey) in enumerate([(0, 0, 0, 0), (5, -4, 8, 4)]):
+        t = np.linspace(0.15, 2 * np.pi + 0.5, 240)
+        r = 1 + 0.035 * np.sin(3 * t + k)
+        pts = [(cx + dx + (rx + ex) * r[i] * np.cos(t[i]), cy + dy + (ry + ey) * r[i] * np.sin(t[i])) for i in range(len(t))]
+        d.line(pts, fill=CAFE, width=5 - k, joint="curve")
 
 
 def rehacer_numero(img, original, caja, nuevo):
@@ -118,4 +132,7 @@ def rehacer_numero(img, original, caja, nuevo):
 
 
 if __name__ == "__main__":
-    main(sys.argv[1], sys.argv[2])
+    if len(sys.argv) > 3 and sys.argv[3] == "ultimo-dia":
+        main(sys.argv[1], sys.argv[2], "último día", "ÚLTIMO DÍA: MARTES 01/12", marcar_1=True)
+    else:
+        main(sys.argv[1], sys.argv[2])

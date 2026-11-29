@@ -55,7 +55,7 @@ def recortar_grupo(historia):
     for x0, y0, x1, y1 in [(370, 200, 720, 320),     # logo
                            (260, 1662, 830, 1920),    # píldora y pie
                            (60, 1520, 240, 1640),     # número 30
-                           (840, 1495, 975, 1605)]:   # número 1
+                           (825, 1464, 990, 1640)]:   # número 1 (y su círculo, si lo tiene)
         grueso[y0:y1, x0:x1] = 0
     # rellenar huecos (textos claros dentro de la tarjeta, recuadros de "5 ml", etiqueta del Chanel)
     relleno = grueso.copy()
