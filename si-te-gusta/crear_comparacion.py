@@ -24,7 +24,7 @@ import json
 import os
 import sys
 
-from PIL import Image, ImageDraw, ImageFilter
+from PIL import Image, ImageDraw, ImageFilter, ImageFont
 
 AQUI = os.path.dirname(os.path.abspath(__file__))
 sys.path.insert(0, os.path.join(AQUI, "..", "herramientas", "pieza-fondo-blanco", "scripts"))
@@ -64,10 +64,20 @@ def frasco(img, prod, cx):
     img.alpha_composite(p, (px, py))
 
 
+RALEWAY = os.path.join(AQUI, "..", "herramientas", "pieza-fondo-blanco", "assets", "fonts", "raleway", "Raleway.ttf")
+
+
+def raleway(tam, peso):
+    """Raleway (fuente variable) en el peso pedido: Medium, SemiBold, Bold, ExtraBold..."""
+    f = ImageFont.truetype(RALEWAY, int(tam))
+    f.set_variation_by_name(peso)
+    return f
+
+
 def encabezado(d, cx, chico, y=88):
-    f1 = fuente(44, "Medium")
+    f1 = raleway(46, "Medium")
     txt(d, cx, y, chico, f1, GRIS)
-    f2 = fuente(72, "Bold")
+    f2 = raleway(76, "Bold")
     txt(d, cx, y + alto_linea(f1, 0.95), "ESTE", f2, TEXTO, esp=6)
 
 
