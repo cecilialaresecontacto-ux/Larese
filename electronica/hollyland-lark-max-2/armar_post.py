@@ -1,8 +1,9 @@
 #!/usr/bin/env python3
 """
 Post de feed (1080x1350) del Hollyland Lark Max 2 a partir de la imagen que mandó la dueña:
-saca el texto de abajo ("LARK MAX 2 / Wireless Lavalier..."), pasa la imagen a 4:5 extendiendo
-el fondo negro a los costados y pone el logo larese STORE en blanco donde estaba el texto.
+saca el texto de abajo ("LARK MAX 2 / Wireless Lavalier...") y el logo de Hollyland de arriba,
+pasa la imagen a 4:5 extendiendo el fondo negro a los costados y pone el logo larese STORE
+en blanco arriba, donde estaba el de Hollyland.
 
 Uso: python3 armar_post.py original.webp lark-max-2-post.png
 """
@@ -25,10 +26,11 @@ def main(entrada, salida):
     im = im.crop((4, 4, im.width - 3, im.height - 5))          # sin el marco claro de la captura
     a = np.asarray(im).copy()
 
-    # 1) borrar el texto de abajo
+    # 1) borrar el texto de abajo y el logo de Hollyland de arriba
     mascara = np.zeros(a.shape[:2], np.uint8)
-    zona = a[1245:1440, 60:620].astype(int).sum(axis=2) > 90
-    mascara[1245:1440, 60:620][zona] = 255
+    for (x0, y0, x1, y1) in [(60, 1245, 620, 1440), (60, 55, 500, 185)]:
+        zona = a[y0:y1, x0:x1].astype(int).sum(axis=2) > 90
+        mascara[y0:y1, x0:x1][zona] = 255
     mascara = cv2.dilate(mascara, np.ones((3, 3), np.uint8), iterations=3)
     a = cv2.cvtColor(cv2.inpaint(cv2.cvtColor(a, cv2.COLOR_RGB2BGR), mascara, 9, cv2.INPAINT_TELEA),
                      cv2.COLOR_BGR2RGB)
@@ -58,13 +60,13 @@ def main(entrada, salida):
     lienzo[ys, x0:x0 + b.shape[1]] = lienzo[ys, x0:x0 + b.shape[1]] * (1 - al) + sub * al
     post = Image.fromarray(lienzo.clip(0, 255).astype(np.uint8)).convert("RGBA")
 
-    # 3) logo larese STORE en blanco, alineado a la izquierda como estaba el texto
+    # 3) logo larese STORE en blanco arriba, donde estaba el de Hollyland
     logo = Image.open(LOGO).convert("L")
     ancho = 360
     logo = logo.resize((ancho, round(logo.height * ancho / logo.width)), Image.LANCZOS)
     capa = Image.new("RGBA", logo.size, (255, 255, 255, 255))
     capa.putalpha(logo)
-    post.alpha_composite(capa, (x0 + round(79 * ESCALA), 1215))
+    post.alpha_composite(capa, (x0 + round(79 * ESCALA), 46))
     post.convert("RGB").save(salida)
 
 
