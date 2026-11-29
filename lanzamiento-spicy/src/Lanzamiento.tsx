@@ -5,6 +5,7 @@ import { Final } from "./escenas/Final";
 import { Frase } from "./escenas/Frase";
 import { Intro } from "./escenas/Intro";
 import { Tarjetas } from "./escenas/Tarjetas";
+import { Sonido } from "./Sonido";
 import { textos, tramos } from "./datos";
 import "./fuentes";
 
@@ -15,6 +16,8 @@ export const DURACION_TOTAL = Object.values(escenas).reduce((a, b) => a + b, 0) 
 const fundido = () => <TransitionSeries.Transition presentation={fade()} timing={linearTiming({ durationInFrames: T })} />;
 
 export const Lanzamiento: React.FC = () => (
+  <>
+  <Sonido duracion={DURACION_TOTAL} />
   <TransitionSeries>
     <TransitionSeries.Sequence name="Intro" durationInFrames={escenas.intro}>
       <Intro />
@@ -40,4 +43,5 @@ export const Lanzamiento: React.FC = () => (
       <Final />
     </TransitionSeries.Sequence>
   </TransitionSeries>
+  </>
 );

@@ -18,3 +18,5 @@ npx remotion render Lanzamiento out/lanzamiento-spicy.mp4     # exporta el MP4
 - **Tramos de la grabación que se ven en el celular:** `tramos` en `src/datos.ts`.
 - **Duración de cada escena:** `escenas` en `src/Lanzamiento.tsx`.
 - **Fotos de los perfumes:** `public/productos/`. Grabación: `public/compra.mp4`.
+- **Tamaño del celular y zoom a la pantalla:** `ancho` y `zoom` en `src/componentes/Telefono.tsx`.
+- **Sonido:** música en `public/sonidos/musica.mp3` (instrumental, generada para este video, libre de derechos). Efectos y momentos en `src/Sonido.tsx`; los efectos se regeneran con `python3 herramientas/crear_efectos.py`.

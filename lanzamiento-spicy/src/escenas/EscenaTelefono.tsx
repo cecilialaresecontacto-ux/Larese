@@ -19,8 +19,8 @@ export const EscenaTelefono: React.FC<{
   const flota = Math.sin(frame / 22);
   return (
     <AbsoluteFill style={{ backgroundColor: "white" }}>
-      <Brillo y={1130} tam={980} intensidad={0.5} />
-      <AbsoluteFill style={{ alignItems: "center", paddingTop: 150 }}>
+      <Brillo y={1120} tam={1150} intensidad={0.5} />
+      <AbsoluteFill style={{ alignItems: "center", paddingTop: 120 }}>
         {eyebrow ? (
           <div
             style={{
@@ -54,15 +54,15 @@ export const EscenaTelefono: React.FC<{
           {titulo}
         </div>
       </AbsoluteFill>
-      <AbsoluteFill style={{ perspective: 1800, alignItems: "center", paddingTop: 560 }}>
+      <AbsoluteFill style={{ perspective: 2200, alignItems: "center", paddingTop: 455 }}>
         <div
           style={{
             transformStyle: "preserve-3d",
             transform: [
               `translateY(${interpolate(e, [0, 1], [700, 0])}px)`,
-              `rotateY(${interpolate(e, [0, 1], [55 * lado, -7 * lado]) + flota * 3}deg)`,
-              `rotateX(${interpolate(e, [0, 1], [25, 7])}deg)`,
-              `rotateZ(${interpolate(e, [0, 1], [-18 * lado, -3 * lado])}deg)`,
+              `rotateY(${interpolate(e, [0, 1], [50 * lado, -5 * lado]) + flota * 2}deg)`,
+              `rotateX(${interpolate(e, [0, 1], [22, 4])}deg)`,
+              `rotateZ(${interpolate(e, [0, 1], [-16 * lado, -2 * lado])}deg)`,
             ].join(" "),
           }}
         >
