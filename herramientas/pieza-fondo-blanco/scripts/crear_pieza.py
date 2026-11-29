@@ -186,9 +186,14 @@ def cargar_producto(ruta):
     marcador = (1, 254, 3)
     base = im.convert("RGB")
     W, H = base.size
+    ref = np.median(borde, axis=0)
     for x, y in [(0, 0), (W - 1, 0), (0, H - 1), (W - 1, H - 1),
                  (W // 2, 0), (W // 2, H - 1), (0, H // 2), (W - 1, H // 2)]:
-        if base.getpixel((x, y)) != marcador:
+        px = base.getpixel((x, y))
+        # si el producto toca el borde, ese punto no es fondo: no se rellena desde ahí
+        if np.abs(np.array(px) - ref).sum() > 34:
+            continue
+        if px != marcador:
             ImageDraw.floodfill(base, (x, y), marcador, thresh=34)
     fondo_px = np.all(np.array(base) == marcador, axis=-1)
     alfa = Image.fromarray(np.where(fondo_px, 0, 255).astype("uint8"))
