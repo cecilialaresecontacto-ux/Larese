@@ -35,6 +35,18 @@
     "marca": "Lattafa",
     "imagen": "lattafa-eclaire.png"
    }
+  },
+  {
+   "original": {
+    "nombre": "Stellar Times",
+    "marca": "Louis Vuitton",
+    "imagen": "lv-stellar-times-recorte.png"
+   },
+   "dupe": {
+    "nombre": "Musamam",
+    "marca": "White Intense · Lattafa",
+    "imagen": "lattafa-musamam-white-intense.png"
+   }
   }
  ]
 }
