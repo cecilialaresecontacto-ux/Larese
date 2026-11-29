@@ -47,6 +47,18 @@
     "marca": "White Intense · Lattafa",
     "imagen": "lattafa-musamam-white-intense.png"
    }
+  },
+  {
+   "original": {
+    "nombre": "Libre Intense",
+    "marca": "Yves Saint Laurent",
+    "imagen": "ysl-libre.png"
+   },
+   "dupe": {
+    "nombre": "Tharwah Gold",
+    "marca": "Lattafa Pride",
+    "imagen": "lattafa-tharwah-gold.png"
+   }
   }
  ]
 }
