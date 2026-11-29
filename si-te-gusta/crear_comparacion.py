@@ -75,10 +75,10 @@ def playfair(tam, peso):
     return f
 
 
-def encabezado(d, cx, chico, y=84):
-    f1 = playfair(50, "Regular")
+def encabezado(d, cx, chico, y=104):
+    f1 = playfair(40, "Regular")
     txt(d, cx, y, chico, f1, GRIS)
-    f2 = playfair(80, "SemiBold")
+    f2 = playfair(62, "SemiBold")
     txt(d, cx, y + alto_linea(f1, 0.88), "ESTE", f2, TEXTO, esp=3)
 
 
