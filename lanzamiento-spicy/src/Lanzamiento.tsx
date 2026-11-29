@@ -1,9 +1,7 @@
 import { AbsoluteFill, interpolate, Sequence, useCurrentFrame } from "remotion";
-import { EscenaTelefono } from "./escenas/EscenaTelefono";
 import { Final } from "./escenas/Final";
-import { Frase } from "./escenas/Frase";
 import { Intro } from "./escenas/Intro";
-import { Tarjetas } from "./escenas/Tarjetas";
+import { Pantalla } from "./escenas/Pantalla";
 import { Sonido } from "./Sonido";
 import { DESFASE_VOZ, textos } from "./datos";
 import "./fuentes";
@@ -11,27 +9,25 @@ import "./fuentes";
 const FPS = 30;
 const SOLAPE = 8; // cada escena entra con un fundido de 8 frames sobre la anterior
 
-// Cuándo empieza cada escena (en frames), según lo que va diciendo la voz
-export const escenas = {
-  intro: 0, //        "Nuevo lanzamiento…"
-  telefono1: 36, //   "…de Odyssey Armaf"
-  tarjetas: 92, //    "ya tengo los tres disponibles"
-  telefono2: 186, //  "vamos a ver cómo podés realizar tu pedido, agregás a la bolsa…"
-  telefono3: 344, //  "…luego para la entrega, método de envío y de pago"
-  frase: 476, //      "finalizar pedido"
-  final: 524, //      "a mí me llega la notificación y yo me comunico con vos…"
-};
+// Frames del video (la voz arranca en el frame 0)
+export const INICIO_PANTALLA = 36; //  "…de Odyssey Armaf": entra el celular y se agranda
+export const INICIO_FINAL = 524; //    "a mí me llega la notificación y yo me comunico con vos…"
 export const DURACION_TOTAL = 690;
 
-const orden = Object.entries(escenas);
-const duracion = (nombre: keyof typeof escenas) => {
-  const i = orden.findIndex(([n]) => n === nombre);
-  const fin = i + 1 < orden.length ? orden[i + 1][1] + SOLAPE : DURACION_TOTAL;
-  return fin - escenas[nombre];
-};
+// Textos que aparecen sobre la grabación, en el frame del video en que los dice la voz
+const titulos = [
+  { frame: 60, texto: textos.titulo }, //    "nuevo lanzamiento de Odyssey Armaf"
+  { frame: 92, texto: textos.tarjetas }, //  "ya tengo los tres disponibles"
+  { frame: 186, texto: textos.pedido }, //   "vamos a ver cómo podés realizar tu pedido"
+  { frame: 222, texto: textos.bolsa }, //    "agregás a la bolsa"
+  { frame: 268, texto: textos.datos }, //    "colocás tus datos para la facturación"
+  { frame: 344, texto: textos.entrega }, //  "luego para la entrega"
+  { frame: 400, texto: textos.pago }, //     "método de envío y de pago"
+];
+const TARJETAS = { desde: 100, hasta: 186 };
+const CLIC = 476; //                          "finalizar pedido"
 
-// segundo de la grabación que corresponde al inicio de una escena (para que la imagen vaya con la voz)
-const grabacion = (frame: number) => frame / FPS + DESFASE_VOZ;
+const local = (f: number) => f - INICIO_PANTALLA;
 
 const Fundido: React.FC<{ children: React.ReactNode }> = ({ children }) => {
   const frame = useCurrentFrame();
@@ -45,58 +41,22 @@ const Fundido: React.FC<{ children: React.ReactNode }> = ({ children }) => {
 export const Lanzamiento: React.FC = () => (
   <AbsoluteFill style={{ backgroundColor: "white" }}>
     <Sonido duracion={DURACION_TOTAL} />
-    <Sequence name="Intro" from={escenas.intro} durationInFrames={duracion("intro")}>
+    <Sequence name="Intro" durationInFrames={INICIO_PANTALLA + SOLAPE}>
       <Intro />
     </Sequence>
-    <Sequence name="Celular: los tres en la web" from={escenas.telefono1} durationInFrames={duracion("telefono1")}>
+    <Sequence name="Celular → pantalla grande" from={INICIO_PANTALLA} durationInFrames={INICIO_FINAL + SOLAPE - INICIO_PANTALLA}>
       <Fundido>
-        <EscenaTelefono
-          eyebrow={textos.eyebrow}
-          titulos={[{ frame: 0, texto: textos.titulo }]}
-          desde={grabacion(escenas.telefono1)}
-          hasta={grabacion(escenas.tarjetas + SOLAPE)}
-          lado={1}
+        <Pantalla
+          desde={INICIO_PANTALLA / FPS + DESFASE_VOZ}
+          hasta={(INICIO_FINAL + SOLAPE) / FPS + DESFASE_VOZ}
+          duracion={INICIO_FINAL + SOLAPE - INICIO_PANTALLA}
+          titulos={[...titulos.map((t) => ({ frame: local(t.frame), texto: t.texto })), { frame: local(CLIC), texto: "" }]}
+          tarjetas={{ desde: local(TARJETAS.desde), hasta: local(TARJETAS.hasta) }}
+          clic={{ desde: local(CLIC), linea1: textos.frase1, linea2: textos.frase2, destacado: textos.frase2Destacado }}
         />
       </Fundido>
     </Sequence>
-    <Sequence name="Tarjetas" from={escenas.tarjetas} durationInFrames={duracion("tarjetas")}>
-      <Fundido>
-        <Tarjetas />
-      </Fundido>
-    </Sequence>
-    <Sequence name="Celular: agregar a la bolsa" from={escenas.telefono2} durationInFrames={duracion("telefono2")}>
-      <Fundido>
-        <EscenaTelefono
-          titulos={[
-            { frame: 0, texto: textos.pedido },
-            { frame: 36, texto: textos.bolsa },
-            { frame: 82, texto: textos.datos },
-          ]}
-          desde={grabacion(escenas.telefono2)}
-          hasta={grabacion(escenas.telefono3 + SOLAPE)}
-          lado={-1}
-        />
-      </Fundido>
-    </Sequence>
-    <Sequence name="Celular: entrega y pago" from={escenas.telefono3} durationInFrames={duracion("telefono3")}>
-      <Fundido>
-        <EscenaTelefono
-          titulos={[
-            { frame: 0, texto: textos.entrega },
-            { frame: 56, texto: textos.pago },
-          ]}
-          desde={grabacion(escenas.telefono3)}
-          hasta={grabacion(escenas.frase + SOLAPE)}
-          lado={1}
-        />
-      </Fundido>
-    </Sequence>
-    <Sequence name="Finalizá tu pedido" from={escenas.frase} durationInFrames={duracion("frase")}>
-      <Fundido>
-        <Frase />
-      </Fundido>
-    </Sequence>
-    <Sequence name="Final" from={escenas.final} durationInFrames={duracion("final")}>
+    <Sequence name="Final" from={INICIO_FINAL} durationInFrames={DURACION_TOTAL - INICIO_FINAL}>
       <Fundido>
         <Final />
       </Fundido>

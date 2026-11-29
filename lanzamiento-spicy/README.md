@@ -1,8 +1,9 @@
 # Lanzamiento Spicy Collection
 
 Video vertical (1080×1920, 23 s, 30 fps) para Reels y TikTok con los tres Armaf Odyssey
-(Bloody Hot!, Ring My Bell y Jalapeach-O). Estilo: brillo de color detrás, celular en 3D con la
-grabación de la compra en la web, tarjetas flotantes, texto animado y logo al final. Fondo blanco.
+(Bloody Hot!, Ring My Bell y Jalapeach-O). Estilo: brillo de color detrás, celular en 3D que se agranda hasta
+ocupar toda la pantalla con la grabación de la compra de corrido, textos y tarjetas encima, la voz de la dueña
+y logo al final. Fondo blanco.
 
 Hecho con [Remotion](https://www.remotion.dev).
 
@@ -15,8 +16,8 @@ npx remotion render Lanzamiento out/lanzamiento-spicy.mp4     # exporta el MP4
 ## Qué editar
 
 - **Textos, precios y colores:** `src/datos.ts`.
-- **Cuándo empieza cada escena (sincronizado con la voz):** `escenas` en `src/Lanzamiento.tsx`. La grabación del celular corre a la par de la voz (`DESFASE_VOZ` en `src/datos.ts`).
+- **Cuándo aparece cada texto, las tarjetas y el clic (sincronizado con la voz):** `src/Lanzamiento.tsx`. La grabación del celular corre a la par de la voz (`DESFASE_VOZ` en `src/datos.ts`).
 - **Fotos de los perfumes:** `public/productos/`. Grabación: `public/compra.mp4`.
-- **Tamaño del celular y zoom a la pantalla:** `ancho` y `zoom` en `src/componentes/Telefono.tsx`.
+- **Celular y pantalla grande:** `src/escenas/Pantalla.tsx` (`ESCALA_PANTALLA`) y `src/componentes/Telefono.tsx` (`zoom`).
 - **Voz:** `public/sonidos/voz.wav`, sacada de la grabación (limpia y con volumen normalizado). El tramo del pago de `public/compra.mp4` está desenfocado a propósito para que no se lean datos personales.
 - **Sonido:** música en `public/sonidos/musica.mp3` (instrumental, generada para este video, libre de derechos). Efectos y momentos en `src/Sonido.tsx`; los efectos se regeneran con `python3 herramientas/crear_efectos.py`.
