@@ -83,6 +83,18 @@
     "marca": "Lattafa",
     "imagen": "lattafa-atheeri.png"
    }
+  },
+  {
+   "original": {
+    "nombre": "Meliora",
+    "marca": "Parfums de Marly",
+    "imagen": "pdm-meliora.png"
+   },
+   "dupe": {
+    "nombre": "Maleka",
+    "marca": "Club de Nuit · Armaf",
+    "imagen": "armaf-cdn-maleka.png"
+   }
   }
  ]
 }
