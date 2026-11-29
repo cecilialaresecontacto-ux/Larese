@@ -6,6 +6,7 @@ Toma de la historia el logo, la tarjeta con los perfumes y la píldora de WhatsA
 los reacomoda en 4:5 sobre blanco y vuelve a dibujar la cuadrícula inclinada por detrás.
 
 Uso: python3 historia_a_post.py decants-hasta-01-12.png decants-hasta-01-12-post.png
+     python3 historia_a_post.py decants-ultimo-dia.png decants-ultimo-dia-post.png decants-ultimo-dia-frascos.png
 """
 import sys
 from pathlib import Path
@@ -20,7 +21,7 @@ LINEA = (50, 25, 24)
 TXT_ENVIOS = (132, 102, 102)
 
 
-def quitar_lineas_viejas(historia):
+def quitar_lineas_viejas(historia, proteger=None):
     """Borra los tramos rectos, finos y oscuros de la cuadrícula vieja (también los que pasan
     por las sombras de los frascos), sin tocar la etiqueta del Chanel ni la tarjeta."""
     rgb = np.asarray(historia)
@@ -31,6 +32,8 @@ def quitar_lineas_viejas(historia):
     fino[~claro] = 0
     fino[400:600, 40:230] = 0          # etiqueta del Coco Mademoiselle
     fino[1040:1230, 190:330] = 0       # recuadros de 5 ml y 10 ml
+    if proteger is not None:           # frascos agregados (el logo dorado del Libre parece una línea)
+        fino[np.asarray(proteger) > 0] = 0
     segs = cv2.HoughLinesP(fino, 1, np.pi / 360, threshold=30, minLineLength=18, maxLineGap=6)
     banda = np.zeros_like(fino)
     for x1, y1, x2, y2 in (segs.reshape(-1, 4) if segs is not None else []):
@@ -45,9 +48,9 @@ def quitar_lineas_viejas(historia):
     return Image.fromarray(cv2.cvtColor(out, cv2.COLOR_BGR2RGB))
 
 
-def recortar_grupo(historia):
+def recortar_grupo(historia, forzar=None):
     """Tarjeta + perfumes + decants, sin las líneas finas de la cuadrícula ni el logo/píldora/números."""
-    historia = quitar_lineas_viejas(historia)
+    historia = quitar_lineas_viejas(historia, forzar)
     a = np.asarray(historia).astype(int)
     no_blanco = (a.sum(axis=2) < 738).astype(np.uint8) * 255
     grueso = cv2.morphologyEx(no_blanco, cv2.MORPH_OPEN, np.ones((11, 11), np.uint8))
@@ -57,6 +60,8 @@ def recortar_grupo(historia):
                            (60, 1520, 240, 1640),     # número 30
                            (825, 1464, 990, 1640)]:   # número 1 (y su círculo, si lo tiene)
         grueso[y0:y1, x0:x1] = 0
+    if forzar is not None:                       # frascos agregados: su forma completa entra entera
+        grueso[np.asarray(forzar) > 0] = 255
     # rellenar huecos (textos claros dentro de la tarjeta, recuadros de "5 ml", etiqueta del Chanel)
     relleno = grueso.copy()
     borde = np.zeros((relleno.shape[0] + 2, relleno.shape[1] + 2), np.uint8)
@@ -92,12 +97,12 @@ def cuadricula():
     return img
 
 
-def main(entrada, salida):
+def main(entrada, salida, frascos=None):
     historia = Image.open(entrada).convert("RGB")
     post = cuadricula()
 
     logo = historia.crop((385, 228, 695, 298))
-    grupo = recortar_grupo(historia)
+    grupo = recortar_grupo(historia, Image.open(frascos).convert("L") if frascos else None)
     pildora = historia.crop((278, 1671, 803, 1754))
     m_pildora = Image.new("L", pildora.size, 0)
     ImageDraw.Draw(m_pildora).rounded_rectangle((0, 0, pildora.width - 1, pildora.height - 1),
@@ -132,4 +137,4 @@ def main(entrada, salida):
 
 
 if __name__ == "__main__":
-    main(sys.argv[1], sys.argv[2])
+    main(sys.argv[1], sys.argv[2], sys.argv[3] if len(sys.argv) > 3 else None)
