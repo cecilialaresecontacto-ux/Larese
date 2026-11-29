@@ -19,7 +19,8 @@ Spec (JSON):
     }
   ],
   "portada": {"etiqueta": "...", "titulo": ["línea 1", "línea 2"], "bajada": "...", "boton": "Deslizá"},
-  "cierre":  {"titulo": ["línea 1", "línea 2"], "bajada": "...", "boton": "Pedí el tuyo por WhatsApp"}
+  "cierre":  {"titulo": ["línea 1", "línea 2"], "bajada": "...", "boton": "Pedí el tuyo por WhatsApp"},
+  "destacados": ["Afeef", "Musamam"]   # opcional: dupes que van en fila en portada y cierre (si no, todos)
 }
 
 "portada" y "cierre" son opcionales (tienen textos por defecto). Salen siempre como primera
@@ -230,8 +231,14 @@ def slide(par):
 
 
 def dupes(spec):
+    """Los dupes que van en fila en portada y cierre: los de "destacados" (nombres de los dupes)
+    o, si no hay, todos."""
+    pares = spec["pares"]
+    if spec.get("destacados"):
+        por_nombre = {p["dupe"]["nombre"].lower(): p for p in pares}
+        pares = [por_nombre[n.lower()] for n in spec["destacados"]]
     out = []
-    for par in spec["pares"]:
+    for par in pares:
         prod, ok = cargar_producto(par["dupe"]["imagen"])
         if ok:
             out.append(prod)
@@ -257,7 +264,7 @@ def portada(spec):
     horizonte = 1030
     marca_agua(img, (y + horizonte) / 2 + 60)
     horizonte_suave(img, horizonte)
-    fila_frascos(img, dupes(spec), horizonte, 430, W - 50, gap=8)
+    fila_frascos(img, dupes(spec), horizonte, 430, W - 100, gap=12)
     pildora(img, 1145, c.get("boton", "Deslizá"), tam=30, flecha_dcha=True)
     pie_linea(img)
     return img.convert("RGB")

@@ -107,6 +107,25 @@
     "marca": "Woman · Armaf",
     "imagen": "armaf-cdn-woman.png"
    }
+  },
+  {
+   "original": {
+    "nombre": "Stricnina",
+    "marca": "V Canto",
+    "imagen": "vcanto-stricnina-recorte.png"
+   },
+   "dupe": {
+    "nombre": "Sakeena",
+    "marca": "Lattafa",
+    "imagen": "lattafa-sakeena.png"
+   }
   }
+ ],
+ "destacados": [
+  "Afeef",
+  "Paradox",
+  "Musamam",
+  "Maleka",
+  "Sakeena"
  ]
 }
