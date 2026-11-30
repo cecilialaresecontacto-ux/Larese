@@ -72,7 +72,31 @@ def portada(spec, foto, formato):
         "imagen": foto,
         "cta": spec.get("cta", "¡Pedí el tuyo!"),
     }
-    return cp.armar(s)
+    # el precio va en Poppins negrita (números parejos, como en el formato anterior),
+    # no en Playfair, que tiene números de distinta altura
+    previo = (cp.precio, cp.alto_precio)
+    cp.precio, cp.alto_precio = precio_parejo, alto_precio_parejo
+    try:
+        return cp.armar(s)
+    finally:
+        cp.precio, cp.alto_precio = previo
+
+
+def fuente_precio(tam):
+    return cp.ImageFont.truetype(os.path.join(cp.FUENTES, "Poppins-Bold.ttf"), int(tam * 0.9))
+
+
+def precio_parejo(img, cx, y, spec, tam):
+    actual = cp.guaranies(spec.get("precio"))
+    if actual:
+        f = fuente_precio(tam)
+        cp.txt(ImageDraw.Draw(img), cx, y, actual, f, cp.TEXTO)
+        y += cp.alto_linea(f, 1.05)
+    return y
+
+
+def alto_precio_parejo(spec, tam):
+    return cp.alto_linea(fuente_precio(tam), 1.05) if spec.get("precio") else 0
 
 
 def etiqueta_espaciada(d, x, y, texto, f, color, centrado=False):
