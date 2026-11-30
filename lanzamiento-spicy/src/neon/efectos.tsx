@@ -3,6 +3,9 @@ import { poppins } from "../fuentes";
 
 export const neon = { rosa: "#ff3fd4", violeta: "#a35bff", lima: "#c8ff2e", rojo: "#ff2e4d", naranja: "#ff8a1f" };
 
+// Estrellas: en grises (la dueña no quiere estrellas de colores)
+export const gris = { claro: "#e6e6e6", medio: "#b5b5b5", oscuro: "#8a8a8a" };
+
 export const brillo = (color: string, fuerza = 1) =>
   [`0 0 ${8 * fuerza}px #fff`, `0 0 ${22 * fuerza}px ${color}`, `0 0 ${46 * fuerza}px ${color}`, `0 0 ${90 * fuerza}px ${color}`].join(", ");
 
@@ -37,7 +40,7 @@ export const Estallido: React.FC<{ color: string; x: number; y: number; tam: num
         height: tam,
         scale: String(e),
         rotate: `${giro + interpolate(frame - desde, [0, 60], [-40, 15])}deg`,
-        filter: `drop-shadow(0 0 18px ${color})`,
+        filter: "drop-shadow(0 6px 16px rgba(0,0,0,0.35))",
       }}
     >
       <polygon points={puntos.join(" ")} fill={color} />

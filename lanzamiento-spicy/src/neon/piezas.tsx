@@ -2,7 +2,7 @@ import { Video } from "@remotion/media";
 import { AbsoluteFill, Img, interpolate, spring, staticFile, useCurrentFrame, useVideoConfig } from "remotion";
 import { poppins } from "../fuentes";
 import { DESFASE_VOZ, marca } from "../datos";
-import { Estallido, Patron, neon } from "./efectos";
+import { Estallido, Patron, gris } from "./efectos";
 import { palabras } from "./subtitulos";
 
 // Letras: Poppins fina (300) y semigruesa (600), en blanco con sombra suave
@@ -17,7 +17,7 @@ const ajustar = (texto: string, tam: number) => {
 const ent = (frame: number, desde: number, dur = 8) =>
   interpolate(frame, [desde, desde + dur], [0, 1], { extrapolateLeft: "clamp", extrapolateRight: "clamp" });
 
-// Tu grabación de corrido, con zoom a la pantalla de la compu y un tono violeta-naranja como la referencia
+// Tu grabación de corrido, con zoom a la pantalla de la compu y sin tintes, para que se vea la pantalla
 export const Toma: React.FC<{ oscuro: number }> = ({ oscuro }) => {
   const { fps } = useVideoConfig();
   return (
@@ -28,9 +28,8 @@ export const Toma: React.FC<{ oscuro: number }> = ({ oscuro }) => {
         muted
         style={{ width: "100%", height: "100%", objectFit: "cover", scale: "1.3", transformOrigin: "50% 24%" }}
       />
-      <AbsoluteFill style={{ background: `linear-gradient(180deg, ${neon.violeta} 0%, #ff3fd4 45%, ${neon.naranja} 100%)`, mixBlendMode: "soft-light", opacity: 0.55 }} />
-      <AbsoluteFill style={{ background: "radial-gradient(ellipse at 50% 40%, rgba(0,0,0,0) 40%, rgba(10,0,20,0.75) 100%)" }} />
-      <AbsoluteFill style={{ backgroundColor: "#12051c", opacity: oscuro }} />
+      <AbsoluteFill style={{ background: "radial-gradient(ellipse at 50% 40%, rgba(0,0,0,0) 55%, rgba(0,0,0,0.35) 100%)" }} />
+      <AbsoluteFill style={{ backgroundColor: "#000", opacity: oscuro }} />
     </AbsoluteFill>
   );
 };
@@ -45,7 +44,7 @@ export const TituloGrande: React.FC<{
   y?: number;
   tam?: number;
   estallidos?: { color: string; x: number; y: number; tam: number; giro?: number }[];
-}> = ({ desde, hasta, chico, grande, color = neon.lima, y = 760, tam = 230, estallidos = [] }) => {
+}> = ({ desde, hasta, chico, grande, y = 760, tam = 230, estallidos = [] }) => {
   const frame = useCurrentFrame();
   const { fps } = useVideoConfig();
   if (frame < desde - 1 || frame > hasta + 6) return null;
@@ -157,8 +156,8 @@ export const Corte: React.FC<{
   return (
     <AbsoluteFill style={{ background: `radial-gradient(circle at 50% 45%, ${color} 0%, ${oscuro} 55%, #0d0412 100%)` }}>
       <Patron palabra="SPICY" opacidad={0.16} />
-      <Estallido color={neon.lima} x={190} y={430} tam={330} desde={desde + 1} />
-      <Estallido color={neon.rosa} x={900} y={1350} tam={280} desde={desde + 4} rayos={7} giro={20} />
+      <Estallido color={gris.claro} x={190} y={430} tam={330} desde={desde + 1} />
+      <Estallido color={gris.medio} x={900} y={1350} tam={280} desde={desde + 4} rayos={7} giro={20} />
       {/* nombre enorme detrás del frasco */}
       <AbsoluteFill style={{ alignItems: "center", top: 250 }}>
         <div
@@ -221,8 +220,8 @@ export const Cierre: React.FC<{ desde: number; frascos: string[] }> = ({ desde, 
   return (
     <AbsoluteFill style={{ background: "radial-gradient(circle at 50% 40%, #4a1170 0%, #1a0628 60%, #0d0412 100%)", opacity: ent(f, 0, 6) }}>
       <Patron palabra="SPICY" opacidad={0.14} />
-      <Estallido color={neon.lima} x={160} y={300} tam={260} desde={desde + 3} />
-      <Estallido color={neon.rojo} x={930} y={520} tam={220} desde={desde + 6} rayos={7} />
+      <Estallido color={gris.claro} x={160} y={300} tam={260} desde={desde + 3} />
+      <Estallido color={gris.medio} x={930} y={520} tam={220} desde={desde + 6} rayos={7} />
       <AbsoluteFill style={{ alignItems: "center", top: 300 }}>
         <div
           style={{

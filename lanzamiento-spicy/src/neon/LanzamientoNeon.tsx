@@ -1,7 +1,7 @@
 import { AbsoluteFill, interpolate, useCurrentFrame } from "remotion";
 import "../fuentes";
 import { Efecto, Sonido } from "../Sonido";
-import { Patron, neon } from "./efectos";
+import { Patron, gris } from "./efectos";
 import { Cierre, Corte, Subtitulos, Toma, TituloGrande } from "./piezas";
 
 // Video del lanzamiento con el estilo de edición que eligió la dueña (ver CLAUDE.md):
@@ -12,37 +12,37 @@ export const DURACION_NEON = 690;
 
 // [frame inicio, frame fin, renglón chico, palabra grande, tamaño]
 const titulos = [
-  { desde: 4, hasta: 66, chico: "nuevo lanzamiento", grande: "ODYSSEY", tam: 300, y: 640 },
-  { desde: 186, hasta: 222, chico: "así hacés", grande: "TU PEDIDO", tam: 230, y: 700 },
-  { desde: 228, hasta: 266, chico: "agregás", grande: "A LA BOLSA", tam: 220, y: 700 },
-  { desde: 272, hasta: 312, chico: "colocás", grande: "TUS DATOS", tam: 230, y: 700 },
-  { desde: 356, hasta: 398, chico: "luego, la", grande: "ENTREGA", tam: 260, y: 640 },
-  { desde: 404, hasta: 452, chico: "método de", grande: "ENVÍO\nY PAGO", tam: 220, y: 560 },
-  { desde: 470, hasta: 520, chico: "finalizá tu pedido", grande: "CLIC", tam: 420, y: 560 },
-  { desde: 526, hasta: 572, chico: "me llega la", grande: "NOTIFICACIÓN", tam: 165, y: 700 },
-  { desde: 578, hasta: 628, chico: "y yo me comunico", grande: "CONTIGO", tam: 270, y: 640 },
+  { desde: 4, hasta: 66, chico: "nuevo lanzamiento", grande: "ODYSSEY", tam: 300, y: 1180 },
+  { desde: 186, hasta: 222, chico: "así hacés", grande: "TU PEDIDO", tam: 230, y: 1240 },
+  { desde: 228, hasta: 266, chico: "agregás", grande: "A LA BOLSA", tam: 220, y: 1240 },
+  { desde: 272, hasta: 312, chico: "colocás", grande: "TUS DATOS", tam: 230, y: 1240 },
+  { desde: 356, hasta: 398, chico: "luego, la", grande: "ENTREGA", tam: 260, y: 1180 },
+  { desde: 404, hasta: 452, chico: "método de", grande: "ENVÍO\nY PAGO", tam: 220, y: 1100 },
+  { desde: 470, hasta: 520, chico: "finalizá tu pedido", grande: "CLIC", tam: 420, y: 1100 },
+  { desde: 526, hasta: 572, chico: "me llega la", grande: "NOTIFICACIÓN", tam: 165, y: 1240 },
+  { desde: 578, hasta: 628, chico: "y yo me comunico", grande: "CONTIGO", tam: 270, y: 1180 },
 ];
 
 const estallidos = [
   [
-    { color: neon.lima, x: 210, y: 560, tam: 320 },
-    { color: neon.rojo, x: 890, y: 1080, tam: 250, giro: 20 },
-    { color: neon.rosa, x: 150, y: 1220, tam: 190 },
+    { color: gris.claro, x: 210, y: 1080, tam: 320 },
+    { color: gris.oscuro, x: 890, y: 1600, tam: 250, giro: 20 },
+    { color: gris.medio, x: 150, y: 1740, tam: 190 },
   ],
-  [{ color: neon.rojo, x: 160, y: 640, tam: 240 }],
-  [{ color: neon.lima, x: 920, y: 640, tam: 260 }],
-  [{ color: neon.rosa, x: 170, y: 650, tam: 230 }],
-  [{ color: neon.naranja, x: 900, y: 620, tam: 250 }],
-  [{ color: neon.lima, x: 170, y: 560, tam: 240 }],
+  [{ color: gris.oscuro, x: 160, y: 1160, tam: 240 }],
+  [{ color: gris.claro, x: 920, y: 1160, tam: 260 }],
+  [{ color: gris.medio, x: 170, y: 1170, tam: 230 }],
+  [{ color: gris.oscuro, x: 900, y: 1140, tam: 250 }],
+  [{ color: gris.claro, x: 170, y: 1080, tam: 240 }],
   [
-    { color: neon.lima, x: 200, y: 600, tam: 380 },
-    { color: neon.rosa, x: 880, y: 1000, tam: 330, giro: 15 },
-    { color: neon.rojo, x: 540, y: 520, tam: 220 },
+    { color: gris.claro, x: 200, y: 1120, tam: 380 },
+    { color: gris.medio, x: 880, y: 1520, tam: 330, giro: 15 },
+    { color: gris.oscuro, x: 540, y: 1040, tam: 220 },
   ],
-  [{ color: neon.rosa, x: 900, y: 640, tam: 240 }],
+  [{ color: gris.medio, x: 900, y: 1160, tam: 240 }],
   [
-    { color: neon.lima, x: 180, y: 620, tam: 280 },
-    { color: neon.naranja, x: 900, y: 1040, tam: 220 },
+    { color: gris.claro, x: 180, y: 1140, tam: 280 },
+    { color: gris.oscuro, x: 900, y: 1560, tam: 220 },
   ],
 ];
 
@@ -75,15 +75,13 @@ export const LanzamientoNeon: React.FC = () => {
       interpolate(frame, [t.desde - 8, t.desde, t.hasta + 4, t.hasta + 12], [0, 1, 1, 0], { extrapolateLeft: "clamp", extrapolateRight: "clamp" }),
     ),
   );
-  const oscuro = frame < 70 ? 0.5 : 0.35 * tapa;
-  const patronPago = interpolate(frame, [345, 360, 455, 468], [0, 0.22, 0.22, 0], { extrapolateLeft: "clamp", extrapolateRight: "clamp" });
+  const oscuro = frame < 70 ? 0.25 : 0.12 * tapa;
   const patronInicio = interpolate(frame, [0, 8, 60, 70], [0, 0.3, 0.3, 0], { extrapolateLeft: "clamp", extrapolateRight: "clamp" });
   return (
     <AbsoluteFill style={{ backgroundColor: "#12051c" }}>
       <Sonido duracion={DURACION_NEON} efectos={efectos} />
       <Toma oscuro={oscuro} />
-      <Patron palabra="SPICY" opacidad={patronInicio * 0.5} />
-      <Patron palabra="PEDIDO" opacidad={patronPago * 0.6} />
+      <Patron palabra="SPICY" opacidad={patronInicio * 0.35} />
       <Subtitulos ocultar={[...titulos.map((t) => [t.desde - 8, t.hasta + 12] as [number, number]), ...cortes.map((c) => [c.desde, c.hasta] as [number, number])]} />
       {titulos.map((t, i) => (
         <TituloGrande key={t.grande} {...t} estallidos={estallidos[i]} />

@@ -23,11 +23,14 @@ La dueña eligió este estilo para editar sus videos. La referencia está en `re
   enorme debajo.
 - **Letras: siempre Poppins, fina (300) para lo chico y semigruesa (600) para lo grande, en blanco con sombra suave.**
   La dueña NO quiere letras de colores neón ni tipografías angostas (tipo Anton) ni cursivas.
-- **Figuras de colores que entran de golpe** detrás de la persona: estrellas y rayos en verde lima, rojo y rosa.
+- **Estrellas que entran de golpe** detrás de la persona, siempre en **grises** (claro, medio y oscuro). No de colores.
 - **Texto repetido** llenando el fondo (como "ReelsReelsReels"), en Poppins semigruesa blanca, transparente.
 - **Subtítulos palabra por palabra**, en Poppins: la palabra que se dice en semigruesa, el resto en fina.
 - **Cortes rápidos a tomas de detalle** cada 1 o 2 segundos (primer plano del frasco, del atomizador, de las manos,
   gotas de perfume), entre las partes en que habla.
-- **Ritmo alto** y colores cálidos (violeta, magenta, naranja).
+- **Ritmo alto.** Sin tintes de color sobre la toma: se tiene que ver bien lo que se graba.
+- **Si el video muestra la pantalla de la compu o el celular, tiene que verse:** nada de oscurecerla ni taparla.
+  Los títulos van abajo (zona del teclado) y no encima de la web. Solo se desenfocan los datos personales
+  (pago, nombre, dirección), lo justo para que no se lean.
 - El fondo blanco de arriba es para las piezas gráficas (posts, historias, carruseles, portadas). En los videos
   donde ella habla, el fondo es su propia toma.
