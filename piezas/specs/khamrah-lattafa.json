@@ -1,0 +1,13 @@
+{
+  "titulo": "Khamrah",
+  "marca": "Lattafa",
+  "tipo": "Eau de Parfum 100 ml",
+  "para": "Unisex",
+  "imagen": "../fotos/khamrah-lattafa.jpg",
+  "precio": 153600,
+  "notas": [
+    ["Salida", ["Canela", "Nuez moscada", "Bergamota"]],
+    ["Corazón", ["Dátiles", "Praliné", "Nardo"]],
+    ["Fondo", ["Vainilla", "Haba tonka", "Madera ambarada", "Mirra", "Benjuí"]]
+  ]
+}

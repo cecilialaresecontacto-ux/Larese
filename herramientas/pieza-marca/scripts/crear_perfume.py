@@ -126,7 +126,12 @@ def fuente_con_titulo_poppins(tam, peso=b"Bold"):
 
 
 def fuente_precio(tam):
-    return cp.ImageFont.truetype(os.path.join(cp.FUENTES, "Poppins-Light.ttf"), int(tam * 0.95))
+    return cp.ImageFont.truetype(os.path.join(cp.FUENTES, "Poppins-SemiBold.ttf"), int(tam * 0.9))
+
+
+def fuente_nota(tam):
+    """Notas (Rosa, Jazmín...) en Poppins fina."""
+    return cp.ImageFont.truetype(os.path.join(cp.FUENTES, "Poppins-Light.ttf"), int(tam * 0.88))
 
 
 def precio_fino(img, cx, y, spec, tam):
@@ -212,7 +217,7 @@ def _notas(spec, foto, formato, completa=False):
         n = len(grupos)
         ancho = (W - 80) / n
         for tam in range(46, 22, -1):
-            fl, fn = cp.fuente(min(fl_base, tam * 0.62), b"SemiBold"), cp.fuente(tam, b"Bold")
+            fl, fn = cp.fuente(min(fl_base, tam * 0.62), b"SemiBold"), fuente_nota(tam)
             if all(d.textlength(x, font=fn) <= ancho - 70 for _, ns in grupos for x in ns):
                 break
         alto_n = cp.alto_linea(fl, 1.4) + cp.alto_linea(fn, 1.08) * max(len(ns) for _, ns in grupos)
@@ -235,7 +240,7 @@ def _notas(spec, foto, formato, completa=False):
         # producto a la izquierda, notas a la derecha
         x0, x1 = 600, 1030
         for tam in range(44, 22, -1):
-            fl, fn = cp.fuente(min(fl_base, tam * 0.62), b"SemiBold"), cp.fuente(tam, b"Bold")
+            fl, fn = cp.fuente(min(fl_base, tam * 0.62), b"SemiBold"), fuente_nota(tam)
             sep = tam * 1.25
             if all(d.textlength(x, font=fn) <= x1 - x0 for _, ns in grupos for x in ns):
                 alto = sum(cp.alto_linea(fl, 1.35) + cp.alto_linea(fn, 1.05) * len(ns) for _, ns in grupos) \
