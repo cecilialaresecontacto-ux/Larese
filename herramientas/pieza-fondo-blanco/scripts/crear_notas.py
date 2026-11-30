@@ -2,8 +2,8 @@
 """
 Pieza de NOTAS OLFATIVAS de LARESE STORE (post 1080x1350, fondo blanco).
 
-Arriba: logo, "NOTAS OLFATIVAS", nombre del perfume y la marca (en letra serif,
-para que se distinga) seguida de los detalles. Foto del producto a la izquierda,
+Arriba: logo, "NOTAS OLFATIVAS", la marca grande en letra serif, el nombre del
+perfume y los detalles en gris. Foto del producto a la izquierda,
 notas de salida / corazón / fondo a la derecha, precio y pie.
 
 Uso:
@@ -38,31 +38,6 @@ def fuente_marca(tam):
     return ImageFont.truetype(os.path.join(FUENTES, "PlayfairDisplay-SemiBold.woff"), int(tam))
 
 
-def linea_marca(d, cx, y, marca, detalle):
-    """Marca en serif mayúscula + ' · detalle' en Poppins gris, todo centrado en una línea."""
-    for k in (1.0, 0.92, 0.85, 0.78, 0.7):
-        fm, fd = fuente_marca(34 * k), fuente(28 * k, "Medium")
-        esp_m, esp_d = 3.2 * k, 1.1 * k
-        tm = marca.upper()
-        td = ("  ·  " + detalle.upper()) if detalle else ""
-        wm = sum(d.textlength(c, font=fm) + esp_m for c in tm) - esp_m
-        wd = sum(d.textlength(c, font=fd) + esp_d for c in td) - esp_d if td else 0
-        if wm + wd <= W - 120:
-            break
-    x = cx - (wm + wd) / 2
-    am, _ = fm.getmetrics()
-    ad, _ = fd.getmetrics()
-    base = y + am  # alinear ambas fuentes por la línea de base
-    for c in tm:
-        d.text((x, base - am), c, font=fm, fill=TEXTO)
-        x += d.textlength(c, font=fm) + esp_m
-    x += esp_d - esp_m
-    for c in td:
-        d.text((x, base - ad), c, font=fd, fill=GRIS)
-        x += d.textlength(c, font=fd) + esp_d
-    return y + alto_linea(fm, 1.1)
-
-
 def cargar_foto(spec):
     foto = ImageOps.exif_transpose(Image.open(spec["imagen"])).convert("RGB")
     if spec.get("recorte"):
@@ -88,17 +63,30 @@ def armar(spec):
 
     logo = logo_mascara("texto", 210)
     img.alpha_composite(capa_color(logo, TEXTO), (int(cx - logo.width / 2), 56))
-    y = 56 + logo.height + 40
-    fe = fuente(30, "SemiBold")
-    txt(d, cx, y, "NOTAS OLFATIVAS", fe, GRIS, esp=1.8)
-    y += alto_linea(fe, 1.05)
-    ft, lt, _ = ajustar(d, spec["titulo"].upper(), 104, 60, W - 130, 2, "Bold")
+    y = 56 + logo.height + 34
+    fe = fuente(26, "SemiBold")
+    txt(d, cx, y, "NOTAS OLFATIVAS", fe, GRIS, esp=1.6)
+    y += alto_linea(fe, 1.0) + 4
+    # marca grande, en serif
+    marca = spec.get("marca", "").upper()
+    for tam in range(76, 40, -2):
+        fm = fuente_marca(tam)
+        esp_m = tam * 0.09
+        if sum(d.textlength(c, font=fm) + esp_m for c in marca) - esp_m <= W - 120:
+            break
+    txt(d, cx, y, marca, fm, TEXTO, esp=esp_m)
+    y += alto_linea(fm, 1.0)
+    # nombre del perfume
+    ft, lt, _ = ajustar(d, spec["titulo"].upper(), 80, 50, W - 130, 2, "Bold")
     for l in lt:
         txt(d, cx, y, l, ft, TEXTO)
         y += alto_linea(ft, 0.86)
-    y += 10
-    y = linea_marca(d, cx, y, spec.get("marca", ""), spec.get("detalle", ""))
-    top = y + 26
+    if spec.get("detalle"):
+        y += 8
+        fd = fuente(26, "Medium")
+        txt(d, cx, y, spec["detalle"].upper(), fd, GRIS, esp=1.1)
+        y += alto_linea(fd, 1.15)
+    top = y + 24
 
     pie_y = H - 60 - 24 * 2.1
     bottom = pie_y - 40
