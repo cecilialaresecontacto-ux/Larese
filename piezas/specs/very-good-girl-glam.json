@@ -1,0 +1,13 @@
+{
+  "titulo": "Very Good Girl Glam",
+  "marca": "Carolina Herrera",
+  "tipo": "Parfum 80 ml",
+  "para": "Para ella",
+  "imagen": "../fotos/very-good-girl-glam.jpg",
+  "precio": 479000,
+  "notas": [
+    ["Salida", ["Cereza negra", "Almendra amarga"]],
+    ["Corazón", ["Rosa", "Lirio"]],
+    ["Fondo", ["Vainilla bourbon", "Vetiver"]]
+  ]
+}
