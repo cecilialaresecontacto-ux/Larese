@@ -16,7 +16,7 @@ Todas las piezas para redes (posts, historias, carruseles, portadas) van con **f
 
 ## Estilo preferido para perfumes
 
-La dueña prefiere el estilo de marca (logo bordó, línea en cursiva, título y precio en Playfair, botón "¡Pedí el tuyo!" bordó), siempre con fondo blanco. Para un perfume con notas, armá un carrusel de 2 fotos (portada + notas):
+La dueña prefiere el estilo de marca (logo bordó, línea en cursiva, título en Poppins negrita y mayúsculas, precio en Poppins fina, notas en Playfair, botón "¡Pedí el tuyo!" bordó), siempre con fondo blanco. Para un perfume con notas, armá un carrusel de 2 fotos (portada + notas):
 
 ```bash
 python3 herramientas/pieza-marca/scripts/crear_perfume.py piezas/specs/<perfume>.json piezas/carruseles/<perfume>/            # post

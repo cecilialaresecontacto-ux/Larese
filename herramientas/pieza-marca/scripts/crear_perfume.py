@@ -66,27 +66,56 @@ def portada(spec, foto, formato):
         "formato": formato,
         "fondo": "blanco",
         "etiqueta": linea_cursiva(spec),
-        "titulo": spec["titulo"],
+        "titulo": spec["titulo"].upper(),
         "subtitulo": subtitulo(spec),
         "precio": spec.get("precio"),
         "imagen": foto,
         "cta": spec.get("cta", "¡Pedí el tuyo!"),
     }
-    # el precio va en Poppins negrita (números parejos, como en el formato anterior),
-    # no en Playfair, que tiene números de distinta altura
-    previo = (cp.precio, cp.alto_precio)
-    cp.precio, cp.alto_precio = precio_parejo, alto_precio_parejo
+    # como en el formato anterior: título en Poppins negrita y mayúsculas,
+    # precio en Poppins fina (números parejos)
+    previo = (cp.precio, cp.alto_precio, cp.fuente, cp.alto_linea)
+    cp.precio, cp.alto_precio = precio_fino, alto_precio_fino
+    cp.fuente, cp.alto_linea = fuente_con_titulo_poppins, alto_linea_titulo
     try:
         return cp.armar(s)
     finally:
-        cp.precio, cp.alto_precio = previo
+        cp.precio, cp.alto_precio, cp.fuente, cp.alto_linea = previo
+
+
+_fuente_marca = cp.fuente
+
+
+def fuente_titulo(tam):
+    # 0.8: Poppins en mayúsculas es más ancha que Playfair; así entra en una línea como antes
+    f = cp.ImageFont.truetype(os.path.join(cp.FUENTES, "Poppins-Bold.ttf"), int(tam * 0.8))
+    f.es_titulo = True
+    return f
+
+
+_alto_linea_marca = cp.alto_linea
+
+
+def alto_linea_titulo(f, k=1.0):
+    """Los renglones del título en Poppins van más juntos que los de Playfair."""
+    if getattr(f, "es_titulo", False) and k == 0.98:
+        k = 0.86
+    return _alto_linea_marca(f, k)
+
+
+def fuente_con_titulo_poppins(tam, peso=b"Bold"):
+    """Igual que la de la marca, pero "Bold" (títulos) en Poppins negrita en vez de Playfair."""
+    nombre = peso.decode() if isinstance(peso, bytes) else peso
+    if nombre in ("Bold", "ExtraBold"):
+        return fuente_titulo(tam)
+    return _fuente_marca(tam, peso)
 
 
 def fuente_precio(tam):
-    return cp.ImageFont.truetype(os.path.join(cp.FUENTES, "Poppins-Bold.ttf"), int(tam * 0.9))
+    return cp.ImageFont.truetype(os.path.join(cp.FUENTES, "Poppins-Light.ttf"), int(tam * 0.95))
 
 
-def precio_parejo(img, cx, y, spec, tam):
+def precio_fino(img, cx, y, spec, tam):
     actual = cp.guaranies(spec.get("precio"))
     if actual:
         f = fuente_precio(tam)
@@ -95,7 +124,7 @@ def precio_parejo(img, cx, y, spec, tam):
     return y
 
 
-def alto_precio_parejo(spec, tam):
+def alto_precio_fino(spec, tam):
     return cp.alto_linea(fuente_precio(tam), 1.05) if spec.get("precio") else 0
 
 
@@ -132,10 +161,14 @@ def _notas(spec, foto, formato):
     fe = cp.cursiva(M["eti"] * 1.7)
     cp.txt(d, cx, y, "Notas olfativas", fe, cp.GRIS)
     y += cp.alto_linea(fe, 0.95)
-    ft, lt, _ = cp.ajustar(d, spec["titulo"], M["tit"][0], M["tit"][1], W - 130, 2, b"Bold", 0.0)
+    cp.fuente = fuente_con_titulo_poppins  # título en Poppins negrita, como en la portada
+    try:
+        ft, lt, _ = cp.ajustar(d, spec["titulo"].upper(), M["tit"][0], M["tit"][1], W - 130, 2, b"Bold", 0.0)
+    finally:
+        cp.fuente = _fuente_marca
     for l in lt:
         cp.txt(d, cx, y, l, ft, cp.TEXTO)
-        y += cp.alto_linea(ft, 0.98)
+        y += alto_linea_titulo(ft, 0.98)
     fs = cp.fuente(M["sub"], b"Medium")
     y += 6
     cp.txt(d, cx, y, subtitulo(spec).upper(), fs, cp.GRIS, esp=M["sub"] * 0.04)
