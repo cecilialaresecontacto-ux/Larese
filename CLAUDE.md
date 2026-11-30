@@ -13,3 +13,14 @@ Todas las piezas para redes (posts, historias, carruseles, portadas) van con **f
 
   El spec es el mismo que el de la skill. Los campos `color` y `categoria` se ignoran, porque el fondo siempre es blanco.
 - Si armás una pieza a mano o con otra herramienta, también va con fondo blanco y textos oscuros.
+
+## Estilo preferido para perfumes
+
+La dueña prefiere el estilo de marca (logo bordó, línea en cursiva, título y precio en Playfair, botón "¡Pedí el tuyo!" bordó), siempre con fondo blanco. Para un perfume con notas, armá un carrusel de 2 fotos (portada + notas):
+
+```bash
+python3 herramientas/pieza-marca/scripts/crear_perfume.py piezas/specs/<perfume>.json piezas/carruseles/<perfume>/            # post
+python3 herramientas/pieza-marca/scripts/crear_perfume.py piezas/specs/<perfume>.json piezas/carruseles/<perfume>/ historia   # historia
+```
+
+Las fotos y los datos de cada perfume están en `piezas/fotos/` y `piezas/specs/`.

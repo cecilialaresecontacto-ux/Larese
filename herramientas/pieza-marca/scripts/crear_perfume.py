@@ -1,0 +1,204 @@
+#!/usr/bin/env python3
+"""
+Carrusel de un perfume de LARESE STORE, con fondo blanco y el estilo de marca
+(logo bordó, línea en cursiva, título en Playfair, botón y pie bordó):
+
+  1. portada: producto grande, precio y "¡Pedí el tuyo!" (crear_pieza.py)
+  2. notas: producto a la izquierda y notas de salida / corazón / fondo a la derecha
+     (en historia, las notas van en tres columnas debajo del producto)
+
+Uso:
+    python3 crear_perfume.py spec.json carpeta_salida/            # post 1080x1350
+    python3 crear_perfume.py spec.json carpeta_salida/ historia   # historia 1080x1920
+
+Genera <carpeta>/1-portada.png y <carpeta>/2-notas.png (o -historia.png).
+
+Spec (JSON):
+{
+  "titulo": "Paradoxe Intense",
+  "marca": "Prada",
+  "tipo": "Eau de Parfum",                 # va junto a la marca: "PRADA · EAU DE PARFUM"
+  "para": "Para ella",                     # "Para ella" | "Para él" | "Unisex"
+  "tester": false,                         # opcional: agrega "Tester" en la línea en cursiva
+  "precio": 768000,
+  "imagen": "foto.jpg",                    # ruta absoluta o relativa al spec
+  "recorte": [x0, y0, x1, y1],             # opcional: parte de la foto a usar
+  "notas": [["Salida", ["Neroli"]], ["Corazón", ["Jazmín", "Ámbar"]], ["Fondo", ["Musgo"]]]
+}
+"""
+import json
+import os
+import sys
+import tempfile
+
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+import crear_pieza as cp  # noqa: E402
+from crear_pieza import Image, ImageDraw, ImageOps  # noqa: E402
+
+BLANCO_PURO = (255, 255, 255)
+TAMANOS = {"post": (1080, 1350), "historia": (1080, 1920)}
+
+
+def preparar_foto(spec, carpeta_tmp):
+    """Recorta la parte pedida y la rodea de blanco, así el recorte del producto sale limpio."""
+    foto = ImageOps.exif_transpose(Image.open(spec["imagen"])).convert("RGB")
+    if spec.get("recorte"):
+        foto = foto.crop(tuple(spec["recorte"]))
+    m = max(40, int(max(foto.size) * 0.04))
+    lienzo = Image.new("RGB", (foto.width + 2 * m, foto.height + 2 * m), BLANCO_PURO)
+    lienzo.paste(foto, (m, m))
+    ruta = os.path.join(carpeta_tmp, "producto.png")
+    lienzo.save(ruta)
+    return ruta
+
+
+def linea_cursiva(spec):
+    partes = ["Tester" if spec.get("tester") else "Perfume", spec.get("para")]
+    return " · ".join(p for p in partes if p)
+
+
+def subtitulo(spec):
+    return " · ".join(p for p in (spec.get("marca"), spec.get("tipo")) if p)
+
+
+def portada(spec, foto, formato):
+    s = {
+        "formato": formato,
+        "fondo": "blanco",
+        "etiqueta": linea_cursiva(spec),
+        "titulo": spec["titulo"],
+        "subtitulo": subtitulo(spec),
+        "precio": spec.get("precio"),
+        "imagen": foto,
+        "cta": spec.get("cta", "¡Pedí el tuyo!"),
+    }
+    return cp.armar(s)
+
+
+def etiqueta_espaciada(d, x, y, texto, f, color, centrado=False):
+    t = texto.upper()
+    esp = f.size * 0.12
+    if centrado:
+        x -= (sum(d.textlength(c, font=f) + esp for c in t) - esp) / 2
+    for ch in t:
+        d.text((x, y), ch, font=f, fill=color)
+        x += d.textlength(ch, font=f) + esp
+
+
+def notas(spec, foto, formato):
+    previo = (cp.FONDO, cp.TEXTO, cp.GRIS)
+    cp.FONDO = BLANCO_PURO
+    try:
+        return _notas(spec, foto, formato)
+    finally:
+        cp.FONDO, cp.TEXTO, cp.GRIS = previo
+
+
+def _notas(spec, foto, formato):
+    W, H = TAMANOS[formato]
+    M = cp.MEDIDAS[formato]
+    img = cp.fondo(W, H, cp.FONDO)
+    d = ImageDraw.Draw(img)
+    cx = W / 2
+
+    # --- arriba: logo, "Notas olfativas" en cursiva, título y marca ---
+    logo = cp.logo_mascara("texto", M["logo_w"])
+    img.alpha_composite(cp.capa_color(logo, cp.BORDO), (int(cx - logo.width / 2), M["logo_y"]))
+    y = M["logo_y"] + logo.height + M["eti"] * 1.3
+    fe = cp.cursiva(M["eti"] * 1.7)
+    cp.txt(d, cx, y, "Notas olfativas", fe, cp.GRIS)
+    y += cp.alto_linea(fe, 0.95)
+    ft, lt, _ = cp.ajustar(d, spec["titulo"], M["tit"][0], M["tit"][1], W - 130, 2, b"Bold", 0.0)
+    for l in lt:
+        cp.txt(d, cx, y, l, ft, cp.TEXTO)
+        y += cp.alto_linea(ft, 0.98)
+    fs = cp.fuente(M["sub"], b"Medium")
+    y += 6
+    cp.txt(d, cx, y, subtitulo(spec).upper(), fs, cp.GRIS, esp=M["sub"] * 0.04)
+    y += cp.alto_linea(fs, 1.15)
+    top = y + 30
+
+    pie_y = H - M["pie_y"] - M["pie"] * 2.1
+    bottom = pie_y - M["pie"] * 1.6
+
+    prod, recortado = cp.cargar_producto(foto)
+    grupos = spec["notas"]
+    fl_base = 26 if formato == "post" else 30
+
+    if formato == "historia":
+        # notas en tres columnas abajo, producto grande arriba
+        n = len(grupos)
+        ancho = (W - 80) / n
+        for tam in range(46, 22, -1):
+            fl, fn = cp.fuente(min(fl_base, tam * 0.62), b"SemiBold"), cp.fuente(tam, b"Bold")
+            if all(d.textlength(x, font=fn) <= ancho - 70 for _, ns in grupos for x in ns):
+                break
+        alto_n = cp.alto_linea(fl, 1.4) + cp.alto_linea(fn, 1.08) * max(len(ns) for _, ns in grupos)
+        y_notas = bottom - alto_n - 20
+        caja = (W * 0.12, top, W * 0.88, y_notas - 60)
+        cp.marca_de_agua(img, (caja[1] + caja[3]) / 2)
+        cp.pegar_producto(img, prod, recortado, caja)
+        d = ImageDraw.Draw(img)
+        for i, (et, ns) in enumerate(grupos):
+            ccx = 40 + ancho * (i + 0.5)
+            etiqueta_espaciada(d, ccx, y_notas, et, fl, cp.GRIS, centrado=True)
+            yy = y_notas + cp.alto_linea(fl, 1.4)
+            for x in ns:
+                cp.txt(d, ccx, yy, x, fn, cp.TEXTO)
+                yy += cp.alto_linea(fn, 1.08)
+            if i:
+                lx = 40 + ancho * i
+                d.line((lx, y_notas + 8, lx, y_notas + alto_n - 8), fill=(225, 214, 214), width=2)
+    else:
+        # producto a la izquierda, notas a la derecha
+        x0, x1 = 600, 1030
+        for tam in range(44, 22, -1):
+            fl, fn = cp.fuente(min(fl_base, tam * 0.62), b"SemiBold"), cp.fuente(tam, b"Bold")
+            sep = tam * 1.25
+            if all(d.textlength(x, font=fn) <= x1 - x0 for _, ns in grupos for x in ns):
+                alto = sum(cp.alto_linea(fl, 1.35) + cp.alto_linea(fn, 1.05) * len(ns) for _, ns in grupos) \
+                    + (len(grupos) - 1) * sep
+                if alto <= bottom - top:
+                    break
+        caja = (50, top, 560, bottom)
+        cp.marca_de_agua(img, (top + bottom) / 2)
+        cp.pegar_producto(img, prod, recortado, caja)
+        d = ImageDraw.Draw(img)
+        yy = (top + bottom) / 2 - alto / 2
+        for i, (et, ns) in enumerate(grupos):
+            etiqueta_espaciada(d, x0, yy, et, fl, cp.GRIS)
+            yy += cp.alto_linea(fl, 1.35)
+            for x in ns:
+                d.text((x0, yy), x, font=fn, fill=cp.TEXTO)
+                yy += cp.alto_linea(fn, 1.05)
+            if i < len(grupos) - 1:
+                yy += sep * 0.42
+                d.line((x0, yy, x0 + 70, yy), fill=cp.BORDO, width=2)
+                yy += sep * 0.58
+
+    cp.pie(img, pie_y, M["pie"], cp.BORDO)
+    return img.convert("RGB")
+
+
+def main():
+    if len(sys.argv) not in (3, 4) or (len(sys.argv) == 4 and sys.argv[3] not in TAMANOS):
+        print(__doc__)
+        sys.exit(1)
+    formato = sys.argv[3] if len(sys.argv) == 4 else "post"
+    with open(sys.argv[1], encoding="utf-8") as fh:
+        spec = json.load(fh)
+    if not os.path.isabs(spec["imagen"]):
+        spec["imagen"] = os.path.join(os.path.dirname(os.path.abspath(sys.argv[1])), spec["imagen"])
+    carpeta = sys.argv[2]
+    os.makedirs(carpeta, exist_ok=True)
+    sufijo = "" if formato == "post" else "-historia"
+    with tempfile.TemporaryDirectory() as tmp:
+        foto = preparar_foto(spec, tmp)
+        for nombre, fn in (("1-portada", portada), ("2-notas", notas)):
+            ruta = os.path.join(carpeta, f"{nombre}{sufijo}.png")
+            fn(spec, foto, formato).save(ruta, "PNG")
+            print(ruta)
+
+
+if __name__ == "__main__":
+    main()
