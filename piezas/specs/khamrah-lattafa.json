@@ -6,8 +6,32 @@
   "imagen": "../fotos/khamrah-lattafa.jpg",
   "precio": 153600,
   "notas": [
-    ["Salida", ["Canela", "Nuez moscada", "Bergamota"]],
-    ["Corazón", ["Dátiles", "Praliné", "Nardo"]],
-    ["Fondo", ["Vainilla", "Haba tonka", "Madera ambarada", "Mirra", "Benjuí"]]
-  ]
+    [
+      "Salida",
+      [
+        "Canela",
+        "Nuez moscada",
+        "Bergamota"
+      ]
+    ],
+    [
+      "Corazón",
+      [
+        "Dátiles",
+        "Praliné",
+        "Nardo"
+      ]
+    ],
+    [
+      "Fondo",
+      [
+        "Vainilla",
+        "Haba tonka",
+        "Madera ambarada",
+        "Mirra",
+        "Benjuí"
+      ]
+    ]
+  ],
+  "fondo_notas": "../fondos-notas/khamrah-lattafa.png"
 }
