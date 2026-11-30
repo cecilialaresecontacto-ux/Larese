@@ -1,0 +1,31 @@
+{
+  "titulo": "Bade'e Al Oud Sublime",
+  "marca": "Lattafa",
+  "detalle": "Floral frutal",
+  "imagen": "../fotos/badee-al-oud-sublime.jpg",
+  "notas": [
+    [
+      "Salida",
+      [
+        "Manzana",
+        "Lichi",
+        "Rosa"
+      ]
+    ],
+    [
+      "Corazón",
+      [
+        "Ciruela",
+        "Jazmín"
+      ]
+    ],
+    [
+      "Fondo",
+      [
+        "Vainilla",
+        "Musgo",
+        "Pachulí"
+      ]
+    ]
+  ]
+}

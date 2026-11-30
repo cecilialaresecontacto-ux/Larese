@@ -1,0 +1,40 @@
+{
+  "titulo": "Euphoria",
+  "marca": "Calvin Klein",
+  "detalle": "EDP · Ámbar floral",
+  "imagen": "../fotos/euphoria-calvin-klein.jpg",
+  "recorte": [
+    540,
+    450,
+    960,
+    1570
+  ],
+  "precio": 312830,
+  "notas": [
+    [
+      "Salida",
+      [
+        "Granada",
+        "Caqui",
+        "Notas verdes"
+      ]
+    ],
+    [
+      "Corazón",
+      [
+        "Orquídea negra",
+        "Flor de loto",
+        "Champaca"
+      ]
+    ],
+    [
+      "Fondo",
+      [
+        "Madera de caoba",
+        "Ámbar",
+        "Violeta negra",
+        "Acorde cremoso"
+      ]
+    ]
+  ]
+}

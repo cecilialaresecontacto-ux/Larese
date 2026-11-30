@@ -1,0 +1,41 @@
+{
+  "titulo": "The One",
+  "marca": "Dolce & Gabbana",
+  "detalle": "EDP · Ámbar floral",
+  "imagen": "../fotos/the-one-dolce-gabbana.jpg",
+  "recorte": [
+    240,
+    555,
+    1270,
+    1580
+  ],
+  "precio": 290250,
+  "notas": [
+    [
+      "Salida",
+      [
+        "Bergamota",
+        "Mandarina",
+        "Lichi",
+        "Durazno blanco"
+      ]
+    ],
+    [
+      "Corazón",
+      [
+        "Azucena",
+        "Jazmín",
+        "Ciruela"
+      ]
+    ],
+    [
+      "Fondo",
+      [
+        "Vainilla",
+        "Vetiver",
+        "Ámbar",
+        "Almizcle"
+      ]
+    ]
+  ]
+}

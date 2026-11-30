@@ -1,0 +1,37 @@
+{
+  "titulo": "Urban Man Elixir",
+  "marca": "Armaf",
+  "detalle": "Club de Nuit · EDP 105 ml",
+  "imagen": "../fotos/urban-man-elixir.png",
+  "notas": [
+    [
+      "Salida",
+      [
+        "Bergamota",
+        "Pimienta rosa",
+        "Jazmín",
+        "Azahar"
+      ]
+    ],
+    [
+      "Corazón",
+      [
+        "Lavanda",
+        "Geranio",
+        "Elemí",
+        "Vetiver",
+        "Azafrán"
+      ]
+    ],
+    [
+      "Fondo",
+      [
+        "Ambroxan",
+        "Pachulí",
+        "Ámbar",
+        "Cedro",
+        "Ládano"
+      ]
+    ]
+  ]
+}

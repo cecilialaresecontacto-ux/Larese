@@ -1,0 +1,39 @@
+{
+  "titulo": "Pour Homme",
+  "marca": "Dolce & Gabbana",
+  "detalle": "Tester EDT · Fougère",
+  "imagen": "../fotos/the-one-for-men.jpg",
+  "recorte": [
+    742,
+    600,
+    1300,
+    1420
+  ],
+  "precio": 361200,
+  "notas": [
+    [
+      "Salida",
+      [
+        "Neroli",
+        "Mandarina",
+        "Bergamota"
+      ]
+    ],
+    [
+      "Corazón",
+      [
+        "Lavanda",
+        "Salvia",
+        "Pimienta"
+      ]
+    ],
+    [
+      "Fondo",
+      [
+        "Tabaco",
+        "Cedro",
+        "Haba tonka"
+      ]
+    ]
+  ]
+}

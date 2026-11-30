@@ -1,0 +1,33 @@
+{
+  "titulo": "Club de Nuit Maleka",
+  "marca": "Armaf",
+  "detalle": "EDP 105 ml · Floral gourmand",
+  "imagen": "../fotos/club-de-nuit-maleka.jpg",
+  "precio": 172800,
+  "notas": [
+    [
+      "Salida",
+      [
+        "Lichi",
+        "Bergamota",
+        "Pimienta rosa"
+      ]
+    ],
+    [
+      "Corazón",
+      [
+        "Iris",
+        "Geranio",
+        "Olíbano"
+      ]
+    ],
+    [
+      "Fondo",
+      [
+        "Praliné",
+        "Sándalo",
+        "Ambroxan"
+      ]
+    ]
+  ]
+}

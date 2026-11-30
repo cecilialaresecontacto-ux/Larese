@@ -1,0 +1,36 @@
+{
+  "titulo": "Pharaoh",
+  "marca": "Rayhaan",
+  "detalle": "Ámbar especiado",
+  "imagen": "../fotos/pharaoh-rayhaan.jpg",
+  "precio": 96000,
+  "notas": [
+    [
+      "Salida",
+      [
+        "Azafrán",
+        "Cardamomo",
+        "Aceite de cade",
+        "Notas licorosas"
+      ]
+    ],
+    [
+      "Corazón",
+      [
+        "Café tostado",
+        "Benjuí",
+        "Gamuza"
+      ]
+    ],
+    [
+      "Fondo",
+      [
+        "Madera de guayaco",
+        "Haba tonka",
+        "Ládano",
+        "Vainilla",
+        "Madera ambarada"
+      ]
+    ]
+  ]
+}

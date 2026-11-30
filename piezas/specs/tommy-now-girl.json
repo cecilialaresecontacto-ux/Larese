@@ -1,0 +1,36 @@
+{
+  "titulo": "Tommy Now Girl",
+  "marca": "Tommy Hilfiger",
+  "detalle": "Tester EDT 100 ml",
+  "imagen": "../fotos/tommy-hilfiger-tommy.jpg",
+  "recorte": [
+    745,
+    0,
+    1300,
+    2016
+  ],
+  "precio": 141800,
+  "notas": [
+    [
+      "Salida",
+      [
+        "Bergamota",
+        "Mandarina"
+      ]
+    ],
+    [
+      "Corazón",
+      [
+        "Magnolia",
+        "Menta"
+      ]
+    ],
+    [
+      "Fondo",
+      [
+        "Cashmeran",
+        "Almizcle"
+      ]
+    ]
+  ]
+}

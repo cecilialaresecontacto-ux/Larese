@@ -1,0 +1,31 @@
+{
+  "titulo": "Now White",
+  "marca": "Rave",
+  "detalle": "Cítrico fresco · Unisex",
+  "imagen": "../fotos/now-white-rave.jpg",
+  "precio": 103500,
+  "notas": [
+    [
+      "Salida",
+      [
+        "Pomelo",
+        "Bergamota"
+      ]
+    ],
+    [
+      "Corazón",
+      [
+        "Manzana verde",
+        "Pachulí"
+      ]
+    ],
+    [
+      "Fondo",
+      [
+        "Almizcle",
+        "Cashmeran",
+        "Ámbar"
+      ]
+    ]
+  ]
+}
