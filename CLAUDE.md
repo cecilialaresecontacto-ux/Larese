@@ -19,11 +19,13 @@ Todas las piezas para redes (posts, historias, carruseles, portadas) van con **f
 La dueña eligió este estilo para editar sus videos. La referencia está en `referencias/estilo-edicion-videos.jpg`
 (cuadros del "después" de una publicidad de edición de reels).
 
-- **Títulos grandes detrás de la persona** (recortada cuadro a cuadro): un renglón chico en cursiva de color arriba
-  y la palabra fuerte enorme debajo, en letra gruesa y angosta blanca con brillo.
+- **Títulos grandes detrás de la persona** (recortada cuadro a cuadro): un renglón chico arriba y la palabra fuerte
+  enorme debajo.
+- **Letras: siempre Poppins, fina (300) para lo chico y semigruesa (600) para lo grande, en blanco con sombra suave.**
+  La dueña NO quiere letras de colores neón ni tipografías angostas (tipo Anton) ni cursivas.
 - **Figuras de colores que entran de golpe** detrás de la persona: estrellas y rayos en verde lima, rojo y rosa.
-- **Texto repetido en neón** llenando el fondo (como "ReelsReelsReels"), en rosa y violeta con brillo.
-- **Subtítulos palabra por palabra**, en mayúsculas gruesas y angostas, chicos y centrados.
+- **Texto repetido** llenando el fondo (como "ReelsReelsReels"), en Poppins semigruesa blanca, transparente.
+- **Subtítulos palabra por palabra**, en Poppins: la palabra que se dice en semigruesa, el resto en fina.
 - **Cortes rápidos a tomas de detalle** cada 1 o 2 segundos (primer plano del frasco, del atomizador, de las manos,
   gotas de perfume), entre las partes en que habla.
 - **Ritmo alto** y colores cálidos (violeta, magenta, naranja).

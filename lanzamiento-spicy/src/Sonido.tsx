@@ -7,7 +7,8 @@ const FIN_VOZ = 645; // frame en que termina de hablar
 const INICIO_MUSICA = 105;
 
 // Momentos (en frames del video) en que suena cada efecto
-const efectos: { archivo: string; frame: number; volumen: number }[] = [
+export type Efecto = { archivo: string; frame: number; volumen: number };
+const efectosLanzamiento: Efecto[] = [
   { archivo: "pop", frame: 2, volumen: 0.3 },
   { archivo: "whoosh", frame: 34, volumen: 0.3 },
   { archivo: "whoosh", frame: 54, volumen: 0.22 },
@@ -18,7 +19,7 @@ const efectos: { archivo: string; frame: number; volumen: number }[] = [
   { archivo: "campanita", frame: 527, volumen: 0.25 },
 ];
 
-export const Sonido: React.FC<{ duracion: number }> = ({ duracion }) => {
+export const Sonido: React.FC<{ duracion: number; efectos?: Efecto[] }> = ({ duracion, efectos = efectosLanzamiento }) => {
   const { fps } = useVideoConfig();
   return (
     <>
