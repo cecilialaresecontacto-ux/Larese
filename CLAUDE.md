@@ -24,7 +24,10 @@ Todas las piezas para redes (posts, historias, carruseles, portadas) van con **f
 
 ```bash
 python3 herramientas/pieza-marca/scripts/crear_vitrina.py piezas/specs/<perfume>.json piezas/carruseles/<perfume>/vitrina.png
+python3 herramientas/pieza-marca/scripts/crear_vitrina.py piezas/specs/<perfume>.json piezas/carruseles/<perfume>/vitrina-historia.png historia
 ```
+
+**Siempre mandá las dos: el post y la historia** (la dueña lo pidió).
 
 ## Otros formatos de perfume (si los pide)
 
