@@ -14,7 +14,19 @@ Todas las piezas para redes (posts, historias, carruseles, portadas) van con **f
   El spec es el mismo que el de la skill. Los campos `color` y `categoria` se ignoran, porque el fondo siempre es blanco.
 - Si armás una pieza a mano o con otra herramienta, también va con fondo blanco y textos oscuros.
 
-## Estilo preferido para perfumes
+## Estilo preferido para perfumes: vitrina con fondo de notas
+
+**Desde ahora, todos los perfumes van en este estilo** (la dueña lo pidió): fondo blanco, logo larese bordó arriba, la marca en letra serif, el nombre en Poppins negrita, un panel grande con una foto de las notas del perfume (los ingredientes) de fondo y la foto real del perfume encima, y abajo el precio en Poppins semi gruesa y el pie.
+
+1. Buscá las notas y cargalas en `piezas/specs/<perfume>.json` (mismo formato que abajo).
+2. Generá con Pletor solo el fondo de ingredientes, SIN el perfume (para no deformar la etiqueta): naturaleza muerta de lujo con el centro vacío y los ingredientes en los bordes, 4:5, sin texto. Guardalo en `piezas/fondos-notas/<perfume>.png` y poné `"fondo_notas": "../fondos-notas/<perfume>.png"` en el spec. Cuesta unos 6 créditos.
+3. Armá la pieza:
+
+```bash
+python3 herramientas/pieza-marca/scripts/crear_vitrina.py piezas/specs/<perfume>.json piezas/carruseles/<perfume>/vitrina.png
+```
+
+## Otros formatos de perfume (si los pide)
 
 La dueña prefiere el estilo de marca (logo bordó, línea en cursiva, título en Poppins negrita y mayúsculas, precio en Poppins semi gruesa (SemiBold), notas en Poppins fina, botón "¡Pedí el tuyo!" bordó), siempre con fondo blanco. Para un perfume con notas, armá un carrusel de 2 fotos (portada + notas):
 

@@ -7,8 +7,27 @@
   "imagen": "../fotos/club-de-nuit-untold.png",
   "precio": 193800,
   "notas": [
-    ["Salida", ["Azafrán", "Jazmín"]],
-    ["Corazón", ["Madera ambarada", "Ámbar gris"]],
-    ["Fondo", ["Resina de abeto", "Cedro"]]
-  ]
+    [
+      "Salida",
+      [
+        "Azafrán",
+        "Jazmín"
+      ]
+    ],
+    [
+      "Corazón",
+      [
+        "Madera ambarada",
+        "Ámbar gris"
+      ]
+    ],
+    [
+      "Fondo",
+      [
+        "Resina de abeto",
+        "Cedro"
+      ]
+    ]
+  ],
+  "fondo_notas": "../fondos-notas/club-de-nuit-untold.png"
 }

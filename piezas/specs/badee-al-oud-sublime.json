@@ -29,5 +29,6 @@
     ]
   ],
   "tipo": "Eau de Parfum",
-  "para": "Unisex"
+  "para": "Unisex",
+  "fondo_notas": "../fondos-notas/badee-al-oud-sublime.png"
 }
