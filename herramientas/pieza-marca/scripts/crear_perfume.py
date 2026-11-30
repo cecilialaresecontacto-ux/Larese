@@ -11,7 +11,8 @@ Uso:
     python3 crear_perfume.py spec.json carpeta_salida/            # post 1080x1350
     python3 crear_perfume.py spec.json carpeta_salida/ historia   # historia 1080x1920
 
-Genera <carpeta>/1-portada.png y <carpeta>/2-notas.png (o -historia.png).
+Genera <carpeta>/1-portada.png y <carpeta>/2-notas.png (o -historia.png), y además
+<carpeta>/pieza-completa.png: una sola pieza con el producto, las notas al lado, el precio y el botón.
 
 Spec (JSON):
 {
@@ -151,16 +152,21 @@ def etiqueta_espaciada(d, x, y, texto, f, color, centrado=False):
         x += d.textlength(ch, font=f) + esp
 
 
-def notas(spec, foto, formato):
+def notas(spec, foto, formato, completa=False):
     previo = (cp.FONDO, cp.TEXTO, cp.GRIS)
     cp.FONDO = BLANCO_PURO
     try:
-        return _notas(spec, foto, formato)
+        return _notas(spec, foto, formato, completa)
     finally:
         cp.FONDO, cp.TEXTO, cp.GRIS = previo
 
 
-def _notas(spec, foto, formato):
+def pieza_completa(spec, foto, formato):
+    """Una sola pieza: producto con las notas al lado, precio y botón."""
+    return notas(spec, foto, formato, completa=True)
+
+
+def _notas(spec, foto, formato, completa=False):
     W, H = TAMANOS[formato]
     M = cp.MEDIDAS[formato]
     img = cp.fondo(W, H, cp.FONDO)
@@ -172,7 +178,7 @@ def _notas(spec, foto, formato):
     img.alpha_composite(cp.capa_color(logo, cp.BORDO), (int(cx - logo.width / 2), M["logo_y"]))
     y = M["logo_y"] + logo.height + M["eti"] * 1.3
     fe = cp.cursiva(M["eti"] * 1.7)
-    cp.txt(d, cx, y, "Notas olfativas", fe, cp.GRIS)
+    cp.txt(d, cx, y, linea_cursiva(spec) if completa else "Notas olfativas", fe, cp.GRIS)
     y += cp.alto_linea(fe, 0.95)
     cp.fuente = fuente_con_titulo_poppins  # título en Poppins negrita, como en la portada
     try:
@@ -191,6 +197,11 @@ def _notas(spec, foto, formato):
 
     pie_y = H - M["pie_y"] - M["pie"] * 2.1
     bottom = pie_y - M["pie"] * 1.6
+    if completa:  # lugar para el precio y el botón, como en la portada
+        alto_cta = cp.alto_linea(cp.fuente(M["cta"], b"SemiBold")) + M["cta"] * 0.9
+        y_cta = pie_y - M["pie"] * 1.2 - alto_cta
+        y_precio = y_cta - M["cta"] * 0.45 - alto_precio_fino(spec, M["pre"])
+        bottom = y_precio - M["pre"] * 0.2
 
     prod, recortado = cp.cargar_producto(foto)
     grupos = spec["notas"]
@@ -247,6 +258,9 @@ def _notas(spec, foto, formato):
                 d.line((x0, yy, x0 + 70, yy), fill=cp.BORDO, width=2)
                 yy += sep * 0.58
 
+    if completa:
+        precio_fino(img, cx, y_precio, spec, M["pre"])
+        cp.boton(img, cx, y_cta, spec.get("cta", "¡Pedí el tuyo!"), M["cta"], cp.BORDO)
     cp.pie(img, pie_y, M["pie"], cp.BORDO)
     return img.convert("RGB")
 
@@ -265,7 +279,7 @@ def main():
     sufijo = "" if formato == "post" else "-historia"
     with tempfile.TemporaryDirectory() as tmp:
         foto = preparar_foto(spec, tmp)
-        for nombre, fn in (("1-portada", portada), ("2-notas", notas)):
+        for nombre, fn in (("1-portada", portada), ("2-notas", notas), ("pieza-completa", pieza_completa)):
             ruta = os.path.join(carpeta, f"{nombre}{sufijo}.png")
             fn(spec, foto, formato).save(ruta, "PNG")
             print(ruta)

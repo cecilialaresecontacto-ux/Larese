@@ -23,4 +23,6 @@ python3 herramientas/pieza-marca/scripts/crear_perfume.py piezas/specs/<perfume>
 python3 herramientas/pieza-marca/scripts/crear_perfume.py piezas/specs/<perfume>.json piezas/carruseles/<perfume>/ historia   # historia
 ```
 
+El mismo comando genera también `pieza-completa.png`: una sola foto con el producto, las notas al lado, el precio y el botón.
+
 Las fotos y los datos de cada perfume están en `piezas/fotos/` y `piezas/specs/`.
