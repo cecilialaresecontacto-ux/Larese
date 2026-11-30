@@ -20,6 +20,7 @@ Spec (JSON):
   "tipo": "Eau de Parfum",                 # va junto a la marca: "PRADA · EAU DE PARFUM"
   "para": "Para ella",                     # "Para ella" | "Para él" | "Unisex"
   "tester": false,                         # opcional: agrega "Tester" en la línea en cursiva
+  "linea": "Set de regalo · Unisex",       # opcional: reemplaza la línea en cursiva
   "precio": 768000,
   "imagen": "foto.jpg",                    # ruta absoluta o relativa al spec
   "recorte": [x0, y0, x1, y1],             # opcional: parte de la foto a usar
@@ -40,8 +41,18 @@ TAMANOS = {"post": (1080, 1350), "historia": (1080, 1920)}
 
 
 def preparar_foto(spec, carpeta_tmp):
-    """Recorta la parte pedida y la rodea de blanco, así el recorte del producto sale limpio."""
-    foto = ImageOps.exif_transpose(Image.open(spec["imagen"])).convert("RGB")
+    """Recorta la parte pedida y la rodea de blanco, así el recorte del producto sale limpio.
+    Si la foto ya viene recortada con fondo transparente (PNG), se usa tal cual."""
+    original = ImageOps.exif_transpose(Image.open(spec["imagen"]))
+    if original.mode in ("RGBA", "LA") or "transparency" in original.info:
+        rgba = original.convert("RGBA")
+        if rgba.getchannel("A").getextrema()[0] < 250:
+            if spec.get("recorte"):
+                rgba = rgba.crop(tuple(spec["recorte"]))
+            ruta = os.path.join(carpeta_tmp, "producto.png")
+            rgba.save(ruta)
+            return ruta
+    foto = original.convert("RGB")
     if spec.get("recorte"):
         foto = foto.crop(tuple(spec["recorte"]))
     m = max(40, int(max(foto.size) * 0.04))
@@ -53,6 +64,8 @@ def preparar_foto(spec, carpeta_tmp):
 
 
 def linea_cursiva(spec):
+    if spec.get("linea"):  # p. ej. "Set de regalo · Unisex"
+        return spec["linea"]
     partes = ["Tester" if spec.get("tester") else "Perfume", spec.get("para")]
     return " · ".join(p for p in partes if p)
 
@@ -169,10 +182,11 @@ def _notas(spec, foto, formato):
     for l in lt:
         cp.txt(d, cx, y, l, ft, cp.TEXTO)
         y += alto_linea_titulo(ft, 0.98)
-    fs = cp.fuente(M["sub"], b"Medium")
+    fs, ls, _ = cp.ajustar(d, subtitulo(spec).upper(), M["sub"], M["sub"] * 0.7, W - 180, 2, b"Medium", 0.04)
     y += 6
-    cp.txt(d, cx, y, subtitulo(spec).upper(), fs, cp.GRIS, esp=M["sub"] * 0.04)
-    y += cp.alto_linea(fs, 1.15)
+    for l in ls:
+        cp.txt(d, cx, y, l, fs, cp.GRIS, esp=M["sub"] * 0.04)
+        y += cp.alto_linea(fs, 1.15)
     top = y + 30
 
     pie_y = H - M["pie_y"] - M["pie"] * 2.1
