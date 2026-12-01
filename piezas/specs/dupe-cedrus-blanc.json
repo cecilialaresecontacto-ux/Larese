@@ -1,0 +1,7 @@
+{
+  "linea": "Si te gusta el importado, probá su dupe",
+  "importado": {"nombre": "Cedar Chic", "marca": "Carolina Herrera", "imagen": "../fotos/cedar-chic.png"},
+  "dupe": {"nombre": "Cedrus Blanc", "marca": "Rayhaan", "imagen": "../fotos/cedrus-blanc.png"},
+  "precio": 264000,
+  "cta": "¡Pedí el tuyo!"
+}
