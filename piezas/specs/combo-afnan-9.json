@@ -1,5 +1,5 @@
 {
-  "linea": "Combo · 8 perfumes",
+  "linea": "Combo · 4 perfumes",
   "titulo": "Combo Afnan 9",
   "productos": [
     {
@@ -20,7 +20,6 @@
     }
   ],
   "precio": 872300,
-  "precio_texto": "Los 8 perfumes por",
-  "sello": "2 de cada uno",
+  "precio_texto": "Los 4 perfumes por",
   "cta": "¡Pedí tu combo por WhatsApp!"
 }
