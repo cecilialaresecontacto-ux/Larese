@@ -1,0 +1,13 @@
+{
+  "titulo": "Good Girl Blush",
+  "marca": "Carolina Herrera",
+  "tipo": "Eau de Parfum 50 ml",
+  "para": "Para ella",
+  "imagen": "../fotos/good-girl-blush-50.png",
+  "precio": 643200,
+  "notas": [
+    ["Salida", ["Bergamota", "Almendra amarga"]],
+    ["Corazón", ["Peonía", "Ylang ylang", "Rosa"]],
+    ["Fondo", ["Vainilla", "Haba tonka"]]
+  ]
+}
