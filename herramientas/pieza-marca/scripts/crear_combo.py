@@ -157,7 +157,7 @@ def armar(spec, base_dir, formato="post"):
     img.alpha_composite(grupo, (35, int(top)))
 
     if spec.get("sello"):
-        r = W * 0.075
+        r = W * (0.075 if len(spec["sello"]) <= 4 else 0.1)
         cp.sello(img, W - r - 50, top + r + 10, spec["sello"], r, BLANCO)
 
     d = ImageDraw.Draw(img)
