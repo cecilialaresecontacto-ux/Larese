@@ -12,7 +12,8 @@ Uso:
 Spec (JSON):
 {
   "linea": "Si te gusta el importado, probá su dupe",
-  "importado": {"nombre": "For Her", "marca": "Narciso Rodriguez", "imagen": "../fotos/narciso-for-her.jpg"},
+  "importado": {"nombre": "For Her", "marca": "Narciso Rodriguez", "imagen": "../fotos/narciso-for-her.jpg",
+                "precio": 1204000},          # opcional: precio del importado (más chico, en malva)
   "dupe": {"nombre": "Narissa for Her", "marca": "Maison Alhambra", "imagen": "../fotos/narissa-for-her.jpg"},
   "precio": 83200,
   "cta": "¡Pedí el tuyo!"
@@ -141,6 +142,10 @@ def armar(spec, fotos, formato="post"):
         yy += cp.alto_linea(fm, 1.3) + 4
         if lleno and spec.get("precio"):
             cp.txt(d, x, yy, cp.guaranies(spec["precio"]), fp, cp.TINTA)
+        elif not lleno and datos.get("precio"):
+            # precio del importado: más chico y en malva, para que el del dupe resalte
+            fpi = cpf.fuente_precio(M["pre"] * 0.78)
+            cp.txt(d, x, yy + M["pre"] * 0.12, cp.guaranies(datos["precio"]), fpi, cp.MALVA)
 
     flecha(img, cx, (y_prod0 + y_prod1) / 2, W * 0.042)
     cp.boton(img, cx, y_btn, spec.get("cta", "¡Pedí el tuyo!"), M["cta"], cp.BORDO)
