@@ -1,6 +1,21 @@
 #!/usr/bin/env python3
-"""Post 1080x1350 del Prada Paradigme con el estilo de los anuncios de fondo blanco
-(logo arriba, frase en cursiva, producto, nombre, precio, botón y pie con íconos)."""
+"""Post 1080x1350 con el estilo de los anuncios de fondo blanco de LARESE STORE
+(logo arriba, frase en cursiva, producto, nombre, precio, botón y pie con íconos).
+
+Uso:
+    python3 crear_post.py spec.json salida.png
+
+Spec (JSON; "imagen" es relativa al spec, ideal con fondo blanco liso):
+{
+  "imagen": "my-way.jpg",
+  "frase": "El regalo perfecto esta Navidad",
+  "nombre": "MY WAY",
+  "detalle": "GIORGIO ARMANI · EAU DE PARFUM",
+  "precio": "Gs. 698.000",
+  "cta": "¡Pedí el tuyo!"
+}
+"""
+import json
 import os
 import sys
 
@@ -8,7 +23,7 @@ import numpy as np
 from PIL import Image, ImageDraw, ImageFilter, ImageFont
 
 AQUI = os.path.dirname(os.path.abspath(__file__))
-HERR = os.path.join(AQUI, "..", "herramientas", "pieza-fondo-blanco")
+HERR = os.path.join(AQUI, "..", "pieza-fondo-blanco")
 sys.path.insert(0, os.path.join(HERR, "scripts"))
 from crear_pieza import alto_linea, fuente, icono_camion, icono_chat, txt  # noqa: E402
 
@@ -19,13 +34,7 @@ MALVA = (140, 92, 98)        # subtítulo
 CURSIVA = (122, 84, 88)
 MARCA_AGUA = (244, 242, 242)
 
-SPEC = {
-    "frase": "El regalo perfecto esta Navidad",
-    "nombre": "PARADIGME",
-    "detalle": "PRADA · EAU DE PARFUM 100 ML",
-    "precio": "Gs. 785.000",
-    "cta": "¡Pedí el tuyo!",
-}
+DEFECTO = {"frase": "El regalo perfecto esta Navidad", "cta": "¡Pedí el tuyo!"}
 
 
 def sin_fondo(ruta):
@@ -82,7 +91,9 @@ def boton(img, cy, texto, tam):
 
 
 def main():
-    s = SPEC
+    ruta_spec, salida = sys.argv[1], sys.argv[2]
+    s = dict(DEFECTO, **json.load(open(ruta_spec, encoding="utf-8")))
+    base = os.path.dirname(os.path.abspath(ruta_spec))
     img = Image.new("RGBA", (W, H), (255, 255, 255, 255))
 
     # marca de agua "larese" gris muy claro detrás del producto (como en los otros anuncios)
@@ -101,7 +112,7 @@ def main():
     txt(d, W / 2, 142, s["frase"], fc, CURSIVA)
 
     # producto (frasco + caja) con sombra suave
-    prod = sin_fondo(os.path.join(AQUI, "prada-paradigme.png"))
+    prod = sin_fondo(os.path.join(base, s["imagen"]))
     pw = 820
     ph = round(pw * prod.height / prod.width)
     if ph > 565:
@@ -131,7 +142,7 @@ def main():
     boton(img, y + 34, s["cta"], 32)
     pie(img, y + 96, 24)
 
-    img.convert("RGB").save(os.path.join(AQUI, "post.png"))
+    img.convert("RGB").save(salida)
     print("fin del contenido en y =", round(y + 96 + 50), "de", H)
 
 
