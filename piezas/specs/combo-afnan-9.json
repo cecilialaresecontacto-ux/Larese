@@ -1,0 +1,15 @@
+{
+  "linea": "Combo · 8 perfumes",
+  "titulo": "Combo Afnan 9",
+  "detalle": "2 de cada uno",
+  "productos": [
+    {"nombre": "9 AM Dive", "imagen": "../fotos/combos/9am-dive.png"},
+    {"nombre": "9 PM Rebel", "imagen": "../fotos/combos/9pm-rebel.png"},
+    {"nombre": "9 PM Elixir", "imagen": "../fotos/combos/9pm-elixir.png"},
+    {"nombre": "9 PM Night Out", "imagen": "../fotos/combos/9pm-night-out.png"}
+  ],
+  "precio": 872300,
+  "precio_texto": "Los 8 perfumes por",
+  "sello": "x2",
+  "cta": "¡Pedí tu combo por WhatsApp!"
+}
