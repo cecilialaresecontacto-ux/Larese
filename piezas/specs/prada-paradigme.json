@@ -1,0 +1,13 @@
+{
+  "titulo": "Paradigme",
+  "marca": "Prada",
+  "tipo": "Eau de Parfum",
+  "para": "Para él",
+  "imagen": "../fotos/prada-paradigme.jpg",
+  "precio": 790000,
+  "notas": [
+    ["Salida", ["Bergamota de Calabria"]],
+    ["Corazón", ["Geranio Bourbon"]],
+    ["Fondo", ["Maderas ambaradas"]]
+  ]
+}
