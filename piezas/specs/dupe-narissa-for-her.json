@@ -1,0 +1,7 @@
+{
+  "linea": "Si te gusta el importado, probá su dupe",
+  "importado": {"nombre": "For Her", "marca": "Narciso Rodriguez", "imagen": "../fotos/narciso-for-her.jpg"},
+  "dupe": {"nombre": "Narissa for Her", "marca": "Maison Alhambra", "imagen": "../fotos/narissa-for-her.jpg"},
+  "precio": 83200,
+  "cta": "¡Pedí el tuyo!"
+}
