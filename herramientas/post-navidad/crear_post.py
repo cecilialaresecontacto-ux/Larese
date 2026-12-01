@@ -1,9 +1,10 @@
 #!/usr/bin/env python3
-"""Post 1080x1350 con el estilo de los anuncios de fondo blanco de LARESE STORE
+"""Post (1080x1350) o historia (1080x1920) con el estilo de los anuncios de fondo blanco de LARESE STORE
 (logo arriba, frase en cursiva, producto, nombre, precio, botón y pie con íconos).
 
 Uso:
-    python3 crear_post.py spec.json salida.png
+    python3 crear_post.py spec.json salida.png            # post
+    python3 crear_post.py spec.json salida.png historia   # historia
 
 Spec (JSON; "imagen" es relativa al spec, ideal con fondo blanco liso):
 {
@@ -27,7 +28,14 @@ HERR = os.path.join(AQUI, "..", "pieza-fondo-blanco")
 sys.path.insert(0, os.path.join(HERR, "scripts"))
 from crear_pieza import alto_linea, fuente, icono_camion, icono_chat, txt  # noqa: E402
 
-W, H = 1080, 1350
+W = 1080
+MEDIDAS = {
+    "post": dict(H=1350, logo_w=290, logo_y=56, frase=66, frase_y=142, marca_y=510,
+                 prod_w=820, prod_h=565, prod_y=246, sep=24, nom=86, det=28, pre=80, cta=32, pie=24),
+    # historia: deja libres arriba y abajo las zonas que tapa Instagram
+    "historia": dict(H=1920, logo_w=330, logo_y=175, frase=76, frase_y=268, marca_y=800,
+                     prod_w=860, prod_h=740, prod_y=405, sep=34, nom=104, det=33, pre=100, cta=40, pie=29),
+}
 BORDO = (74, 8, 16)          # botón e íconos
 TEXTO = (58, 18, 22)         # nombre y precio
 MALVA = (140, 92, 98)        # subtítulo
@@ -92,6 +100,8 @@ def boton(img, cy, texto, tam):
 
 def main():
     ruta_spec, salida = sys.argv[1], sys.argv[2]
+    M = MEDIDAS[sys.argv[3] if len(sys.argv) > 3 else "post"]
+    H = M["H"]
     s = dict(DEFECTO, **json.load(open(ruta_spec, encoding="utf-8")))
     base = os.path.dirname(os.path.abspath(ruta_spec))
     img = Image.new("RGBA", (W, H), (255, 255, 255, 255))
@@ -102,24 +112,24 @@ def main():
     ma = ma.resize((mw, round(mw * ma.height / ma.width)), Image.LANCZOS)
     capa = Image.new("RGBA", ma.size, MARCA_AGUA + (255,))
     capa.putalpha(ma)
-    img.alpha_composite(capa, ((W - mw) // 2, 510 - ma.height // 2))
+    img.alpha_composite(capa, ((W - mw) // 2, M["marca_y"] - ma.height // 2))
 
     # logo y frase en cursiva
-    lg = logo(TEXTO, 290)
-    img.alpha_composite(lg, ((W - lg.width) // 2, 56))
+    lg = logo(TEXTO, M["logo_w"])
+    img.alpha_composite(lg, ((W - lg.width) // 2, M["logo_y"]))
     d = ImageDraw.Draw(img)
-    fc = ImageFont.truetype(os.path.join(HERR, "assets", "fonts", "PinyonScript-Regular.ttf"), 66)
-    txt(d, W / 2, 142, s["frase"], fc, CURSIVA)
+    fc = ImageFont.truetype(os.path.join(HERR, "assets", "fonts", "PinyonScript-Regular.ttf"), M["frase"])
+    txt(d, W / 2, M["frase_y"], s["frase"], fc, CURSIVA)
 
     # producto (frasco + caja) con sombra suave
     prod = sin_fondo(os.path.join(base, s["imagen"]))
-    pw = 820
+    pw = M["prod_w"]
     ph = round(pw * prod.height / prod.width)
-    if ph > 565:
-        ph = 565
+    if ph > M["prod_h"]:
+        ph = M["prod_h"]
         pw = round(ph * prod.width / prod.height)
     prod = prod.resize((pw, ph), Image.LANCZOS).filter(ImageFilter.UnsharpMask(radius=2, percent=60, threshold=2))
-    px, py = (W - pw) // 2, 246
+    px, py = (W - pw) // 2, M["prod_y"] + (M["prod_h"] - ph) // 2
     sombra = Image.new("L", (W, H), 0)
     ImageDraw.Draw(sombra).ellipse((px + 30, py + ph - 26, px + pw - 30, py + ph + 22), fill=70)
     sombra = sombra.filter(ImageFilter.GaussianBlur(16))
@@ -128,22 +138,22 @@ def main():
 
     # nombre, detalle, precio
     d = ImageDraw.Draw(img)
-    y = py + ph + 24
-    fn = fuente(86, "Bold")
+    y = py + ph + M["sep"]
+    fn = fuente(M["nom"], "Bold")
     txt(d, W / 2, y, s["nombre"], fn, TEXTO)
     y += alto_linea(fn, 1.0) + 2
-    fd = fuente(28, "Medium")
+    fd = fuente(M["det"], "Medium")
     txt(d, W / 2, y, s["detalle"], fd, MALVA, esp=5)
-    y += alto_linea(fd, 1.0) + 14
-    fp = fuente(80, "SemiBold")
+    y += alto_linea(fd, 1.0) + M["det"] * 0.5
+    fp = fuente(M["pre"], "SemiBold")
     txt(d, W / 2, y, s["precio"], fp, TEXTO)
-    y += alto_linea(fp, 1.0) + 22
+    y += alto_linea(fp, 1.0) + M["cta"] * 0.7
 
-    boton(img, y + 34, s["cta"], 32)
-    pie(img, y + 96, 24)
+    boton(img, y + M["cta"] * 1.05, s["cta"], M["cta"])
+    pie(img, y + M["cta"] * 3.0, M["pie"])
 
     img.convert("RGB").save(salida)
-    print("fin del contenido en y =", round(y + 96 + 50), "de", H)
+    print("fin del contenido en y =", round(y + M["cta"] * 3.0 + M["pie"] * 2.1), "de", H)
 
 
 if __name__ == "__main__":
