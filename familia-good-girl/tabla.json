@@ -1,0 +1,42 @@
+{
+  "marca": "Carolina Herrera",
+  "titulo": "Good Girl",
+  "pildora": "¿Cuál es la tuya?",
+  "perfumes": [
+    {
+      "nombre": "Good\nGirl",
+      "imagen": "frascos/good-girl.png",
+      "salida": "Almendra\ny café",
+      "corazon": "Nardo\ny jazmín",
+      "fondo": "Tonka\ny cacao"
+    },
+    {
+      "nombre": "Very\nGood Girl",
+      "imagen": "frascos/very-good-girl.png",
+      "salida": "Lichi\ny grosella",
+      "corazon": "Rosa",
+      "fondo": "Vainilla\ny vetiver"
+    },
+    {
+      "nombre": "Very Good\nGirl Elixir",
+      "imagen": "frascos/very-good-girl-elixir.png",
+      "salida": "Cereza\nnegra",
+      "corazon": "Rosa\ny nardo",
+      "fondo": "Vainilla\ny cacao"
+    },
+    {
+      "nombre": "Blush\nElixir",
+      "imagen": "frascos/blush-elixir.png",
+      "salida": "Bergamota\ny mandarina",
+      "corazon": "Rosa e\nylang ylang",
+      "fondo": "Vainilla\ny pachulí"
+    },
+    {
+      "nombre": "Good Girl\nBlush",
+      "imagen": "frascos/good-girl-blush.png",
+      "salida": "Bergamota\ny almendra",
+      "corazon": "Peonía e\nylang ylang",
+      "fondo": "Vainilla\ny tonka"
+    }
+  ]
+}
