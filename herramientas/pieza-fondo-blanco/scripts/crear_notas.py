@@ -110,11 +110,16 @@ def armar(spec, formato="post"):
     # notas a la derecha
     d = ImageDraw.Draw(img)
     x = 600
-    y = M["notas"]
     fl = poppins(M["rot"], "SemiBold")
     fn = playfair(M["nota"], "Regular")
     secciones = [("SALIDA", "salida"), ("CORAZÓN", "corazon"), ("FONDO", "fondo")]
     notas = spec.get("notas", {})
+    # con menos de 2 notas por sección la columna es más corta: se centra con el frasco
+    def alto_bloque(cuantas):
+        hs = [M["rot"] * 1.77 + M["paso"] * c for c in cuantas if c]
+        return sum(hs) + 48 * (len(hs) - 1)
+    reales = [min(2, len(notas.get(k) or [])) for _, k in secciones]
+    y = M["notas"] + (alto_bloque([2, 2, 2]) - alto_bloque(reales)) / 2
     for i, (rotulo, clave) in enumerate(secciones):
         lista = notas.get(clave) or []
         if not lista:

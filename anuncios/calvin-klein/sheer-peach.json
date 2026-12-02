@@ -1,0 +1,20 @@
+{
+ "etiqueta": "Perfume · Frutal",
+ "titulo": "Sheer Peach",
+ "subtitulo": "Calvin Klein · Eau de Toilette",
+ "notas": {
+  "salida": [
+   "Néctar de durazno"
+  ],
+  "corazon": [
+   "Nenúfar"
+  ],
+  "fondo": [
+   "Almizcle sensual"
+  ]
+ },
+ "precio": 190000,
+ "imagen": "ck-sheer-peach.png",
+ "color": "#A24C27",
+ "cta": "¡Pedí el tuyo!"
+}

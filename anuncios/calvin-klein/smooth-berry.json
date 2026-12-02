@@ -1,0 +1,20 @@
+{
+ "etiqueta": "Perfume · Dulce",
+ "titulo": "Smooth Berry",
+ "subtitulo": "Calvin Klein · Eau de Toilette",
+ "notas": {
+  "salida": [
+   "Frambuesa"
+  ],
+  "corazon": [
+   "Peonía"
+  ],
+  "fondo": [
+   "Almizcle sensual"
+  ]
+ },
+ "precio": 190000,
+ "imagen": "ck-smooth-berry.png",
+ "color": "#9E143D",
+ "cta": "¡Pedí el tuyo!"
+}

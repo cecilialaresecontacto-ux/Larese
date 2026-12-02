@@ -1,0 +1,20 @@
+{
+ "etiqueta": "Perfume · Gourmand",
+ "titulo": "Silky Coconut",
+ "subtitulo": "Calvin Klein · Eau de Toilette",
+ "notas": {
+  "salida": [
+   "Leche de coco"
+  ],
+  "corazon": [
+   "Piña"
+  ],
+  "fondo": [
+   "Almizcle sensual"
+  ]
+ },
+ "precio": 190000,
+ "imagen": "ck-silky-coconut.png",
+ "color": "#1D4F8F",
+ "cta": "¡Pedí el tuyo!"
+}
