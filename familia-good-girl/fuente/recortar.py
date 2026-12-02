@@ -57,9 +57,30 @@ def recortar(ruta, caja, poligono):
     if n > 1:
         tam = ndimage.sum(duro, etiquetas, range(1, n + 1))
         duro = etiquetas == (1 + int(np.argmax(tam)))
-    duro = ndimage.binary_fill_holes(duro)
+    # rellena huecos chicos (brillos del vidrio) pero deja vacío el espacio blanco grande entre taco y frasco
+    huecos, nh = ndimage.label(ndimage.binary_fill_holes(duro) & ~duro)
+    rgb0 = np.array(im).astype(int).min(axis=-1)
+    for i in range(1, nh + 1):
+        h_ = huecos == i
+        if h_.sum() < W * H * 0.0004 or rgb0[h_].mean() < 225:
+            duro |= h_
     alfa = Image.fromarray(np.minimum(np.array(alfa), np.where(duro, 255, 0)).astype("uint8"))
     alfa = Image.fromarray(np.maximum(np.array(alfa), np.where(ndimage.binary_erosion(duro, iterations=2), 255, 0)).astype("uint8"))
+    # borde: saca el halo blanco del fondo original (para que no se note sobre fondos de color)
+    rgb = np.array(im).astype(int)
+    banda = duro & ~ndimage.binary_erosion(duro, iterations=7)
+    blancuzco = rgb.min(axis=-1) > 205
+    duro = duro & ~(banda & blancuzco)
+    # zonas casi blancas y grises (sin color) pegadas al fondo: son restos del fondo, no del frasco
+    gris = (rgb.min(axis=-1) > 200) & ((rgb.max(axis=-1) - rgb.min(axis=-1)) < 22) & duro
+    zonas, nz = ndimage.label(gris)
+    pegado = ndimage.binary_dilation(~duro, iterations=2)
+    for i in range(1, nz + 1):
+        z = zonas == i
+        if (z & pegado).any():
+            duro &= ~z
+    duro = ndimage.binary_opening(duro, iterations=1)
+    alfa = Image.fromarray(np.minimum(np.array(alfa), np.where(duro, 255, 0)).astype("uint8"))
     alfa = alfa.filter(ImageFilter.MinFilter(3)).filter(ImageFilter.GaussianBlur(0.8))
     out = im.convert("RGBA")
     out.putalpha(alfa)
