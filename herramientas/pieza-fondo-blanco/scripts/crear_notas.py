@@ -7,7 +7,8 @@ producto a la izquierda y las notas (salida, corazón y fondo) a la derecha, pre
 botón y pie con WhatsApp y envíos. Todo en un color de acento que combina con el producto.
 
 Uso:
-    python3 crear_notas.py spec.json salida.png
+    python3 crear_notas.py spec.json salida.png               # post 1080x1350
+    python3 crear_notas.py spec.json historia salida.png      # historia 1080x1920
 
 Spec (JSON):
 {
@@ -37,7 +38,16 @@ from crear_pieza import (  # noqa: E402
     ENVIOS, WHATSAPP,
 )
 
-W, H = 1080, 1350
+# posiciones por formato (la historia deja libres arriba y abajo las zonas que tapa la app)
+MEDIDAS = {
+    "post": dict(size=(1080, 1350), agua=760, logo=56, etiqueta=136, titulo=212, sub=312,
+                 prod=(40, 400, 560, 1000), notas=392, rot=26, nota=42, paso=60, precio=1028,
+                 boton=1136, pie=1264),
+    "historia": dict(size=(1080, 1920), agua=960, logo=190, etiqueta=272, titulo=352, sub=456,
+                     prod=(40, 560, 560, 1280), notas=560, rot=28, nota=46, paso=68, precio=1300,
+                     boton=1418, pie=1556),
+}
+W = 1080
 
 
 def playfair(tam, peso="Regular"):
@@ -59,27 +69,29 @@ def mezclar(c, blanco, k):
     return tuple(int(v + (blanco - v) * k) for v in c)
 
 
-def armar(spec):
+def armar(spec, formato="post"):
+    M = MEDIDAS[formato]
+    H = M["size"][1]
     acento = hex_a_rgb(spec.get("color", "#2A1418"))
     suave = mezclar(acento, 255, 0.42)  # para etiquetas y subtítulo
     img = Image.new("RGBA", (W, H), (255, 255, 255, 255))
     cx = W / 2
 
     # marca de agua "larese" detrás del producto y las notas
-    marca_de_agua(img, 760)
+    marca_de_agua(img, M["agua"])
 
     # logo
     logo = logo_mascara("texto", 212)
-    img.alpha_composite(capa_color(logo, acento), (int(cx - logo.width / 2), 56))
+    img.alpha_composite(capa_color(logo, acento), (int(cx - logo.width / 2), M["logo"]))
     d = ImageDraw.Draw(img)
 
     # etiqueta en cursiva
-    y = 136
+    y = M["etiqueta"]
     fc = cursiva(58)
     txt(d, cx, y, spec.get("etiqueta", "Perfume"), fc, suave)
 
     # título
-    y = 212
+    y = M["titulo"]
     titulo = spec["titulo"].upper()
     ft = poppins(84, "Bold")
     while ancho_txt(d, titulo, ft) > W - 90:
@@ -88,19 +100,19 @@ def armar(spec):
 
     # subtítulo
     fs = poppins(26, "Medium")
-    txt(d, cx, 312, spec.get("subtitulo", "").upper(), fs, suave, esp=26 * 0.08)
+    txt(d, cx, M["sub"], spec.get("subtitulo", "").upper(), fs, suave, esp=26 * 0.08)
 
     # producto a la izquierda
     prod, ok = cargar_producto(spec.get("imagen"))
     if prod is not None:
-        pegar_producto(img, prod, ok, (40, 400, 560, 1000))
+        pegar_producto(img, prod, ok, M["prod"])
 
     # notas a la derecha
     d = ImageDraw.Draw(img)
     x = 600
-    y = 392
-    fl = poppins(26, "SemiBold")
-    fn = playfair(42, "Regular")
+    y = M["notas"]
+    fl = poppins(M["rot"], "SemiBold")
+    fn = playfair(M["nota"], "Regular")
     secciones = [("SALIDA", "salida"), ("CORAZÓN", "corazon"), ("FONDO", "fondo")]
     notas = spec.get("notas", {})
     for i, (rotulo, clave) in enumerate(secciones):
@@ -111,12 +123,12 @@ def armar(spec):
         for ch in rotulo:  # rótulo con letras separadas
             d.text((xx, y), ch, font=fl, fill=suave)
             xx += d.textlength(ch, font=fl) + 26 * 0.16
-        y += 46
+        y += M["rot"] * 1.77
         for n in lista[:2]:
             while ancho_txt(d, n, fn) > W - x - 40 and fn.size > 30:
                 fn = playfair(fn.size - 2, "Regular")
             d.text((x, y), n, font=fn, fill=acento)
-            y += 60
+            y += M["paso"]
         if i < len(secciones) - 1:
             y += 14
             d.line((x, y, x + 70, y), fill=acento, width=2)
@@ -124,13 +136,13 @@ def armar(spec):
 
     # precio
     fp = poppins(72, "Regular")
-    txt(d, cx, 1028, guaranies(spec.get("precio")) or "", fp, acento)
+    txt(d, cx, M["precio"], guaranies(spec.get("precio")) or "", fp, acento)
 
     # botón
     cta = spec.get("cta", "¡Pedí el tuyo!")
     fb = poppins(32, "SemiBold")
     bw = d.textlength(cta, font=fb) + 80
-    by0, by1 = 1136, 1212
+    by0, by1 = M["boton"], M["boton"] + 76
     d.rounded_rectangle((cx - bw / 2, by0, cx + bw / 2, by1), radius=(by1 - by0) / 2, fill=acento)
     a, b = fb.getmetrics()
     txt(d, cx, (by0 + by1) / 2 - (a + b) / 2, cta, fb, BLANCO)
@@ -142,7 +154,7 @@ def armar(spec):
     sep = 48
     anchos = [2 * r + 16 + d.textlength(t, font=fpie) for _, t in items]
     xx = cx - (sum(anchos) + sep) / 2
-    cy = 1264
+    cy = M["pie"]
     for (ic, t), aw in zip(items, anchos):
         d.ellipse((xx, cy - r, xx + 2 * r, cy + r), fill=acento)
         ic(d, xx + r, cy, r * 0.82)
@@ -153,7 +165,7 @@ def armar(spec):
 
 
 if __name__ == "__main__":
-    if len(sys.argv) != 3:
+    if len(sys.argv) not in (3, 4) or (len(sys.argv) == 4 and sys.argv[2] not in MEDIDAS):
         print(__doc__)
         sys.exit(1)
     ruta = os.path.abspath(sys.argv[1])
@@ -161,5 +173,6 @@ if __name__ == "__main__":
         spec = json.load(fh)
     if spec.get("imagen") and not os.path.isabs(spec["imagen"]):
         spec["imagen"] = os.path.join(os.path.dirname(ruta), spec["imagen"])
-    armar(spec).save(sys.argv[2], "PNG")
-    print(sys.argv[2])
+    formato, salida = (sys.argv[2], sys.argv[3]) if len(sys.argv) == 4 else ("post", sys.argv[2])
+    armar(spec, formato).save(salida, "PNG")
+    print(salida)

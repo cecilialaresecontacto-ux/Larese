@@ -13,3 +13,19 @@ Todas las piezas para redes (posts, historias, carruseles, portadas) van con **f
 
   El spec es el mismo que el de la skill. Los campos `color` y `categoria` se ignoran, porque el fondo siempre es blanco.
 - Si armás una pieza a mano o con otra herramienta, también va con fondo blanco y textos oscuros.
+
+## Diseño de producto: SIEMPRE "con notas"
+
+Para un perfume (post o historia), usá **siempre** el diseño "con notas" que eligió la dueña
+(ejemplos: `anuncios/versace-eros/versace-eros-notas.png` y `versace-eros-notas-historia.png`):
+logo arriba, etiqueta en cursiva ("Perfume · Para él / Para ella"), nombre grande, marca y tamaño,
+frasco a la izquierda, notas de salida, corazón y fondo a la derecha, precio, botón y pie.
+El color de acento (logo, título, botón, íconos) es un tono oscuro que combina con el frasco.
+
+```bash
+python3 herramientas/pieza-fondo-blanco/scripts/crear_notas.py spec.json post.png
+python3 herramientas/pieza-fondo-blanco/scripts/crear_notas.py spec.json historia historia.png
+```
+
+El spec está explicado al principio del script (`anuncios/versace-eros/notas.json` es un ejemplo).
+Entregá siempre el post **y** la historia.
