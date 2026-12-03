@@ -19,6 +19,8 @@ Spec (JSON):
             "corazon": ["Haba tonka", "Geranio"],
             "fondo": ["Vainilla", "Cedro"]},
   "precio": 435000,
+  "precio_antes": 480000,                        # opcional: precio anterior, dorado y tachado
+  "color_antes": "#B08A3E",                      # opcional: color del precio anterior
   "imagen": "foto.png",                          # ideal: fondo blanco o PNG recortado
   "color": "#123A44",                            # acento: logo, título, botón y pie
   "cta": "¡Pedí el tuyo!"
@@ -139,9 +141,24 @@ def armar(spec, formato="post"):
             d.line((x, y, x + 70, y), fill=acento, width=2)
             y += 34
 
-    # precio
+    # precio (con "precio_antes" se muestra a la izquierda, más chico, dorado y tachado)
     fp = poppins(72, "Regular")
-    txt(d, cx, M["precio"], guaranies(spec.get("precio")) or "", fp, acento)
+    precio = guaranies(spec.get("precio")) or ""
+    antes = guaranies(spec.get("precio_antes"))
+    if antes:
+        fa = poppins(40, "Regular")
+        dorado = hex_a_rgb(spec.get("color_antes", "#B08A3E"))
+        wa, wp, gap = d.textlength(antes, font=fa), d.textlength(precio, font=fp), 30
+        x0 = cx - (wa + gap + wp) / 2
+        base = M["precio"] + fp.getmetrics()[0]            # línea de base común
+        ya = base - fa.getmetrics()[0]
+        d.text((x0, ya), antes, font=fa, fill=dorado)
+        t = fa.getbbox("0")
+        ymid = ya + (t[1] + t[3]) / 2
+        d.line((x0 - 4, ymid, x0 + wa + 4, ymid), fill=dorado, width=3)
+        d.text((x0 + wa + gap, M["precio"]), precio, font=fp, fill=acento)
+    else:
+        txt(d, cx, M["precio"], precio, fp, acento)
 
     # botón
     cta = spec.get("cta", "¡Pedí el tuyo!")
