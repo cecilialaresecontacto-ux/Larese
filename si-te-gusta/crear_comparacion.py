@@ -230,6 +230,16 @@ def slide(par):
     return img.convert("RGB")
 
 
+def slide_historia(par):
+    """La misma comparación en formato historia (1080x1920): logo arriba y la slide debajo,
+    dejando libres las zonas que tapa la app."""
+    img = Image.new("RGBA", (W, 1920), FONDO + (255,))
+    logo = logo_mascara("texto", 212)
+    img.alpha_composite(capa_color(logo, TEXTO), (int(W / 2 - logo.width / 2), 180))
+    img.alpha_composite(slide(par).convert("RGBA"), (0, 290))
+    return img.convert("RGB")
+
+
 def dupes(spec):
     """Los dupes que van en fila en portada y cierre: los de "destacados" (nombres de los dupes)
     o, si no hay, todos."""

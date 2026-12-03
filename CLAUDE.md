@@ -29,3 +29,15 @@ python3 herramientas/pieza-fondo-blanco/scripts/crear_notas.py spec.json histori
 
 El spec está explicado al principio del script (`anuncios/versace-eros/notas.json` es un ejemplo).
 Entregá siempre el post **y** la historia.
+
+## Comparación "Si te gusta ESTE / Amarás ESTE": SIEMPRE post + historia
+
+Cuando la dueña manda un perfume con su original (dupe), además del diseño "con notas" va la comparación,
+y **siempre en los dos formatos** (post e historia):
+
+```bash
+python3 si-te-gusta/comparar.py anuncios/<perfume>/par.json anuncios/<perfume>/<perfume>-vs-<original>
+# -> <...>.png (post) y <...>-historia.png
+```
+
+`par.json` tiene `original`, `dupe` (nombre, marca, imagen) y `precio` (ejemplo: `anuncios/hawas-verde/par.json`).

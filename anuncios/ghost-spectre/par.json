@@ -1,0 +1,13 @@
+{
+ "original": {
+  "nombre": "Ani",
+  "marca": "Nishane",
+  "imagen": "nishane-ani.jpg"
+ },
+ "dupe": {
+  "nombre": "Ghost Spectre",
+  "marca": "Fragrance World",
+  "imagen": "ghost-spectre-recorte.png"
+ },
+ "precio": 245000
+}

@@ -1,0 +1,13 @@
+{
+ "original": {
+  "nombre": "Torino21",
+  "marca": "Xerjoff",
+  "imagen": "xerjoff-torino21.jpg"
+ },
+ "dupe": {
+  "nombre": "Hawas Verde",
+  "marca": "Rasasi",
+  "imagen": "hawas-verde-recorte.png"
+ },
+ "precio": 185600
+}

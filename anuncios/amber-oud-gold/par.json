@@ -1,0 +1,13 @@
+{
+ "original": {
+  "nombre": "Erba Pura",
+  "marca": "Xerjoff",
+  "imagen": "xerjoff-erba-pura.png"
+ },
+ "dupe": {
+  "nombre": "Amber Oud Gold",
+  "marca": "Al Haramain",
+  "imagen": "al-haramain-amber-oud-gold.png"
+ },
+ "precio": 265600
+}

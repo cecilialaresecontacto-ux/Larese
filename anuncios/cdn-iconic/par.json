@@ -1,0 +1,13 @@
+{
+ "original": {
+  "nombre": "Bleu de Chanel",
+  "marca": "Chanel",
+  "imagen": "chanel-bleu.png"
+ },
+ "dupe": {
+  "nombre": "Iconic",
+  "marca": "Club de Nuit · Armaf",
+  "imagen": "armaf-cdn-iconic.png"
+ },
+ "precio": 201500
+}
