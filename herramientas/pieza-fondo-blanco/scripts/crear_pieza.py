@@ -2,7 +2,7 @@
 """
 Genera piezas visuales de LARESE STORE como PNG.
 
-Estilo: fondo de un solo color que combina con el producto, producto recortado y grande
+Estilo (tipografía de la marca: cursiva granate + título serif + Poppins): fondo de un solo color que combina con el producto, producto recortado y grande
 en el centro, copias desenfocadas del producto en las esquinas para dar profundidad,
 el logo "larese" gigante y transparente detrás, texto blanco en Poppins
 (títulos en mayúsculas y gruesos), botón tipo píldora y pie con íconos.
@@ -52,9 +52,12 @@ ENVIOS = "Envíos a todo Paraguay"
 BLANCO = (255, 255, 255)
 # Fondo SIEMPRE blanco: textos en negro y grises
 FONDO = (255, 255, 255)
-TEXTO = (22, 22, 22)
-GRIS = (105, 105, 105)
-ACENTO = (22, 22, 22)
+# Estilo de la marca: marrón muy oscuro para el texto, granate para logo, cursiva, botones y sellos
+TEXTO = (52, 24, 22)
+GRIS = (118, 92, 90)
+GRANATE = (66, 10, 16)
+ACENTO = GRANATE
+FUENTES_EXTRA = os.path.join(ASSETS, "..", "..", "fuentes-extra")
 
 TAMANOS = {
     "post": (1080, 1350),
@@ -76,8 +79,19 @@ COLOR_DEFECTO = (190, 138, 146)
 # ---------------- utilidades ----------------
 
 def fuente(tam, peso=b"Bold"):
-    """Poppins en el peso pedido (Medium, SemiBold, Bold o ExtraBold)."""
+    """Tipografías de la marca.
+
+    "Serif"   -> Playfair Display Medium (títulos y precios)
+    "Cursiva" -> Pinyon Script (línea de acento, ej. la marca o "Combo limitado")
+    Medium, SemiBold, Bold o ExtraBold -> Poppins (textos chicos, píldoras, botones, pie)
+    """
     nombre = peso.decode() if isinstance(peso, bytes) else peso
+    if nombre == "Serif":
+        f = ImageFont.truetype(os.path.join(FUENTES_EXTRA, "PlayfairDisplay.ttf"), int(tam))
+        f.set_variation_by_name("Medium")
+        return f
+    if nombre == "Cursiva":
+        return ImageFont.truetype(os.path.join(FUENTES_EXTRA, "PinyonScript-Regular.ttf"), int(tam))
     if nombre not in ("Medium", "SemiBold", "Bold", "ExtraBold"):
         nombre = "Bold"
     return ImageFont.truetype(os.path.join(FUENTES, f"Poppins-{nombre}.ttf"), int(tam))
@@ -321,7 +335,7 @@ def sello(img, cx, cy, texto, r, color_texto):
     ImageDraw.Draw(sombra).ellipse((cx - r, cy - r + 8, cx + r, cy + r + 8), fill=120)
     img.alpha_composite(capa_color(sombra.filter(ImageFilter.GaussianBlur(14)), (0, 0, 0), 0.5))
     d = ImageDraw.Draw(img)
-    d.ellipse((cx - r, cy - r, cx + r, cy + r), fill=TEXTO)
+    d.ellipse((cx - r, cy - r, cx + r, cy + r), fill=GRANATE)
     f, ls, _ = ajustar(d, texto, int(r * 0.62), 20, r * 1.55, 2, b"ExtraBold")
     y = cy - alto_linea(f) * len(ls) / 2 - r * 0.04
     for l in ls:
@@ -337,7 +351,7 @@ def boton(img, cx, y, texto, tam, color_fondo):
     px, py = tam * 1.1, tam * 0.45
     caja = (cx - w / 2 - px, y, cx + w / 2 + px, y + h + 2 * py)
     capa = Image.new("RGBA", img.size, (0, 0, 0, 0))
-    ImageDraw.Draw(capa).rounded_rectangle(caja, radius=(h + 2 * py) / 2, fill=color_fondo + (215,))
+    ImageDraw.Draw(capa).rounded_rectangle(caja, radius=(h + 2 * py) / 2, fill=color_fondo + (255,))
     img.alpha_composite(capa)
     txt(ImageDraw.Draw(img), cx, y + py - tam * 0.05, texto, f, BLANCO)
     return caja[3]
@@ -391,7 +405,7 @@ def precio(img, cx, y, spec, tam):
         d.line((cx - w2 / 2 - 4, y + a * 0.62, cx + w2 / 2 + 4, y + a * 0.62), fill=claro, width=3)
         y += alto_linea(f2, 1.05)
     if actual:
-        f = fuente(tam, b"Bold")
+        f = fuente(tam, b"Serif")
         txt(ImageDraw.Draw(img), cx, y, actual, f)
         y += alto_linea(f, 1.05)
     return y
@@ -402,7 +416,7 @@ def alto_precio(spec, tam):
     if spec.get("precio_anterior"):
         al += alto_linea(fuente(tam * 0.46, b"Medium"), 1.05)
     if spec.get("precio"):
-        al += alto_linea(fuente(tam, b"Bold"), 1.05)
+        al += alto_linea(fuente(tam, b"Serif"), 1.05)
     return al
 
 
@@ -439,13 +453,13 @@ def armar(spec):
 
     # --- bloque de arriba (medición) ---
     titulo = spec.get("gancho") if (formato == "portada" and spec.get("gancho")) else spec.get("titulo", "")
-    ft, lt, esp_t = ajustar(d, titulo.upper(), M["tit"][0], M["tit"][1], w - 130, M["lineas"], b"Bold", 0.0)
+    ft, lt, esp_t = ajustar(d, titulo, M["tit"][0], M["tit"][1], w - 130, M["lineas"], b"Serif", 0.0)
     logo_m = logo_mascara("texto", M["logo_w"])
     y_texto = M["logo_y"] + logo_m.height + M["eti"] * 1.3
     arriba = y_texto
     if spec.get("etiqueta"):
-        arriba += alto_linea(fuente(M["eti"], b"SemiBold"), 1.05)
-    arriba += alto_linea(ft, 0.86) * len(lt)
+        arriba += alto_linea(fuente(M["eti"] * 1.8, b"Cursiva"), 0.85)
+    arriba += alto_linea(ft, 0.92) * len(lt)
     fs, ls = None, []
     if spec.get("subtitulo"):
         fs, ls, _ = ajustar(d, spec["subtitulo"].upper(), M["sub"], M["sub"] * 0.7, w - 180, 2, b"Medium", 0.04)
@@ -489,15 +503,15 @@ def armar(spec):
 
     # --- textos de arriba ---
     d = ImageDraw.Draw(img)
-    img.alpha_composite(capa_color(logo_m, TEXTO), (int(cx - logo_m.width / 2), M["logo_y"]))
+    img.alpha_composite(capa_color(logo_m, GRANATE), (int(cx - logo_m.width / 2), M["logo_y"]))
     y = y_texto
-    if spec.get("etiqueta"):
-        fe = fuente(M["eti"], b"SemiBold")
-        txt(d, cx, y, spec["etiqueta"].upper(), fe, GRIS, esp=M["eti"] * 0.06)
-        y += alto_linea(fe, 1.05)
-    for l in lt:
+    if spec.get("etiqueta"):  # en cursiva granate, sin mayúsculas
+        fe = fuente(M["eti"] * 1.8, b"Cursiva")
+        txt(d, cx, y, spec["etiqueta"], fe, GRANATE)
+        y += alto_linea(fe, 0.85)
+    for l in lt:  # título en serif, sin mayúsculas
         txt(d, cx, y, l, ft, TEXTO, esp=esp_t)
-        y += alto_linea(ft, 0.86)
+        y += alto_linea(ft, 0.92)
     if ls:
         y += 6
         for l in ls:

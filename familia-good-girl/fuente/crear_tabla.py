@@ -22,7 +22,7 @@ from PIL import Image, ImageDraw, ImageFilter
 AQUI = os.path.dirname(os.path.abspath(__file__))
 sys.path.insert(0, os.path.join(AQUI, "..", "..", "herramientas", "pieza-fondo-blanco", "scripts"))
 from crear_pieza import (  # noqa: E402
-    ACENTO, FONDO, GRIS, TEXTO, WHATSAPP, ENVIOS, ajustar_color, alto_linea, ancho_txt,
+    ACENTO, FONDO, GRANATE, GRIS, TEXTO, WHATSAPP, ENVIOS, ajustar_color, alto_linea, ancho_txt,
     capa_color, envolver, fondo, fuente, hex_a_rgb, icono_camion, icono_chat, logo_mascara, txt,
 )
 
@@ -37,10 +37,10 @@ def paleta(spec):
     """Colores de la pieza: blanco con texto negro, o fondo de color con texto blanco."""
     if not spec.get("fondo"):
         return dict(fondo=FONDO, texto=TEXTO, gris=GRIS, gris_claro=(150, 150, 150),
-                    linea=(222, 222, 222), circulo=ACENTO, sombra=0.35)
+                    linea=(222, 222, 222), circulo=ACENTO, sombra=0.35, acento=GRANATE)
     c = hex_a_rgb(spec["fondo"])
     return dict(fondo=c, texto=BLANCO, gris=mezclar(c, BLANCO, 0.72), gris_claro=mezclar(c, BLANCO, 0.6),
-                linea=mezclar(c, BLANCO, 0.22), circulo=ajustar_color(c, dv=-0.16), sombra=0.5)
+                linea=mezclar(c, BLANCO, 0.22), circulo=ajustar_color(c, dv=-0.16), sombra=0.5, acento=BLANCO)
 
 MEDIDAS = {
     "post": dict(size=(1080, 1350), logo_w=190, logo_y=48, marca=24, titulo=96, pildora=23,
@@ -121,14 +121,14 @@ def armar(spec, formato, base_dir):
 
     # --- encabezado ---
     logo = logo_mascara("texto", M["logo_w"])
-    img.alpha_composite(capa_color(logo, P["texto"]), (int(cx - logo.width / 2), M["logo_y"]))
-    y = M["logo_y"] + logo.height + M["marca"] * 1.5
-    fm = fuente(M["marca"], "SemiBold")
-    txt(d, cx, y, spec["marca"].upper(), fm, P["gris"], esp=M["marca"] * 0.42)
-    y += alto_linea(fm) * 1.0
-    ft = fuente(M["titulo"], "Bold")
-    txt(d, cx, y, spec["titulo"].upper(), ft, P["texto"], esp=M["titulo"] * 0.01)
-    y += alto_linea(ft) * 0.92
+    img.alpha_composite(capa_color(logo, P["acento"]), (int(cx - logo.width / 2), M["logo_y"]))
+    y = M["logo_y"] + logo.height + M["marca"] * 0.6
+    fm = fuente(M["marca"] * 2.1, "Cursiva")  # la marca del perfume en cursiva (tipografía de la marca)
+    txt(d, cx, y, spec["marca"], fm, P["acento"])
+    y += alto_linea(fm) * 0.8
+    ft = fuente(M["titulo"], "Serif")  # título en Playfair, sin mayúsculas (tipografía de la marca)
+    txt(d, cx, y, spec["titulo"], ft, P["texto"])
+    y += alto_linea(ft) * 1.0
     pildora(img, cx, y, spec["pildora"].upper(), M["pildora"], P)
 
     # --- grilla ---
