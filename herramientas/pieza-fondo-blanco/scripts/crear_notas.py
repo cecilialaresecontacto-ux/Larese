@@ -23,8 +23,11 @@ Spec (JSON):
   "color_antes": "#B08A3E",                      # opcional: color del precio anterior
   "imagen": "foto.png",                          # ideal: fondo blanco o PNG recortado
   "color": "#123A44",                            # acento: logo, título, botón y pie
-  "cta": "¡Pedí el tuyo!"
+  "cta": "¡Pedí el tuyo!",
+  "marca": {"logo": "logo.png", "monograma": "mono.png",   # opcional: pieza para OTRA tienda
+            "whatsapp": "0981 000 000"}                     # (cambia logo, marca de agua y número)
 }
+Las rutas de "imagen" y de "marca" son relativas al spec.
 """
 import json
 import os
@@ -80,11 +83,26 @@ def armar(spec, formato="post"):
     cx = W / 2
 
     # marca de agua "larese" detrás del producto y las notas
-    marca_de_agua(img, M["agua"])
+    otra = spec.get("marca")  # para otra tienda: {"logo", "monograma", "whatsapp"} (ver arriba)
+    if otra and otra.get("monograma"):
+        mono = Image.open(otra["monograma"]).convert("RGBA")
+        k = 760 / mono.height
+        mono = mono.resize((int(mono.width * k), 760), Image.LANCZOS)
+        img.alpha_composite(capa_color(mono.getchannel("A"), (0, 0, 0), 0.035),
+                            (int(W / 2 - mono.width / 2), int(M["agua"] - 380)))
+    elif not otra:
+        marca_de_agua(img, M["agua"])
 
     # logo
-    logo = logo_mascara("texto", 212)
-    img.alpha_composite(capa_color(logo, acento), (int(cx - logo.width / 2), M["logo"]))
+    if otra and otra.get("logo"):
+        # logo propio con sus colores, apoyado justo arriba de la etiqueta
+        logo = Image.open(otra["logo"]).convert("RGBA")
+        alto = 96 if formato == "historia" else 76
+        logo = logo.resize((int(logo.width * alto / logo.height), alto), Image.LANCZOS)
+        img.alpha_composite(logo, (int(cx - logo.width / 2), M["etiqueta"] - alto - 30))
+    else:
+        logo = logo_mascara("texto", 212)
+        img.alpha_composite(capa_color(logo, acento), (int(cx - logo.width / 2), M["logo"]))
     d = ImageDraw.Draw(img)
 
     # etiqueta en cursiva
@@ -172,7 +190,7 @@ def armar(spec, formato="post"):
     # pie con íconos
     fpie = poppins(26, "Medium")
     r = 26
-    items = [(icono_chat, WHATSAPP), (icono_camion, ENVIOS)]
+    items = [(icono_chat, (otra or {}).get("whatsapp", WHATSAPP)), (icono_camion, ENVIOS)]
     sep = 48
     anchos = [2 * r + 16 + d.textlength(t, font=fpie) for _, t in items]
     xx = cx - (sum(anchos) + sep) / 2
@@ -195,6 +213,10 @@ if __name__ == "__main__":
         spec = json.load(fh)
     if spec.get("imagen") and not os.path.isabs(spec["imagen"]):
         spec["imagen"] = os.path.join(os.path.dirname(ruta), spec["imagen"])
+    for k in ("logo", "monograma"):
+        m = spec.get("marca") or {}
+        if m.get(k) and not os.path.isabs(m[k]):
+            m[k] = os.path.join(os.path.dirname(ruta), m[k])
     formato, salida = (sys.argv[2], sys.argv[3]) if len(sys.argv) == 4 else ("post", sys.argv[2])
     armar(spec, formato).save(salida, "PNG")
     print(salida)

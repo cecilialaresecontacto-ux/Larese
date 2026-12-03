@@ -1,0 +1,25 @@
+{
+ "etiqueta": "Perfume · Vainilla",
+ "titulo": "Nude Vanilla",
+ "subtitulo": "Calvin Klein · Eau de Toilette",
+ "notas": {
+  "salida": [
+   "Vainilla absoluta"
+  ],
+  "corazon": [
+   "Peonía"
+  ],
+  "fondo": [
+   "Almizcle sensual"
+  ]
+ },
+ "precio": 190000,
+ "imagen": "../calvin-klein/ck-nude-vanilla.png",
+ "color": "#8A3766",
+ "cta": "¡Pedí el tuyo!",
+ "marca": {
+  "logo": "baulen-nombre.png",
+  "monograma": "baulen-monograma.png",
+  "whatsapp": "0982 008 688"
+ }
+}

@@ -1,0 +1,25 @@
+{
+ "etiqueta": "Perfume · Floral",
+ "titulo": "Cotton Musk",
+ "subtitulo": "Calvin Klein · Eau de Toilette",
+ "notas": {
+  "salida": [
+   "Flores blancas"
+  ],
+  "corazon": [
+   "Cachemira"
+  ],
+  "fondo": [
+   "Almizcle sensual"
+  ]
+ },
+ "precio": 190000,
+ "imagen": "../calvin-klein/ck-cotton-musk.png",
+ "color": "#1E6A4E",
+ "cta": "¡Pedí el tuyo!",
+ "marca": {
+  "logo": "baulen-nombre.png",
+  "monograma": "baulen-monograma.png",
+  "whatsapp": "0982 008 688"
+ }
+}

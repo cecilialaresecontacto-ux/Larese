@@ -1,0 +1,25 @@
+{
+ "etiqueta": "Perfume · Suave",
+ "titulo": "Satin Cream",
+ "subtitulo": "Calvin Klein · Eau de Toilette",
+ "notas": {
+  "salida": [
+   "Grosella negra"
+  ],
+  "corazon": [
+   "Vainilla"
+  ],
+  "fondo": [
+   "Almizcle sensual"
+  ]
+ },
+ "precio": 190000,
+ "imagen": "../calvin-klein/ck-satin-cream.png",
+ "color": "#7A5E22",
+ "cta": "¡Pedí el tuyo!",
+ "marca": {
+  "logo": "baulen-nombre.png",
+  "monograma": "baulen-monograma.png",
+  "whatsapp": "0982 008 688"
+ }
+}
