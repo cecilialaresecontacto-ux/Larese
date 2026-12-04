@@ -1,0 +1,12 @@
+{
+  "etiqueta": "Perfume · Para él",
+  "titulo": "CDN Précieux I",
+  "subtitulo": "Armaf · Club de Nuit",
+  "notas": {"salida": ["Ananá", "Bergamota"],
+            "corazon": ["Grosella negra", "Violeta"],
+            "fondo": ["Abedul", "Ámbar"]},
+  "precio": 297600,
+  "imagen": "cdn-precieux-recorte.png",
+  "color": "#222226",
+  "cta": "¡Pedí el tuyo!"
+}
