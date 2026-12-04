@@ -1,0 +1,12 @@
+{
+  "etiqueta": "Perfume · Unisex",
+  "titulo": "Vantage",
+  "subtitulo": "Rayhaan · Eau de Parfum 100 ml",
+  "notas": {"salida": ["Pimienta rosa", "Cardamomo"],
+            "corazon": ["Incienso", "Mirra"],
+            "fondo": ["Vainilla", "Ámbar"]},
+  "precio": 169200,
+  "imagen": "rayhaan-vantage-recorte.png",
+  "color": "#8A3A0E",
+  "cta": "¡Pedí el tuyo!"
+}
