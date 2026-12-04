@@ -171,13 +171,14 @@ def main():
             notas = sp.get("notas")
         foto_tienda(img, recorte, blanquear, os.path.join(AQUI, f"{slug}.jpg"))
         total, cuota = cuotas(precio)
-        pago = f"<p><strong>Precio contado:</strong> {gs(precio)} Gs<br><strong>En 2 cuotas:</strong> 2 pagos de {gs(cuota)} Gs (total {gs(total)} Gs, incluye 10% de interés)</p>"
+        arabe = tipo == "Árabes Premium"  # los árabes van sin cuotas
+        pago = f"<p><strong>Precio:</strong> {gs(precio)} Gs</p>" if arabe else f"<p><strong>Precio contado:</strong> {gs(precio)} Gs<br><strong>En 2 cuotas:</strong> 2 pagos de {gs(cuota)} Gs (total {gs(total)} Gs, incluye 10% de interés)</p>"
         cuerpo = desc if desc.startswith("<strong>") else desc
         html = pago + f"<p>{cuerpo}</p>" + (notas_html(notas) if notas else "") + \
             "<p>Perfume 100% original. Envíos a todo Paraguay.</p>"
-        opciones = [{"name": "Forma de pago", "values": [{"name": "Contado"}, {"name": f"2 cuotas de {gs(cuota)} Gs"}]}]
+        opciones = [] if arabe else [{"name": "Forma de pago", "values": [{"name": "Contado"}, {"name": f"2 cuotas de {gs(cuota)} Gs"}]}]
         def var(pg, pr, sku):
-            ov = [{"optionName": "Forma de pago", "name": pg}]
+            ov = [] if arabe else [{"optionName": "Forma de pago", "name": pg}]
             if tam:
                 ov = [{"optionName": "Tamaño", "name": tam}] + ov
             return {"optionValues": ov, "price": str(pr), "sku": sku, "taxable": True, "inventoryPolicy": "DENY",
@@ -190,7 +191,8 @@ def main():
             "input": {
                 "title": titulo, "vendor": marca, "productType": tipo, "tags": tags, "status": "ACTIVE",
                 "descriptionHtml": html, "productOptions": opciones,
-                "variants": [var("Contado", precio, base + "-contado"),
+                "variants": [var("Contado", precio, base)] if arabe else
+                            [var("Contado", precio, base + "-contado"),
                              var(f"2 cuotas de {gs(cuota)} Gs", total, base + "-2cuotas")],
             },
         })

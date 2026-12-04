@@ -41,3 +41,8 @@ python3 herramientas/pieza-marca/scripts/crear_perfume.py piezas/specs/<perfume>
 El mismo comando genera también `pieza-completa.png`: una sola foto con el producto, las notas al lado, el precio y el botón.
 
 Las fotos y los datos de cada perfume están en `piezas/fotos/` y `piezas/specs/`.
+
+## Cuotas en la tienda (Shopify)
+
+- **Perfumes árabes** (tipo "Árabes Premium"): **sin cuotas**. Una sola variante con el precio de contado y en la descripción solo `Precio: X Gs` (la dueña lo pidió).
+- **Perfumes de diseñador** (Botellas Enteras, Testers): opción "Forma de pago" con "Contado" y "2 cuotas de X Gs" (+10%).
