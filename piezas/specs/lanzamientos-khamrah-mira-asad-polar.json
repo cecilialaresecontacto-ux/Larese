@@ -1,0 +1,9 @@
+{
+  "linea": "Recién llegados",
+  "titulo": "Nuevos lanzamientos",
+  "productos": [
+    {"nombre": "Khamrah Mira", "marca": "Lattafa", "precio": 290000, "imagen": "../fotos/khamrah-mira.jpg"},
+    {"nombre": "Asad Polar", "marca": "Lattafa", "precio": 280000, "imagen": "../fotos/asad-polar.png"}
+  ],
+  "cta": "¡Pedí el tuyo!"
+}
