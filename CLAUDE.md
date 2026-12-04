@@ -1,8 +1,8 @@
 # LARESE STORE: reglas de diseño
 
-## Fondo blanco SIEMPRE
+## Fondo blanco (salvo el estilo color aprobado)
 
-Todas las piezas para redes (posts, historias, carruseles, portadas) van con **fondo blanco puro**, sin excepción. La dueña lo pidió así.
+Todas las piezas para redes (posts, historias, carruseles, portadas) van con **fondo blanco puro**. La única excepción es el **estilo color** de más abajo, que la dueña aprobó después.
 
 - No uses el script de la skill `larese-anuncios` tal cual: arma el fondo con el color del producto y el texto en blanco.
 - Usá la versión de fondo blanco del repo, que tiene el mismo estilo pero con texto negro y grises:
@@ -13,6 +13,12 @@ Todas las piezas para redes (posts, historias, carruseles, portadas) van con **f
 
   El spec es el mismo que el de la skill. Los campos `color` y `categoria` se ignoran, porque el fondo siempre es blanco.
 - Si armás una pieza a mano o con otra herramienta, también va con fondo blanco y textos oscuros.
+
+## Estilo color (también aprobado por la dueña)
+
+La dueña también quiere este estilo para las próximas piezas: **fondo del color del producto** (por ejemplo, caramelo para Khamrah Mira), copias del producto desenfocadas en las esquinas, el logo "larese" gigante y transparente detrás, logo larese blanco arriba, una línea chica en mayúsculas ("NUEVO LANZAMIENTO"), el nombre grande en blanco, "MARCA · ORIGINAL" debajo, el frasco grande al centro con **algunos ingredientes de sus notas al pie** (sin lista de notas), y abajo el precio grande en blanco, el botón píldora "¡Pedí el tuyo!" y el pie con WhatsApp y envíos.
+
+Es el estilo de la skill `larese-anuncios` tal cual (su `crear_pieza.py`, sin la versión de fondo blanco). Siempre en post y en historia.
 
 ## Estilo preferido para perfumes: vitrina con fondo de notas
 
