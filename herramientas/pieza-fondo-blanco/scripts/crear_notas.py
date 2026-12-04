@@ -18,6 +18,8 @@ Spec (JSON):
   "notas": {"salida": ["Menta", "Manzana verde"],
             "corazon": ["Haba tonka", "Geranio"],
             "fondo": ["Vainilla", "Cedro"]},
+  "secciones": [["INCLUYE", ["True Oud", "Gold Incense"]], ...],   # opcional: en vez de "notas",
+                                                 # hasta 3 bloques con rótulo propio (estuches con varios perfumes)
   "precio": 435000,
   "precio_antes": 480000,                        # opcional: precio anterior, dorado y tachado
   "color_antes": "#B08A3E",                      # opcional: color del precio anterior
@@ -132,14 +134,18 @@ def armar(spec, formato="post"):
     x = 600
     fl = poppins(M["rot"], "SemiBold")
     fn = playfair(M["nota"], "Regular")
-    secciones = [("SALIDA", "salida"), ("CORAZÓN", "corazon"), ("FONDO", "fondo")]
-    notas = spec.get("notas", {})
+    if spec.get("secciones"):  # rótulos propios: [[rótulo, [nota, ...]], ...]
+        notas = {str(i): lista for i, (_, lista) in enumerate(spec["secciones"][:3])}
+        secciones = [(r.upper(), str(i)) for i, (r, _) in enumerate(spec["secciones"][:3])]
+    else:
+        secciones = [("SALIDA", "salida"), ("CORAZÓN", "corazon"), ("FONDO", "fondo")]
+        notas = spec.get("notas", {})
     # con menos de 2 notas por sección la columna es más corta: se centra con el frasco
     def alto_bloque(cuantas):
         hs = [M["rot"] * 1.77 + M["paso"] * c for c in cuantas if c]
         return sum(hs) + 48 * (len(hs) - 1)
     reales = [min(2, len(notas.get(k) or [])) for _, k in secciones]
-    y = M["notas"] + (alto_bloque([2, 2, 2]) - alto_bloque(reales)) / 2
+    y = M["notas"] + (alto_bloque([2] * len(secciones)) - alto_bloque(reales)) / 2
     for i, (rotulo, clave) in enumerate(secciones):
         lista = notas.get(clave) or []
         if not lista:
