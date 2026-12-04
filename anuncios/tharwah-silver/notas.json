@@ -1,0 +1,12 @@
+{
+  "etiqueta": "Perfume · Para él",
+  "titulo": "Tharwah Silver",
+  "subtitulo": "Lattafa Pride · Eau de Parfum",
+  "notas": {"salida": ["Menta", "Notas frescas"],
+            "corazon": ["Lavanda", "Salvia"],
+            "fondo": ["Vetiver", "Maderas"]},
+  "precio": 198400,
+  "imagen": "tharwah-silver-recorte.png",
+  "color": "#1E2632",
+  "cta": "¡Pedí el tuyo!"
+}
