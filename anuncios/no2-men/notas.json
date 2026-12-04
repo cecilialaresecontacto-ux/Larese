@@ -1,0 +1,12 @@
+{
+  "etiqueta": "Perfume · Para él",
+  "titulo": "No.2 Men",
+  "subtitulo": "Alhambra · Eau de Parfum 80 ml",
+  "notas": {"salida": ["Pomelo", "Bergamota"],
+            "corazon": ["Jengibre", "Violeta"],
+            "fondo": ["Almizcle", "Sándalo"]},
+  "precio": 116100,
+  "imagen": "no2-men-recorte.png",
+  "color": "#2F3338",
+  "cta": "¡Pedí el tuyo!"
+}
