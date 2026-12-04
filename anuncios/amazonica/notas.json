@@ -1,0 +1,12 @@
+{
+  "etiqueta": "Perfume · Para él",
+  "titulo": "Amazonica",
+  "subtitulo": "Rayhaan · Eau de Parfum",
+  "notas": {"salida": ["Pomelo", "Bergamota"],
+            "corazon": ["Jengibre", "Iris"],
+            "fondo": ["Maderas", "Musgo"]},
+  "precio": 147200,
+  "imagen": "amazonica-recorte.png",
+  "color": "#1E4A22",
+  "cta": "¡Pedí el tuyo!"
+}
