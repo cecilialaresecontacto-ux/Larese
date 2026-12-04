@@ -1,5 +1,15 @@
 # LARESE STORE: reglas de diseño
 
+## Para cada perfume nuevo: mandá TODOS los diseños
+
+La dueña quiere elegir ella. A cada perfume nuevo, armá su spec en `piezas/specs/<perfume>.json` y generá todos los estilos guardados de una vez, en post y en historia:
+
+```bash
+python3 herramientas/pieza-marca/scripts/crear_todos.py piezas/specs/<perfume>.json piezas/disenos/<perfume>/
+```
+
+Genera: 1) estilo color, 2) notas al lado, 3) carrusel portada + notas, 4) clásico fondo blanco con notas y 5) vitrina con fondo de ingredientes (solo si el spec tiene `fondo_notas`, que se hace con Pletor). También genera `todos.png`, una hoja con todos juntos. Mandale `todos.png` y todos los archivos.
+
 ## Fondo blanco (salvo el estilo color aprobado)
 
 Todas las piezas para redes (posts, historias, carruseles, portadas) van con **fondo blanco puro**. La única excepción es el **estilo color** de más abajo, que la dueña aprobó después.
