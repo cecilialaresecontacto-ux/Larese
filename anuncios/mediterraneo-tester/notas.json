@@ -1,0 +1,12 @@
+{
+  "etiqueta": "Tester · Para él",
+  "titulo": "Mediterráneo Tester",
+  "subtitulo": "Antonio Banderas · Eau de Toilette 100 ml",
+  "notas": {"salida": ["Limón", "Bergamota"],
+            "corazon": ["Lavanda", "Notas verdes"],
+            "fondo": ["Cedro", "Almizcle"]},
+  "precio": 57600,
+  "imagen": "mediterraneo-tester-recorte.png",
+  "color": "#3A5A1A",
+  "cta": "¡Pedí el tuyo!"
+}
