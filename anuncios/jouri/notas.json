@@ -1,0 +1,12 @@
+{
+  "etiqueta": "Perfume · Para ella",
+  "titulo": "Jouri",
+  "subtitulo": "Lattafa · Eau de Parfum",
+  "notas": {"salida": ["Pitaya", "Frutos rojos"],
+            "corazon": ["Peonía", "Rosa"],
+            "fondo": ["Haba tonka", "Almizcle"]},
+  "precio": 137600,
+  "imagen": "jouri-recorte.png",
+  "color": "#8A2E4A",
+  "cta": "¡Pedí el tuyo!"
+}
