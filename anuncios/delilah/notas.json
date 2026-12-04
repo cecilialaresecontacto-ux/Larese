@@ -1,0 +1,12 @@
+{
+  "etiqueta": "Perfume · Para ella",
+  "titulo": "Delilah",
+  "subtitulo": "Maison Alhambra · Eau de Parfum 100 ml",
+  "notas": {"salida": ["Lichi", "Ruibarbo"],
+            "corazon": ["Rosa", "Peonía"],
+            "fondo": ["Vainilla", "Almizcle"]},
+  "precio": 163200,
+  "imagen": "delilah-recorte.png",
+  "color": "#9A4A62",
+  "cta": "¡Pedí el tuyo!"
+}
