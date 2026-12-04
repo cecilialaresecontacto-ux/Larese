@@ -1,0 +1,13 @@
+{
+  "titulo": "Ameerat Al Arab",
+  "marca": "Asdaaf",
+  "tipo": "Eau de Parfum 100 ml",
+  "para": "Para ella",
+  "imagen": "../fotos/ameerat-al-arab.png",
+  "precio": 135000,
+  "notas": [
+    ["Salida", ["Grosella negra", "Frutilla"]],
+    ["Corazón", ["Jazmín", "Rosa"]],
+    ["Fondo", ["Almizcle", "Gamuza", "Vainilla"]]
+  ]
+}
