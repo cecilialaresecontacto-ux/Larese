@@ -23,6 +23,7 @@ Spec (JSON):
   "precio": 435000,
   "precio_antes": 480000,                        # opcional: precio anterior, dorado y tachado
   "color_antes": "#B08A3E",                      # opcional: color del precio anterior
+  "precio_nota": "Por unidad: Gs. 140.800",      # opcional: línea chica debajo del precio
   "imagen": "foto.png",                          # ideal: fondo blanco o PNG recortado
   "color": "#123A44",                            # acento: logo, título, botón y pie
   "cta": "¡Pedí el tuyo!",
@@ -165,6 +166,9 @@ def armar(spec, formato="post"):
             d.line((x, y, x + 70, y), fill=acento, width=2)
             y += 34
 
+    # con "precio_nota" se hace lugar para una línea chica debajo del precio
+    if spec.get("precio_nota"):
+        M = dict(M, precio=M["precio"] - 14, boton=M["boton"] + 14, pie=M["pie"] + 8)
     # precio (con "precio_antes" se muestra a la izquierda, más chico, dorado y tachado)
     fp = poppins(72, "Regular")
     precio = guaranies(spec.get("precio")) or ""
@@ -183,6 +187,10 @@ def armar(spec, formato="post"):
         d.text((x0 + wa + gap, M["precio"]), precio, font=fp, fill=acento)
     else:
         txt(d, cx, M["precio"], precio, fp, acento)
+
+    if spec.get("precio_nota"):
+        fnota = poppins(28, "Medium")
+        txt(d, cx, M["precio"] + 90, spec["precio_nota"], fnota, suave)
 
     # botón
     cta = spec.get("cta", "¡Pedí el tuyo!")

@@ -2,10 +2,30 @@
   "etiqueta": "Estuche de regalo · Unisex",
   "titulo": "Colección Carolina Herrera",
   "subtitulo": "Carolina Herrera New York · 5 perfumes",
-  "secciones": [["Amaderados", ["True Oud", "Sandal Ruby"]],
-                ["Oriental", ["Gold Incense"]],
-                ["Cuero y tabaco", ["Stallion Leather", "Mystery Tobacco"]]],
+  "secciones": [
+    [
+      "Amaderados",
+      [
+        "True Oud",
+        "Sandal Ruby"
+      ]
+    ],
+    [
+      "Oriental",
+      [
+        "Gold Incense"
+      ]
+    ],
+    [
+      "Cuero y tabaco",
+      [
+        "Stallion Leather",
+        "Mystery Tobacco"
+      ]
+    ]
+  ],
   "precio": 640000,
+  "precio_nota": "Por unidad: Gs. 140.800",
   "imagen": "ch-coleccion-set-recorte.png",
   "color": "#2A2318",
   "cta": "¡Pedí el tuyo!"
