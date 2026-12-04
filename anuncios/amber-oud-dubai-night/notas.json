@@ -1,0 +1,12 @@
+{
+  "etiqueta": "Perfume · Unisex",
+  "titulo": "Amber Oud Dubai Night",
+  "subtitulo": "Al Haramain · Extrait de Parfum 100 ml",
+  "notas": {"salida": ["Bergamota", "Especias"],
+            "corazon": ["Rosa", "Azafrán"],
+            "fondo": ["Oud", "Ámbar"]},
+  "precio": 245100,
+  "imagen": "amber-oud-dubai-night-recorte.png",
+  "color": "#1E2A5E",
+  "cta": "¡Pedí el tuyo!"
+}
