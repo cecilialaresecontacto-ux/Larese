@@ -1,0 +1,12 @@
+{
+  "etiqueta": "Perfume · Para ella",
+  "titulo": "Inizio For Her",
+  "subtitulo": "Fragrance World · Eau de Parfum 100 ml",
+  "notas": {"salida": ["Pera", "Frutilla"],
+            "corazon": ["Jazmín", "Praliné"],
+            "fondo": ["Vainilla", "Ámbar gris"]},
+  "precio": 137600,
+  "imagen": "inizio-for-her-recorte.png",
+  "color": "#9A4A36",
+  "cta": "¡Pedí el tuyo!"
+}
