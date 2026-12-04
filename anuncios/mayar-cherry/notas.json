@@ -1,0 +1,12 @@
+{
+  "etiqueta": "Perfume · Unisex",
+  "titulo": "Mayar Cherry Intense",
+  "subtitulo": "Lattafa · Eau de Parfum 100 ml",
+  "notas": {"salida": ["Frutilla", "Bergamota"],
+            "corazon": ["Mermelada de cereza", "Cacao"],
+            "fondo": ["Vainilla", "Ámbar"]},
+  "precio": 115200,
+  "imagen": "mayar-cherry-recorte.png",
+  "color": "#7A1424",
+  "cta": "¡Pedí el tuyo!"
+}
