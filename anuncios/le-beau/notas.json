@@ -1,0 +1,12 @@
+{
+  "etiqueta": "Perfume · Para él",
+  "titulo": "Le Beau",
+  "subtitulo": "Jean Paul Gaultier · Eau de Toilette",
+  "notas": {"salida": ["Bergamota"],
+            "corazon": ["Coco"],
+            "fondo": ["Haba tonka"]},
+  "precio": 439850,
+  "imagen": "le-beau-recorte.png",
+  "color": "#0E4652",
+  "cta": "¡Pedí el tuyo!"
+}
