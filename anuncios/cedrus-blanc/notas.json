@@ -1,0 +1,12 @@
+{
+  "etiqueta": "Perfume · Unisex",
+  "titulo": "Cedrus Blanc",
+  "subtitulo": "Rayhaan · Eau de Parfum 100 ml",
+  "notas": {"salida": ["Bergamota", "Notas cítricas"],
+            "corazon": ["Iris", "Notas blancas"],
+            "fondo": ["Cedro", "Almizcle"]},
+  "precio": 261400,
+  "imagen": "cedrus-blanc-recorte.png",
+  "color": "#2A2C30",
+  "cta": "¡Pedí el tuyo!"
+}
