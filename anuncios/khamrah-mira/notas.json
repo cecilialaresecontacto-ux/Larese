@@ -1,0 +1,12 @@
+{
+  "etiqueta": "Perfume · Para ella",
+  "titulo": "Khamrah Mira",
+  "subtitulo": "Lattafa · Eau de Parfum",
+  "notas": {"salida": ["Grosella roja", "Canela"],
+            "corazon": ["Castaña", "Jazmín"],
+            "fondo": ["Vainilla", "Almizcle"]},
+  "precio": 239000,
+  "imagen": "khamrah-mira-recorte.png",
+  "color": "#8A3E1A",
+  "cta": "¡Pedí el tuyo!"
+}
