@@ -1,0 +1,12 @@
+{
+  "etiqueta": "Perfume · Para él",
+  "titulo": "Hawas Black",
+  "subtitulo": "Rasasi · For Him",
+  "notas": {"salida": ["Manzana verde", "Bergamota"],
+            "corazon": ["Ananá", "Menta"],
+            "fondo": ["Abedul", "Musgo"]},
+  "precio": 166400,
+  "imagen": "hawas-black-recorte.png",
+  "color": "#3A2A22",
+  "cta": "¡Pedí el tuyo!"
+}
