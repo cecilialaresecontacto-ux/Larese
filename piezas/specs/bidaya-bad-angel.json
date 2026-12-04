@@ -1,0 +1,13 @@
+{
+  "titulo": "Bad Angel",
+  "marca": "Bidaya Parfums",
+  "tipo": "Eau de Parfum 100 ml",
+  "para": "Para ella",
+  "imagen": "../fotos/bidaya-bad-angel.png",
+  "precio": 194000,
+  "notas": [
+    ["Salida", ["Damasco", "Mandarina", "Durazno"]],
+    ["Corazón", ["Frangipani", "Jazmín", "Frutilla silvestre"]],
+    ["Fondo", ["Ámbar", "Madera ambarada", "Pachulí"]]
+  ]
+}
