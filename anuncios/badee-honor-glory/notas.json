@@ -1,0 +1,12 @@
+{
+  "etiqueta": "Perfume · Unisex",
+  "titulo": "Honor & Glory",
+  "subtitulo": "Lattafa · Badee Al Oud · Eau de Parfum",
+  "notas": {"salida": ["Ananá", "Pimienta"],
+            "corazon": ["Crème brûlée", "Canela"],
+            "fondo": ["Vainilla", "Sándalo"]},
+  "precio": 122550,
+  "imagen": "badee-honor-glory-recorte.png",
+  "color": "#7A5A1E",
+  "cta": "¡Pedí el tuyo!"
+}
