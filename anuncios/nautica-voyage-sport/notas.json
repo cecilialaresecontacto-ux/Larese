@@ -1,0 +1,12 @@
+{
+  "etiqueta": "Perfume · Para él",
+  "titulo": "Voyage Sport",
+  "subtitulo": "Nautica · Eau de Toilette 100 ml",
+  "notas": {"salida": ["Notas marinas", "Limón"],
+            "corazon": ["Menta", "Lavanda"],
+            "fondo": ["Almizcle", "Cedro"]},
+  "precio": 103200,
+  "imagen": "nautica-voyage-sport-recorte.png",
+  "color": "#1E2A86",
+  "cta": "¡Pedí el tuyo!"
+}
