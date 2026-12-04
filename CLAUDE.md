@@ -62,4 +62,4 @@ Las fotos y los datos de cada perfume están en `piezas/fotos/` y `piezas/specs/
 
 - **Perfumes árabes** (tipo "Árabes Premium"): **sin cuotas**. Una sola variante con el precio de contado y en la descripción solo `Precio: X Gs` (la dueña lo pidió).
 - **Perfumes de diseñador** (Botellas Enteras, Testers): opción "Forma de pago" con "Contado" y "2 cuotas de X Gs" (+10%).
-- **Recién llegados**: colección automática por la etiqueta `Recién llegado` (está en el menú principal). A cada perfume nuevo que se cargue, ponerle esa etiqueta.
+- **Recién llegados**: colección automática por la etiqueta `Recién llegado` (está en el menú principal). Poné esa etiqueta **solo a los productos que la dueña diga que son recién llegados**, no a todo lo que se carga.
