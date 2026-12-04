@@ -14,7 +14,8 @@ Spec (JSON):
   "linea": "Recién llegados",
   "titulo": "Nuevos lanzamientos",
   "productos": [{"nombre": "Khamrah Mira", "marca": "Lattafa", "precio": 290000, "imagen": "../fotos/khamrah-mira.jpg"}, ...],
-  "cta": "¡Pedí el tuyo!"
+  "cta": "¡Pedí el tuyo!",
+  "fondo_facha": true                      # opcional: panel bordó de lujo detrás de los productos
 }
 """
 import json
@@ -53,6 +54,48 @@ def pegar(img, prod, caja):
     img.alpha_composite(p, (px, py))
 
 
+def panel_facha(w, h, seed=7):
+    """Panel de lujo: degradé bordó con foco de luz, destellos dorados y piso brillante."""
+    import numpy as np
+    rng = np.random.default_rng(seed)
+    yy, xx = np.mgrid[0:h, 0:w].astype(float)
+    # foco desde arriba al centro
+    d = np.sqrt(((xx - w / 2) / (w * 0.62)) ** 2 + ((yy - h * 0.28) / (h * 0.75)) ** 2)
+    t = np.clip(d, 0, 1)[..., None]
+    claro = np.array([128, 34, 52.])
+    oscuro = np.array([28, 4, 9.])
+    arr = claro * (1 - t) ** 1.4 + oscuro * (1 - (1 - t) ** 1.4)
+    img = Image.fromarray(arr.clip(0, 255).astype("uint8"), "RGB").convert("RGBA")
+    # piso brillante
+    piso = Image.new("L", (w, h), 0)
+    ImageDraw.Draw(piso).ellipse((w * 0.04, h * 0.80, w * 0.96, h * 1.08), fill=120)
+    img.alpha_composite(cp.capa_color(piso.filter(ImageFilter.GaussianBlur(30)), (210, 150, 120), 0.35))
+    # rayos de luz suaves
+    rayos = Image.new("L", (w, h), 0)
+    dr = ImageDraw.Draw(rayos)
+    for k in (-0.22, 0, 0.22):
+        dr.polygon([(w / 2 + k * w * 0.2, -10), (w / 2 + k * w * 1.6 - w * 0.12, h), (w / 2 + k * w * 1.6 + w * 0.12, h)], fill=60)
+    img.alpha_composite(cp.capa_color(rayos.filter(ImageFilter.GaussianBlur(40)), (255, 220, 200), 0.18))
+    # destellos dorados (bokeh)
+    capa = Image.new("RGBA", (w, h), (0, 0, 0, 0))
+    dc = ImageDraw.Draw(capa)
+    for _ in range(38):
+        x, y = rng.uniform(0, w), rng.uniform(0, h * 0.75)
+        r = rng.uniform(3, 16)
+        a = int(rng.uniform(40, 130))
+        dc.ellipse((x - r, y - r, x + r, y + r), fill=(240, 200, 140, a))
+    img.alpha_composite(capa.filter(ImageFilter.GaussianBlur(3)))
+    for _ in range(60):
+        x, y = rng.uniform(0, w), rng.uniform(0, h * 0.8)
+        r = rng.uniform(0.8, 2.2)
+        dc2 = ImageDraw.Draw(img)
+        dc2.ellipse((x - r, y - r, x + r, y + r), fill=(255, 235, 200, int(rng.uniform(120, 230))))
+    m = Image.new("L", (w, h), 0)
+    ImageDraw.Draw(m).rounded_rectangle((0, 0, w - 1, h - 1), radius=34, fill=255)
+    img.putalpha(m)
+    return img
+
+
 def armar(spec, fotos, formato="post"):
     M = MEDIDAS[formato]
     W, H = M["size"]
@@ -84,18 +127,25 @@ def armar(spec, fotos, formato="post"):
     fm = poppins("Medium", M["mar"])
     alto_textos = cp.alto_linea(poppins("Bold", M["nom"]), 0.95) * 2 + cp.alto_linea(fm, 1.3) + cp.alto_linea(fp, 1.0)
     y_prod1 = y_btn - M["cta"] * 1.0 - alto_textos - 20
-    cp.marca_de_agua(img, (y + y_prod1) / 2)
+    facha = spec.get("fondo_facha")
+    if facha:
+        px0, py0, px1, py1 = 30, int(y) - 10, W - 30, int(y_prod1) + 40
+        img.alpha_composite(panel_facha(px1 - px0, py1 - py0), (px0, py0))
+        y += 30
+    else:
+        cp.marca_de_agua(img, (y + y_prod1) / 2)
     d = ImageDraw.Draw(img)
 
     for i, (datos, foto) in enumerate(zip(spec["productos"], fotos)):
         x = 30 + ancho_col * (i + 0.5)
         prod, _ = cp.cargar_producto(foto)
-        pegar(img, prod, (x - ancho_col / 2 + 20, y, x + ancho_col / 2 - 20, y_prod1))
+        pad = 50 if facha else 20
+        pegar(img, prod, (x - ancho_col / 2 + pad, y + (10 if facha else 0), x + ancho_col / 2 - pad, y_prod1 - (10 if facha else 0)))
         d = ImageDraw.Draw(img)
-        if i:
+        if i and not facha:
             lx = 30 + ancho_col * i
             d.line((lx, y + 40, lx, y_prod1 + alto_textos), fill=LINEA, width=2)
-        yy = y_prod1 + 24
+        yy = y_prod1 + (62 if facha else 24)
         for tam in range(M["nom"], 22, -2):
             fn = poppins("Bold", tam)
             ln = cp.envolver(d, datos["nombre"].upper(), fn, ancho_col - 40)
