@@ -1,0 +1,45 @@
+{
+ "etiqueta": "Perfume · Para él",
+ "titulo": "Importado o árabe",
+ "subtitulo": "Dos perfumes · un mismo estilo",
+ "notas": [
+  [
+   "Salida",
+   [
+    "Incienso"
+   ]
+  ],
+  [
+   "Corazón",
+   [
+    "Pachulí"
+   ]
+  ],
+  [
+   "Fondo",
+   [
+    "Cedro"
+   ]
+  ]
+ ],
+ "frascos": [
+  {
+   "foto": "boss.webp",
+   "tipo": "Importado",
+   "nombre": "Bottled Absolu",
+   "detalle": "Dupe de Boss",
+   "escala": 1.0
+  },
+  {
+   "foto": "asad.png",
+   "tipo": "Árabe",
+   "nombre": "Asad Elixir",
+   "detalle": "Lattafa · 100 ml",
+   "escala": 1.0
+  }
+ ],
+ "cta": "¡Pedí el tuyo!",
+ "formato": "post",
+ "precio": 164100,
+ "tam_nombre": 48
+}
