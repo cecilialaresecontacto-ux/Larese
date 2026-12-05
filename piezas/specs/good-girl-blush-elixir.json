@@ -1,0 +1,13 @@
+{
+  "titulo": "Good Girl Blush Elixir",
+  "marca": "Carolina Herrera",
+  "tipo": "Eau de Parfum Elixir 80 ml",
+  "para": "Para ella",
+  "imagen": "../fotos/good-girl-blush-elixir.png",
+  "precio": 630500,
+  "notas": [
+    ["Salida", ["Bergamota", "Mandarina", "Almendra amarga"]],
+    ["Corazón", ["Rosa", "Ylang ylang"]],
+    ["Fondo", ["Vainilla", "Pachulí"]]
+  ]
+}

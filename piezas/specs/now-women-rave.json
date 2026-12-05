@@ -1,0 +1,34 @@
+{
+  "titulo": "Now Women",
+  "marca": "Rave",
+  "detalle": "Floral frutal gourmand",
+  "imagen": "../fotos/now-women-rave.jpg",
+  "precio": 102500,
+  "notas": [
+    [
+      "Salida",
+      [
+        "Frutos rojos",
+        "Naranja"
+      ]
+    ],
+    [
+      "Corazón",
+      [
+        "Malvavisco",
+        "Lirio de los valles",
+        "Jazmín"
+      ]
+    ],
+    [
+      "Fondo",
+      [
+        "Vainilla",
+        "Musgo",
+        "Almizcle"
+      ]
+    ]
+  ],
+  "tipo": "Eau de Parfum",
+  "para": "Para ella"
+}

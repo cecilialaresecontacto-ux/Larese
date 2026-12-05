@@ -1,0 +1,13 @@
+{
+  "titulo": "My Way",
+  "marca": "Giorgio Armani",
+  "tipo": "Eau de Parfum",
+  "para": "Para ella",
+  "imagen": "../fotos/armani-my-way.png",
+  "precio": 752000,
+  "notas": [
+    ["Salida", ["Bergamota", "Azahar"]],
+    ["Corazón", ["Nardo", "Jazmín sambac"]],
+    ["Fondo", ["Vainilla", "Almizcle blanco", "Cedro"]]
+  ]
+}

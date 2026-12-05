@@ -1,0 +1,13 @@
+{
+  "titulo": "Very Good Girl Elixir",
+  "marca": "Carolina Herrera",
+  "tipo": "Eau de Parfum 80 ml",
+  "para": "Para ella",
+  "imagen": "../fotos/very-good-girl-elixir.jpg",
+  "precio": 588800,
+  "notas": [
+    ["Salida", ["Cereza negra", "Almendra amarga"]],
+    ["Corazón", ["Rosa roja", "Nardo"]],
+    ["Fondo", ["Vainilla", "Cacao"]]
+  ]
+}

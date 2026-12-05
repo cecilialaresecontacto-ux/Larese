@@ -1,0 +1,13 @@
+{
+  "titulo": "Hawas Ice Freeze",
+  "marca": "Rasasi",
+  "tipo": "Eau de Parfum 100 ml",
+  "para": "Para él",
+  "imagen": "../fotos/hawas-ice-freeze.png",
+  "precio": 327000,
+  "notas": [
+    ["Salida", ["Mandarina", "Naranja", "Bergamota"]],
+    ["Corazón", ["Jengibre", "Lirio de los valles", "Menta"]],
+    ["Fondo", ["Almizcle", "Sándalo", "Ámbar gris"]]
+  ]
+}

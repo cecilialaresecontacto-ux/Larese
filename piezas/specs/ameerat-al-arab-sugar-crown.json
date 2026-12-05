@@ -1,0 +1,40 @@
+{
+  "titulo": "Ameerat Al Arab Sugar Crown",
+  "marca": "Asdaaf",
+  "tipo": "Eau de Parfum 100 ml",
+  "para": "Para ella",
+  "imagen": "../fotos/ameerat-al-arab-sugar-crown.jpg",
+  "precio": 140000,
+  "notas": [
+    [
+      "Salida",
+      [
+        "Naranja confitada",
+        "Pera"
+      ]
+    ],
+    [
+      "Corazón",
+      [
+        "Jazmín",
+        "Algodón de azúcar"
+      ]
+    ],
+    [
+      "Fondo",
+      [
+        "Crema de vainilla",
+        "Ládano",
+        "Haba tonka",
+        "Pachulí"
+      ]
+    ]
+  ],
+  "fondo_notas": "../fondos-notas/ameerat-al-arab-sugar-crown.png",
+  "recorte": [
+    0,
+    0,
+    1080,
+    998
+  ]
+}

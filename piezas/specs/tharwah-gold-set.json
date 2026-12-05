@@ -1,0 +1,13 @@
+{
+  "titulo": "Tharwah Gold",
+  "marca": "Lattafa Pride",
+  "tipo": "EDP 100 ml + 20 ml + spray 200 ml",
+  "linea": "Set de regalo · Unisex",
+  "imagen": "../fotos/tharwah-gold-set.png",
+  "precio": 298000,
+  "notas": [
+    ["Salida", ["Lavanda", "Bergamota"]],
+    ["Corazón", ["Azahar", "Jazmín"]],
+    ["Fondo", ["Vainilla", "Vetiver", "Ámbar"]]
+  ]
+}

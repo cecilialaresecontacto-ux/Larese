@@ -1,0 +1,13 @@
+{
+  "titulo": "Hayaati Gold Elixir",
+  "marca": "Lattafa",
+  "tipo": "Eau de Parfum 100 ml",
+  "para": "Unisex",
+  "imagen": "../fotos/hayaati-gold-elixir.jpg",
+  "precio": 83200,
+  "notas": [
+    ["Salida", ["Bergamota", "Pomelo", "Cassis"]],
+    ["Corazón", ["Cuero", "Durazno", "Azafrán"]],
+    ["Fondo", ["Vainilla", "Ámbar", "Almizcle", "Vetiver"]]
+  ]
+}
