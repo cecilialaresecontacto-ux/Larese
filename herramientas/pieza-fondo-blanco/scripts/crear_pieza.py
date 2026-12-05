@@ -27,6 +27,8 @@ Spec (JSON). Solo "formato" y "titulo" son obligatorios:
   "color": "#D4848C",                     # opcional: fuerza el color de fondo
   "categoria": "perfume",                 # perfume | joya | maquillaje | cosmetico | electronica
   "cta": "¡Pedí el tuyo!",                # texto del botón
+  "notas": [["Salida", "Mandarina y naranja"], ["Corazón", "Caramelo"], ["Fondo", "Ambroxan"]],
+                                          # opcional: notas en columnas bajo el título
   "gancho": "...",                        # solo portada: frase grande en lugar del título
   "slides": [ {...}, {...} ]              # solo carrusel: un spec de post por slide
 }
@@ -464,6 +466,10 @@ def armar(spec):
     if spec.get("subtitulo"):
         fs, ls, _ = ajustar(d, spec["subtitulo"].upper(), M["sub"], M["sub"] * 0.7, w - 180, 2, b"Medium", 0.04)
         arriba += alto_linea(fs, 1.15) * len(ls) + 6
+    notas = spec.get("notas") or []
+    if notas:
+        fnl, fnn = fuente(M["sub"] * 0.68, b"SemiBold"), fuente(M["sub"] * 0.86, b"Medium")
+        arriba += M["sub"] * 0.7 + alto_linea(fnl, 1.25) + alto_linea(fnn, 1.1) * 2
 
     # --- bloque de abajo (medición) ---
     pie_y = h - M["pie_y"] - M["pie"] * 2.1 if M["pie_y"] else h
@@ -517,6 +523,21 @@ def armar(spec):
         for l in ls:
             txt(d, cx, y, l, fs, GRIS, esp=M["sub"] * 0.04)
             y += alto_linea(fs, 1.15)
+    if notas:  # SALIDA / CORAZÓN / FONDO en columnas, con líneas finas entre ellas
+        y += M["sub"] * 0.7
+        x0, x1 = w * 0.07, w * 0.93
+        col = (x1 - x0) / len(notas)
+        alto_bloque = alto_linea(fnl, 1.25) + alto_linea(fnn, 1.1) * 2
+        for i, (etiqueta_nota, texto_nota) in enumerate(notas):
+            c = x0 + col * (i + 0.5)
+            if i:
+                d.line((x0 + col * i, y + 4, x0 + col * i, y + alto_bloque - 4), fill=(226, 214, 211), width=2)
+            txt(d, c, y, etiqueta_nota.upper(), fnl, GRANATE, esp=fnl.size * 0.3)
+            lineas = [l for parte in texto_nota.split("\n") for l in envolver(d, parte, fnn, col - 26)][:2]
+            yy = y + alto_linea(fnl, 1.25)
+            for l in lineas:
+                txt(d, c, yy, l, fnn, TEXTO)
+                yy += alto_linea(fnn, 1.1)
 
     # --- bloque de abajo ---
     if formato == "portada":
