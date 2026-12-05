@@ -1,10 +1,15 @@
 #!/usr/bin/env python3
 """
-Pieza doble: Angélique Noire (importado) y Beyond Precious (árabe) juntos, fondo blanco.
-Usa el armado de crear_pieza.py y reemplaza la foto por los dos frascos con su etiqueta abajo.
+Pieza doble de LARESE STORE: dos perfumes juntos (por ejemplo uno importado y otro árabe),
+fondo blanco y tipografía de la marca. Usa el armado de crear_pieza.py y reemplaza la foto
+por los dos frascos, cada uno con su píldora granate y su nombre abajo.
 
 Uso:
-    python3 crear_duo.py spec.json salida.png
+    python3 herramientas/pieza-duo/crear_duo.py spec.json salida.png
+
+Spec: el mismo de crear_pieza.py (etiqueta, titulo, subtitulo, notas, precio, cta, formato)
+más "frascos": [{"foto", "tipo", "nombre", "detalle", "escala"}, ...] y "tam_nombre".
+Ejemplo: duo-angelique-beyond/post-273400.json
 """
 import json
 import os
@@ -13,15 +18,15 @@ import sys
 from PIL import Image, ImageDraw, ImageFilter
 
 AQUI = os.path.dirname(os.path.abspath(__file__))
-sys.path.insert(0, os.path.join(AQUI, "..", "herramientas", "pieza-fondo-blanco", "scripts"))
+sys.path.insert(0, os.path.join(AQUI, "..", "pieza-fondo-blanco", "scripts"))
 import crear_pieza as cp  # noqa: E402
 
 
-def frascos(spec, tam_txt):
+def frascos(spec, tam_txt, base_dir):
     """Los frascos lado a lado con la píldora granate y el nombre abajo (PNG transparente)."""
     items = []
     for f in spec["frascos"]:
-        p, _ = cp.cargar_producto(os.path.join(AQUI, f["foto"]))
+        p, _ = cp.cargar_producto(os.path.join(base_dir, f["foto"]))
         alto = int(900 * f.get("escala", 1.0))
         p = p.resize((int(p.width * alto / p.height), alto), Image.LANCZOS)
         items.append((p, f))
@@ -76,8 +81,9 @@ def main():
         sys.exit(1)
     with open(sys.argv[1], encoding="utf-8") as fh:
         spec = json.load(fh)
-    tmp = os.path.join(AQUI, f".frascos-{spec['formato']}.png")
-    frascos(spec, spec.get("tam_nombre", 40)).save(tmp)
+    base_dir = os.path.dirname(os.path.abspath(sys.argv[1]))
+    tmp = os.path.join(base_dir, f".frascos-{spec['formato']}.png")
+    frascos(spec, spec.get("tam_nombre", 40), base_dir).save(tmp)
     spec["imagen"] = tmp
     cp.pegar_producto = pegar_sin_sombra
     cp.MEDIDAS[spec["formato"]]["lineas"] = 1  # título en un solo renglón, más lugar para los frascos
