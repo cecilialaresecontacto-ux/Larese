@@ -1,0 +1,12 @@
+{
+  "etiqueta": "Estuche de regalo · Para ella",
+  "titulo": "Crystal Emerald",
+  "subtitulo": "Versace · EDP + gel de ducha + loción + neceser",
+  "notas": {"salida": ["Durazno", "Bergamota"],
+            "corazon": ["Jazmín", "Sorbete de frambuesa"],
+            "fondo": ["Almizcle blanco", "Haba tonka"]},
+  "precio": 601000,
+  "imagen": "crystal-emerald-set-recorte.png",
+  "color": "#0E5E52",
+  "cta": "¡Pedí el tuyo!"
+}
