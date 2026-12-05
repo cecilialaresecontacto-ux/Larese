@@ -1,0 +1,15 @@
+{
+  "titulo": "Crystal Emerald",
+  "marca": "Versace",
+  "tipo": "Kit EDP 90 ml",
+  "para": "Para ella",
+  "etiqueta": "Kit de regalo",
+  "color": "#0F6E5E",
+  "imagen": "../fotos/versace-crystal-emerald-kit.png",
+  "precio": 602000,
+  "notas": [
+    ["Salida", ["Bergamota", "Durazno", "Pimienta rosa"]],
+    ["Corazón", ["Rosa", "Jazmín", "Frambuesa"]],
+    ["Fondo", ["Haba tonka", "Almizcle blanco", "Incienso"]]
+  ]
+}
