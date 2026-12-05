@@ -23,6 +23,7 @@ Spec (JSON). Solo "formato" y "titulo" son obligatorios:
   "precio_anterior": 50000,               # opcional, se muestra tachado
   "descuento": "-20%",                    # opcional, sello blanco
   "imagen": "producto.png",               # foto del producto (ideal: fondo blanco o PNG recortado)
+  "recorte": [x0, y0, x1, y1],            # opcional: parte de la foto a mostrar si va en recuadro
   "elementos": ["flor.png"],              # opcional: imágenes extra para las esquinas desenfocadas
   "color": "#D4848C",                     # opcional: fuerza el color de fondo
   "categoria": "perfume",                 # perfume | joya | maquillaje | cosmetico | electronica
@@ -441,6 +442,8 @@ def armar(spec):
     M = MEDIDAS[formato]
 
     prod, recortado = cargar_producto(spec.get("imagen"))
+    if prod is not None and not recortado and spec.get("recorte"):
+        prod = prod.crop(tuple(spec["recorte"]))  # parte de la foto que se ve en el recuadro
     if spec.get("color"):
         color = hex_a_rgb(spec["color"])
     else:
