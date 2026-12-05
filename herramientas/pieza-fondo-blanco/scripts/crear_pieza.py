@@ -2,7 +2,7 @@
 """
 Genera piezas visuales de LARESE STORE como PNG.
 
-Estilo (tipografía de la marca: cursiva granate + título serif + Poppins): fondo de un solo color que combina con el producto, producto recortado y grande
+Estilo (tipografía de la marca: cursiva + título en Poppins negrita y mayúsculas): fondo de un solo color que combina con el producto, producto recortado y grande
 en el centro, copias desenfocadas del producto en las esquinas para dar profundidad,
 el logo "larese" gigante y transparente detrás, texto blanco en Poppins
 (títulos en mayúsculas y gruesos), botón tipo píldora y pie con íconos.
@@ -27,7 +27,7 @@ Spec (JSON). Solo "formato" y "titulo" son obligatorios:
   "color": "#D4848C",                     # opcional: fuerza el color de fondo
   "categoria": "perfume",                 # perfume | joya | maquillaje | cosmetico | electronica
   "cta": "¡Pedí el tuyo!",                # texto del botón
-  "notas": [["Salida", "Mandarina y naranja"], ["Corazón", "Caramelo"], ["Fondo", "Ambroxan"]],
+  "notas": [["Salida", ["Mandarina", "Naranja"]], ["Corazón", ["Caramelo"]], ["Fondo", ["Ambroxan"]]],
                                           # opcional: notas en columnas bajo el título
   "gancho": "...",                        # solo portada: frase grande en lugar del título
   "slides": [ {...}, {...} ]              # solo carrusel: un spec de post por slide
@@ -85,7 +85,7 @@ def fuente(tam, peso=b"Bold"):
 
     "Serif"   -> Playfair Display Medium (títulos y precios)
     "Cursiva" -> Pinyon Script (línea de acento, ej. la marca o "Combo limitado")
-    Medium, SemiBold, Bold o ExtraBold -> Poppins (textos chicos, píldoras, botones, pie)
+    Light, Medium, SemiBold, Bold o ExtraBold -> Poppins (título, precio, notas, botones, pie)
     """
     nombre = peso.decode() if isinstance(peso, bytes) else peso
     if nombre == "Serif":
@@ -94,7 +94,7 @@ def fuente(tam, peso=b"Bold"):
         return f
     if nombre == "Cursiva":
         return ImageFont.truetype(os.path.join(FUENTES_EXTRA, "PinyonScript-Regular.ttf"), int(tam))
-    if nombre not in ("Medium", "SemiBold", "Bold", "ExtraBold"):
+    if nombre not in ("Light", "Medium", "SemiBold", "Bold", "ExtraBold"):
         nombre = "Bold"
     return ImageFont.truetype(os.path.join(FUENTES, f"Poppins-{nombre}.ttf"), int(tam))
 
@@ -407,7 +407,7 @@ def precio(img, cx, y, spec, tam):
         d.line((cx - w2 / 2 - 4, y + a * 0.62, cx + w2 / 2 + 4, y + a * 0.62), fill=claro, width=3)
         y += alto_linea(f2, 1.05)
     if actual:
-        f = fuente(tam, b"Serif")
+        f = fuente(tam, b"SemiBold")
         txt(ImageDraw.Draw(img), cx, y, actual, f)
         y += alto_linea(f, 1.05)
     return y
@@ -418,7 +418,7 @@ def alto_precio(spec, tam):
     if spec.get("precio_anterior"):
         al += alto_linea(fuente(tam * 0.46, b"Medium"), 1.05)
     if spec.get("precio"):
-        al += alto_linea(fuente(tam, b"Serif"), 1.05)
+        al += alto_linea(fuente(tam, b"SemiBold"), 1.05)
     return al
 
 
@@ -455,21 +455,22 @@ def armar(spec):
 
     # --- bloque de arriba (medición) ---
     titulo = spec.get("gancho") if (formato == "portada" and spec.get("gancho")) else spec.get("titulo", "")
-    ft, lt, esp_t = ajustar(d, titulo, M["tit"][0], M["tit"][1], w - 130, M["lineas"], b"Serif", 0.0)
+    ft, lt, esp_t = ajustar(d, titulo.upper(), M["tit"][0], M["tit"][1], w - 130, M["lineas"], b"Bold", 0.0)
     logo_m = logo_mascara("texto", M["logo_w"])
     y_texto = M["logo_y"] + logo_m.height + M["eti"] * 1.3
     arriba = y_texto
     if spec.get("etiqueta"):
         arriba += alto_linea(fuente(M["eti"] * 1.8, b"Cursiva"), 0.85)
-    arriba += alto_linea(ft, 0.92) * len(lt)
+    arriba += alto_linea(ft, 0.86) * len(lt)
     fs, ls = None, []
     if spec.get("subtitulo"):
         fs, ls, _ = ajustar(d, spec["subtitulo"].upper(), M["sub"], M["sub"] * 0.7, w - 180, 2, b"Medium", 0.04)
         arriba += alto_linea(fs, 1.15) * len(ls) + 6
     notas = spec.get("notas") or []
     if notas:
-        fnl, fnn = fuente(M["sub"] * 0.68, b"SemiBold"), fuente(M["sub"] * 0.86, b"Medium")
-        arriba += M["sub"] * 0.7 + alto_linea(fnl, 1.25) + alto_linea(fnn, 1.1) * 2
+        fnl, fnn = fuente(M["sub"] * 0.7, b"SemiBold"), fuente(M["sub"] * 0.95, b"Light")
+        lineas_notas = max(len(t) if isinstance(t, list) else 2 for _, t in notas)
+        arriba += M["sub"] * 0.8 + alto_linea(fnl, 1.35) + alto_linea(fnn, 1.08) * lineas_notas
 
     # --- bloque de abajo (medición) ---
     pie_y = h - M["pie_y"] - M["pie"] * 2.1 if M["pie_y"] else h
@@ -511,33 +512,36 @@ def armar(spec):
     d = ImageDraw.Draw(img)
     img.alpha_composite(capa_color(logo_m, GRANATE), (int(cx - logo_m.width / 2), M["logo_y"]))
     y = y_texto
-    if spec.get("etiqueta"):  # en cursiva granate, sin mayúsculas
+    if spec.get("etiqueta"):  # en cursiva, sin mayúsculas ("Perfume · Para él")
         fe = fuente(M["eti"] * 1.8, b"Cursiva")
-        txt(d, cx, y, spec["etiqueta"], fe, GRANATE)
+        txt(d, cx, y, spec["etiqueta"], fe, GRIS)
         y += alto_linea(fe, 0.85)
-    for l in lt:  # título en serif, sin mayúsculas
+    for l in lt:  # título en Poppins negrita y mayúsculas
         txt(d, cx, y, l, ft, TEXTO, esp=esp_t)
-        y += alto_linea(ft, 0.92)
+        y += alto_linea(ft, 0.86)
     if ls:
         y += 6
         for l in ls:
             txt(d, cx, y, l, fs, GRIS, esp=M["sub"] * 0.04)
             y += alto_linea(fs, 1.15)
-    if notas:  # SALIDA / CORAZÓN / FONDO en columnas, con líneas finas entre ellas
-        y += M["sub"] * 0.7
+    if notas:  # SALIDA / CORAZÓN / FONDO en columnas arriba del producto, una nota por renglón
+        y += M["sub"] * 0.8
         x0, x1 = w * 0.07, w * 0.93
         col = (x1 - x0) / len(notas)
-        alto_bloque = alto_linea(fnl, 1.25) + alto_linea(fnn, 1.1) * 2
+        alto_bloque = alto_linea(fnl, 1.35) + alto_linea(fnn, 1.08) * lineas_notas
         for i, (etiqueta_nota, texto_nota) in enumerate(notas):
             c = x0 + col * (i + 0.5)
             if i:
                 d.line((x0 + col * i, y + 4, x0 + col * i, y + alto_bloque - 4), fill=(226, 214, 211), width=2)
-            txt(d, c, y, etiqueta_nota.upper(), fnl, GRANATE, esp=fnl.size * 0.3)
-            lineas = [l for parte in texto_nota.split("\n") for l in envolver(d, parte, fnn, col - 26)][:2]
-            yy = y + alto_linea(fnl, 1.25)
+            txt(d, c, y, etiqueta_nota.upper(), fnl, GRIS, esp=fnl.size * 0.18)
+            if isinstance(texto_nota, list):
+                lineas = texto_nota
+            else:
+                lineas = [l for parte in texto_nota.split("\n") for l in envolver(d, parte, fnn, col - 26)][:2]
+            yy = y + alto_linea(fnl, 1.35)
             for l in lineas:
                 txt(d, c, yy, l, fnn, TEXTO)
-                yy += alto_linea(fnn, 1.1)
+                yy += alto_linea(fnn, 1.08)
 
     # --- bloque de abajo ---
     if formato == "portada":

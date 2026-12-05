@@ -2,14 +2,20 @@
 
 ## Tipografía de la marca SIEMPRE
 
-Todas las piezas (posts, historias, carruseles, portadas, tablas) usan esta tipografía, sin excepción. La dueña la eligió y pidió que se use siempre:
+Todas las piezas usan esta tipografía. La dueña la eligió y pidió que se use siempre. El modelo es su pieza de **Fresh Wave (Rayhaan)**:
 
-- **Cursiva granate** (Pinyon Script) para la línea de acento arriba del título: la marca del perfume ("Victoria's Secret", "Carolina Herrera") o frases como "Combo limitado". Sin mayúsculas.
-- **Título y precio en serif** (Playfair Display Medium), en marrón muy oscuro. Sin mayúsculas: "Body Splash", "Trío de lujo", "Gs. 97.000".
-- **Poppins** para todo lo demás: píldoras ("SOLO POR HOY", en mayúsculas con letras separadas), detalle o subtítulo en mayúsculas, botón ("¡Pedí el tuyo!"), precio anterior tachado y el pie con WhatsApp y envíos.
-- **Colores:** granate `#420A10` para el logo larese, la cursiva, las píldoras, los botones, los sellos y los círculos del pie; marrón muy oscuro `#341816` para títulos y textos.
+- **Línea en cursiva** (Pinyon Script) arriba del título, en gris rosado y sin mayúsculas: "Perfume · Para él", "Perfume · Para ella" o la marca.
+- **Título en Poppins negrita y MAYÚSCULAS**, en marrón muy oscuro: "FRESH WAVE", "MANDARIN SKY".
+- **Detalle debajo** en Poppins Medium, mayúsculas y gris rosado: "RAYHAAN · EAU DE PARFUM 100 ML".
+- **Notas:** etiquetas "SALIDA / CORAZÓN / FONDO" en Poppins SemiBold gris rosado con letras separadas, y una nota por renglón en Poppins Light. En las piezas con foto, **las notas van en tres columnas arriba de la foto** (la dueña lo pidió así), con líneas finas entre columnas.
+- **Precio en Poppins SemiBold**, grande y oscuro: "Gs. 140.000".
+- **Granate `#420A10`** para el logo larese, el botón "¡Pedí el tuyo!", los sellos y los círculos del pie; marrón muy oscuro `#341816` para títulos y textos; gris rosado para la cursiva, el detalle y las etiquetas.
 
-Las fuentes están en `herramientas/fuentes-extra/` (licencia OFL). En los scripts se piden con `fuente(tam, "Serif")` y `fuente(tam, "Cursiva")` de `crear_pieza.py`. Los scripts de fondo blanco, de foto completa y de la tabla comparativa ya la usan. Si armás una pieza a mano o con otra herramienta, usá las mismas fuentes y colores.
+Con el script de fondo blanco sale así solo: `etiqueta` es la línea en cursiva, `titulo` el nombre, `subtitulo` el detalle y `notas` va como `[["Salida", ["Mandarina", "Naranja"]], ["Corazón", [...]], ["Fondo", [...]]]`. Ejemplo completo en `mandarin-sky/post.json`.
+
+**Excepción, foto completa:** las piezas con la foto de fondo completa (como "Combo limitado / Trío de lujo") usan el título y el precio en serif (Playfair Display) y la línea de acento en cursiva granate, porque así es la pieza de referencia de la dueña.
+
+Las fuentes están en `herramientas/fuentes-extra/` y `herramientas/pieza-fondo-blanco/assets/fonts/` (licencia OFL). En los scripts se piden con `fuente(tam, "Bold")`, `fuente(tam, "Light")`, `fuente(tam, "Cursiva")` o `fuente(tam, "Serif")` de `crear_pieza.py`. Si armás una pieza a mano o con otra herramienta, usá las mismas fuentes y colores.
 
 ## Fondo blanco SIEMPRE
 
@@ -22,7 +28,7 @@ Todas las piezas para redes (posts, historias, carruseles, portadas) van con **f
   python3 herramientas/pieza-fondo-blanco/scripts/crear_pieza.py spec.json salida.png
   ```
 
-  El spec es el mismo que el de la skill. Los campos `color` y `categoria` se ignoran, porque el fondo siempre es blanco. La `etiqueta` sale en cursiva, así que conviene que sea la marca ("Victoria's Secret").
+  El spec es el mismo que el de la skill. Los campos `color` y `categoria` se ignoran, porque el fondo siempre es blanco. La `etiqueta` sale en cursiva ("Perfume · Para él").
 - Si armás una pieza a mano o con otra herramienta, también va con fondo blanco y textos oscuros.
 
 ### Excepción: foto completa

@@ -126,9 +126,9 @@ def armar(spec, formato, base_dir):
     fm = fuente(M["marca"] * 2.1, "Cursiva")  # la marca del perfume en cursiva (tipografía de la marca)
     txt(d, cx, y, spec["marca"], fm, P["acento"])
     y += alto_linea(fm) * 0.8
-    ft = fuente(M["titulo"], "Serif")  # título en Playfair, sin mayúsculas (tipografía de la marca)
-    txt(d, cx, y, spec["titulo"], ft, P["texto"])
-    y += alto_linea(ft) * 1.0
+    ft = fuente(M["titulo"], "Bold")  # título en Poppins negrita y mayúsculas (tipografía de la marca)
+    txt(d, cx, y, spec["titulo"].upper(), ft, P["texto"], esp=M["titulo"] * 0.01)
+    y += alto_linea(ft) * 0.92
     pildora(img, cx, y, spec["pildora"].upper(), M["pildora"], P)
 
     # --- grilla ---
