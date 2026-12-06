@@ -1,0 +1,196 @@
+{
+ "formato": "post",
+ "slides": [
+  {
+   "linea": "Colección para ella",
+   "titulo": [
+    "Perfumes para",
+    "cada momento"
+   ],
+   "bajada": "Deslizá y encontrá el tuyo",
+   "productos": [
+    {
+     "foto": "recortes/light-blue.png",
+     "nombre": "Día a día"
+    },
+    {
+     "foto": "recortes/miss-dior.png",
+     "nombre": "Cita"
+    },
+    {
+     "foto": "recortes/black-opium.png",
+     "nombre": "Noche"
+    }
+   ],
+   "cta": "Link en la bio para comprar"
+  },
+  {
+   "linea": "Momento 01",
+   "titulo": [
+    "Para el",
+    "día a día"
+   ],
+   "bajada": "Frescos y luminosos",
+   "productos": [
+    {
+     "foto": "recortes/bright-crystal.png",
+     "nombre": "Bright Crystal",
+     "detalle": "Versace · 90 ml",
+     "precio": 416000
+    },
+    {
+     "foto": "recortes/light-blue.png",
+     "nombre": "Light Blue",
+     "detalle": "Dolce&Gabbana · 100 ml",
+     "precio": 420000
+    },
+    {
+     "foto": "recortes/omnia.png",
+     "nombre": "Omnia Crystalline",
+     "detalle": "Bvlgari · 100 ml",
+     "precio": 633000
+    }
+   ],
+   "cta": "Link en la bio para comprar"
+  },
+  {
+   "linea": "Momento 02",
+   "titulo": [
+    "Para la",
+    "oficina"
+   ],
+   "bajada": "Florales y elegantes",
+   "productos": [
+    {
+     "foto": "recortes/narciso.png",
+     "nombre": "For Her",
+     "detalle": "Narciso Rodriguez · 100 ml",
+     "precio": 506000
+    },
+    {
+     "foto": "recortes/my-way.png",
+     "nombre": "My Way",
+     "detalle": "Giorgio Armani",
+     "precio": 752000
+    },
+    {
+     "foto": "recortes/interdit.png",
+     "nombre": "L'Interdit",
+     "detalle": "Givenchy · 80 ml",
+     "precio": 621000
+    }
+   ],
+   "cta": "Link en la bio para comprar"
+  },
+  {
+   "linea": "Momento 03",
+   "titulo": [
+    "Para una",
+    "cita"
+   ],
+   "bajada": "Románticos y florales",
+   "productos": [
+    {
+     "foto": "recortes/blush.png",
+     "nombre": "Good Girl Blush",
+     "detalle": "Carolina Herrera · 80 ml",
+     "precio": 630000
+    },
+    {
+     "foto": "recortes/romance.png",
+     "nombre": "Romance",
+     "detalle": "Ralph Lauren · 100 ml",
+     "precio": 554000
+    },
+    {
+     "foto": "recortes/miss-dior.png",
+     "nombre": "Miss Dior",
+     "detalle": "Dior · 100 ml",
+     "precio": 925000
+    }
+   ],
+   "cta": "Link en la bio para comprar"
+  },
+  {
+   "linea": "Momento 04",
+   "titulo": [
+    "Para la",
+    "noche"
+   ],
+   "bajada": "Intensos y sensuales",
+   "productos": [
+    {
+     "foto": "recortes/scandal.png",
+     "nombre": "Scandal Le Parfum",
+     "detalle": "Jean Paul Gaultier · 80 ml",
+     "precio": 619000
+    },
+    {
+     "foto": "recortes/good-girl.png",
+     "nombre": "Good Girl",
+     "detalle": "Carolina Herrera · 80 ml",
+     "precio": 584000
+    },
+    {
+     "foto": "recortes/black-opium.png",
+     "nombre": "Black Opium",
+     "detalle": "YSL · 100 ml",
+     "precio": 668400
+    }
+   ],
+   "cta": "Link en la bio para comprar"
+  },
+  {
+   "linea": "Momento 05",
+   "titulo": [
+    "Para el",
+    "fin de semana"
+   ],
+   "bajada": "Árabes dulces",
+   "productos": [
+    {
+     "foto": "recortes/khamrah-mira.png",
+     "nombre": "Khamrah Mira",
+     "detalle": "Lattafa · 100 ml",
+     "precio": 290000
+    },
+    {
+     "foto": "recortes/bad-angel.png",
+     "nombre": "Bad Angel",
+     "detalle": "Bidaya · 100 ml",
+     "precio": 205000
+    },
+    {
+     "foto": "recortes/ameerat.png",
+     "nombre": "Ameerat Al Arab",
+     "detalle": "Asdaaf · 100 ml",
+     "precio": 135000
+    }
+   ],
+   "cta": "Link en la bio para comprar"
+  },
+  {
+   "linea": "Comunidad Larese",
+   "titulo": [
+    "¿Cuál es",
+    "el tuyo?"
+   ],
+   "bajada": "Escribinos y te ayudamos a elegir",
+   "productos": [
+    {
+     "foto": "recortes/bright-crystal.png",
+     "nombre": "Decants"
+    },
+    {
+     "foto": "recortes/khamrah-mira.png",
+     "nombre": "Árabes"
+    },
+    {
+     "foto": "recortes/good-girl.png",
+     "nombre": "Botellas"
+    }
+   ],
+   "cta": "Link en la bio para comprar"
+  }
+ ]
+}

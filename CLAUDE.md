@@ -41,3 +41,13 @@ python3 herramientas/pieza-foto-completa/crear_pieza_foto.py spec.json post sali
 ```
 
 La foto ocupa toda la pieza con los productos abajo y el texto arriba. Si falta lugar arriba, el script estira la tela o la pared de la foto, sin usar IA. El formato del spec está explicado al principio del script.
+
+### Excepción: estilo granate ("Sumate a nuestra comunidad")
+
+Cuando la dueña pide una pieza o un carrusel "con este estilo" mandando su post granate de la comunidad, va con fondo granate, título en serif romana (Cinzel) en mayúsculas color crema, frascos con borde blanco tipo sticker, píldoras crema con el nombre y píldora blanca "Link en la bio…":
+
+```bash
+python3 herramientas/pieza-granate/crear_granate.py spec.json carpeta_salida/
+```
+
+Ejemplo completo: `carrusel-momentos/carrusel.json` (perfumes para cada momento, con precios de la tienda).
