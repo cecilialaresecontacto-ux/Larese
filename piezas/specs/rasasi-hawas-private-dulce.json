@@ -1,0 +1,14 @@
+{
+  "titulo": "Private Dulce",
+  "marca": "Rasasi Hawas",
+  "tipo": "Extrait de Parfum 100 ml",
+  "para": "Unisex",
+  "imagen": "../fotos/rasasi-hawas-private-dulce.jpg",
+  "precio": 434200,
+  "notas": [
+    ["Salida", ["Avellana", "Pimienta rosa", "Maracuyá"]],
+    ["Corazón", ["Cacao", "Jazmín sambac", "Coco"]],
+    ["Fondo", ["Pachulí", "Vetiver", "Haba tonka", "Caramelo"]]
+  ],
+  "color": "#8A4A26"
+}
