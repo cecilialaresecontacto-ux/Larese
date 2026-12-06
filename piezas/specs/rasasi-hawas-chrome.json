@@ -1,0 +1,42 @@
+{
+  "titulo": "Hawas Chrome",
+  "marca": "Rasasi",
+  "tipo": "Eau de Parfum 100 ml",
+  "para": "Para él",
+  "color": "#6F7780",
+  "imagen": "../fotos/rasasi-hawas-chrome.jpg",
+  "precio": 243400,
+  "notas": [
+    [
+      "Salida",
+      [
+        "Durazno",
+        "Naranja dulce",
+        "Frutas amarillas"
+      ]
+    ],
+    [
+      "Corazón",
+      [
+        "Especias",
+        "Hierbas",
+        "Geranio"
+      ]
+    ],
+    [
+      "Fondo",
+      [
+        "Cedro",
+        "Almizcle",
+        "Ámbar",
+        "Vainilla"
+      ]
+    ]
+  ],
+  "recorte": [
+    0,
+    0,
+    554,
+    478
+  ]
+}
