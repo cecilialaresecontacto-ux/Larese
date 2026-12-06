@@ -1,0 +1,14 @@
+{
+  "titulo": "Private Terra",
+  "marca": "Rasasi Hawas",
+  "tipo": "Extrait de Parfum 100 ml",
+  "para": "Unisex",
+  "imagen": "../fotos/rasasi-hawas-private-terra.png",
+  "precio": 435000,
+  "notas": [
+    ["Salida", ["Azafrán", "Jazmín", "Cardamomo"]],
+    ["Corazón", ["Madera de deriva", "Cedro", "Iris"]],
+    ["Fondo", ["Musgo de roble", "Orcanox", "Cypriol"]]
+  ],
+  "color": "#5C4A44"
+}
