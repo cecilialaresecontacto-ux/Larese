@@ -1,0 +1,14 @@
+{
+  "titulo": "Hawas Lava Gold",
+  "marca": "Rasasi",
+  "tipo": "Eau de Parfum 100 ml",
+  "para": "Para él",
+  "imagen": "../fotos/rasasi-hawas-lava-gold.jpg",
+  "precio": 262000,
+  "notas": [
+    ["Salida", ["Ananá", "Pomelo", "Manzana", "Limón"]],
+    ["Corazón", ["Cuero", "Oud", "Azafrán", "Frambuesa"]],
+    ["Fondo", ["Musgo", "Ámbar", "Pachulí", "Caramelo"]]
+  ],
+  "color": "#7E5F28"
+}
