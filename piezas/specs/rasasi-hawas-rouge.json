@@ -1,0 +1,14 @@
+{
+  "titulo": "Hawas Rouge",
+  "marca": "Rasasi",
+  "tipo": "Eau de Parfum 100 ml",
+  "para": "Para ella",
+  "imagen": "../fotos/rasasi-hawas-rouge.jpg",
+  "precio": 279000,
+  "notas": [
+    ["Salida", ["Pera", "Bergamota", "Pimienta rosa"]],
+    ["Corazón", ["Azahar", "Jazmín", "Rosa"]],
+    ["Fondo", ["Vainilla", "Pachulí", "Ámbar", "Almizcle"]]
+  ],
+  "color": "#A3161C"
+}
