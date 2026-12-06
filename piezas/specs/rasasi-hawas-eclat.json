@@ -1,0 +1,41 @@
+{
+  "titulo": "Hawas Éclat",
+  "marca": "Rasasi",
+  "tipo": "Eau de Parfum 100 ml",
+  "para": "Para ella",
+  "imagen": "../fotos/rasasi-hawas-eclat.jpg",
+  "precio": 195000,
+  "notas": [
+    [
+      "Salida",
+      [
+        "Lichi",
+        "Pera",
+        "Bergamota",
+        "Pistacho"
+      ]
+    ],
+    [
+      "Corazón",
+      [
+        "Rosa",
+        "Incienso"
+      ]
+    ],
+    [
+      "Fondo",
+      [
+        "Vainilla",
+        "Ámbar",
+        "Almizcle",
+        "Maderas"
+      ]
+    ]
+  ],
+  "recorte": [
+    0,
+    0,
+    600,
+    547
+  ]
+}
