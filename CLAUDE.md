@@ -23,7 +23,7 @@ La dueña eligió este estilo para editar sus videos. La referencia está en `re
   enorme debajo.
 - **Letras: siempre Poppins, fina (300) para lo chico y semigruesa (600) para lo grande, en blanco con sombra suave.**
   La dueña NO quiere letras de colores neón ni tipografías angostas (tipo Anton) ni cursivas.
-- **Estrellas que entran de golpe** detrás de la persona, siempre en **grises** (claro, medio y oscuro). No de colores.
+- **Sin estrellas ni figuras decorativas.** La dueña probó estrellas de colores y grises, y no le gustan.
 - **Texto repetido** llenando el fondo (como "ReelsReelsReels"), en Poppins semigruesa blanca, transparente.
 - **Subtítulos palabra por palabra**, en Poppins: la palabra que se dice en semigruesa, el resto en fina.
 - **Cortes rápidos a tomas de detalle** cada 1 o 2 segundos (primer plano del frasco, del atomizador, de las manos,
