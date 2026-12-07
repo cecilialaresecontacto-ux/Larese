@@ -1,0 +1,44 @@
+{
+ "formato": "post",
+ "slides": [
+  {
+   "linea": "Especial Navidad",
+   "titulo": [
+    "Devotion"
+   ],
+   "bajada": "Set de regalo · Dolce&Gabbana",
+   "notas": [
+    [
+     "Salida",
+     [
+      "Limón confitado"
+     ]
+    ],
+    [
+     "Corazón",
+     [
+      "Azahar"
+     ]
+    ],
+    [
+     "Fondo",
+     [
+      "Vainilla",
+      "Notas cremosas"
+     ]
+    ]
+   ],
+   "productos": [
+    {
+     "foto": "foto.jpg",
+     "nombre": "Edición Navidad",
+     "detalle": "EDP 100 ml + 10 ml + 5 ml",
+     "precio": 490000
+    }
+   ],
+   "pildoras": [],
+   "brillos": true,
+   "cta": "Link en la bio para comprar"
+  }
+ ]
+}

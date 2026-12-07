@@ -23,6 +23,8 @@ Spec (JSON):
          "precio": 416000, "escala": 1.0}
       ],
       "pildoras": [{"texto": "DÍA A DÍA", "x": 0.2, "y": 0.5, "giro": 4}],   # opcionales, sueltas
+      "notas": [["Salida", ["Limón"]], ["Corazón", ["Azahar"]], ["Fondo", ["Vainilla"]]],  # opcional
+      "brillos": true,                     # opcional: destellos crema (Navidad, fiestas)
       "cta": "Link en la bio para comprar"
     }
   ]
@@ -169,10 +171,55 @@ M = {
 }
 
 
+def brillos(img, zonas, semilla=7):
+    """Destellos de cuatro puntas, crema y suaves, en lugares fijos (no tapan el texto)."""
+    rng = np.random.default_rng(semilla)
+    capa = Image.new("L", img.size, 0)
+    d = ImageDraw.Draw(capa)
+    for (x0, y0, x1, y1, n) in zonas:
+        for _ in range(n):
+            x, y = rng.uniform(x0, x1), rng.uniform(y0, y1)
+            r = rng.uniform(7, 17)
+            a = int(rng.uniform(120, 230))
+            d.polygon([(x, y - r), (x + r * 0.22, y - r * 0.22), (x + r, y), (x + r * 0.22, y + r * 0.22),
+                       (x, y + r), (x - r * 0.22, y + r * 0.22), (x - r, y), (x - r * 0.22, y - r * 0.22)], fill=a)
+            for _ in range(2):
+                px, py = x + rng.uniform(-60, 60), y + rng.uniform(-60, 60)
+                rr = rng.uniform(1.5, 3.2)
+                d.ellipse((px - rr, py - rr, px + rr, py + rr), fill=int(a * 0.8))
+    halo = capa.filter(ImageFilter.GaussianBlur(6))
+    img.alpha_composite(cp.capa_color(halo, (240, 205, 160), 0.7))
+    img.alpha_composite(cp.capa_color(capa, (252, 236, 210)))
+
+
+def notas(img, y, lista, m):
+    """SALIDA / CORAZÓN / FONDO en tres columnas, crema, con líneas finas entre columnas."""
+    W = img.size[0]
+    d = ImageDraw.Draw(img)
+    fl, fn = cp.fuente(m["bajada"] * 0.85, "SemiBold"), cp.fuente(m["bajada"] * 1.2, "Light")
+    filas = max(len(t) for _, t in lista)
+    alto = cp.alto_linea(fl, 1.45) + cp.alto_linea(fn, 1.1) * filas
+    x0, x1 = W * 0.1, W * 0.9
+    col = (x1 - x0) / len(lista)
+    for i, (et, items) in enumerate(lista):
+        c = x0 + col * (i + 0.5)
+        if i:
+            d.line((x0 + col * i, y + 4, x0 + col * i, y + alto - 4), fill=(140, 70, 76), width=2)
+        cp.txt(d, c, y, et.upper(), fl, ROSADO, esp=fl.size * 0.22)
+        yy = y + cp.alto_linea(fl, 1.45)
+        for n in items:
+            cp.txt(d, c, yy, n, fn, CREMA)
+            yy += cp.alto_linea(fn, 1.1)
+    return y + alto
+
+
 def slide(s, formato, base):
     W, H = TAM[formato]
     m = M[formato]
     img = fondo_granate(W, H)
+    if s.get("brillos"):  # a los costados, lejos del texto y de los frascos
+        brillos(img, [(30, H * 0.08, W * 0.16, H * 0.22, 3), (W * 0.84, H * 0.08, W - 30, H * 0.22, 3),
+                      (25, H * 0.45, W * 0.12, H * 0.75, 2), (W * 0.88, H * 0.45, W - 25, H * 0.75, 2)])
     d = ImageDraw.Draw(img)
     cx = W / 2
 
@@ -197,11 +244,13 @@ def slide(s, formato, base):
         f = cp.fuente(m["bajada"], "Medium")
         espaciado(d, cx, y, s["bajada"].upper(), f, CREMA, m["bajada"] * 0.34)
         y += cp.alto_linea(f)
+    if s.get("notas"):
+        y = notas(img, y + m["bajada"] * 1.6, s["notas"], m) - m["titulo"] * 0.2
 
     # --- productos ---
     prods = s.get("productos") or []
     fn = cp.fuente(m["detalle"], "Medium")
-    fp = cp.fuente(m["precio"], "SemiBold")
+    fp = cp.fuente(m["precio"] * (1.75 if len(prods) == 1 else 1.0), "SemiBold")  # un solo producto: precio grande
     con_texto = any(p.get("precio") or p.get("detalle") for p in prods)
     abajo_txt = (m["nombre"] * 1.2 + cp.alto_linea(fn) * 1.3 + cp.alto_linea(fp) * 1.1) if con_texto else 0
     top = y + m["titulo"] * 0.55
