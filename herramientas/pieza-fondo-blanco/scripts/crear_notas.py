@@ -47,7 +47,11 @@ def fuente_marca(tam):
 
 
 def cargar_foto(spec):
-    foto = ImageOps.exif_transpose(Image.open(spec["imagen"])).convert("RGB")
+    foto = ImageOps.exif_transpose(Image.open(spec["imagen"])).convert("RGBA")
+    # un PNG recortado (con transparencia) se apoya sobre blanco, no sobre negro
+    fondo = Image.new("RGBA", foto.size, (255, 255, 255, 255))
+    fondo.alpha_composite(foto)
+    foto = fondo.convert("RGB")
     if spec.get("recorte"):
         foto = foto.crop(tuple(spec["recorte"]))
     if spec.get("blanquear_fondo"):
