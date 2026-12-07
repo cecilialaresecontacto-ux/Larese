@@ -1,0 +1,15 @@
+{
+  "titulo": "Odyssey Aqua",
+  "marca": "Armaf",
+  "tipo": "Perfume Body Spray 200 ml",
+  "para": "Para él",
+  "linea": "Body Spray · Para él",
+  "imagen": "../fotos/armaf-odyssey-aqua-body-spray.jpg",
+  "precio": 57600,
+  "notas": [
+    ["Salida", ["Naranja", "Pomelo", "Artemisa"]],
+    ["Corazón", ["Menta", "Lavanda"]],
+    ["Fondo", ["Ambroxan", "Pachulí", "Ciprés"]]
+  ],
+  "color": "#2E9A94"
+}
