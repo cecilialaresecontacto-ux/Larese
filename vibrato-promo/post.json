@@ -1,0 +1,36 @@
+{
+ "etiqueta": "Perfume · Unisex",
+ "titulo": "Vibrato",
+ "subtitulo": "Sospiro · Eau de Parfum 100 ml",
+ "notas": [
+  [
+   "Salida",
+   [
+    "Pomelo",
+    "Bergamota"
+   ]
+  ],
+  [
+   "Corazón",
+   [
+    "Magnolia",
+    "Jengibre"
+   ]
+  ],
+  [
+   "Fondo",
+   [
+    "Almizcle",
+    "Ámbar",
+    "Pachulí"
+   ]
+  ]
+ ],
+ "precio": 1285000,
+ "precio_prefijo": "Ahora",
+ "descuento": "PROMO",
+ "imagen": "vibrato.png",
+ "cta": "¡Pedí el tuyo!",
+ "formato": "post",
+ "sello_lado": "izquierda"
+}
