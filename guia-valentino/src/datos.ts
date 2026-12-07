@@ -10,6 +10,9 @@ export type Perfume = {
   usalo: string;
   precio: string;
   precioNota: string;
+  // segundos dentro de su escena en que la voz empieza a decir las notas y el "para…"
+  tHuele: number;
+  tUsalo: number;
 };
 
 export const perfumes: Perfume[] = [
@@ -24,6 +27,8 @@ export const perfumes: Perfume[] = [
     usalo: "Todos los días: floral frutal, moderno y urbano",
     precio: "Gs. 50.000",
     precioNota: "Desde · decant 3 ml",
+    tHuele: 1.9,
+    tUsalo: 4.85,
   },
   {
     id: "green-stravaganza",
@@ -36,6 +41,8 @@ export const perfumes: Perfume[] = [
     usalo: "Tarde y noche, cuando querés sorprender",
     precio: "Gs. 70.000",
     precioNota: "Desde · decant 5 ml",
+    tHuele: 1.8,
+    tUsalo: 4.35,
   },
   {
     id: "intense",
@@ -48,6 +55,8 @@ export const perfumes: Perfume[] = [
     usalo: "De noche, en otoño e invierno",
     precio: "Gs. 65.000",
     precioNota: "Desde · decant 3 ml",
+    tHuele: 1.9,
+    tUsalo: 3.65,
   },
   {
     id: "uomo-edt",
@@ -60,6 +69,8 @@ export const perfumes: Perfume[] = [
     usalo: "De noche y en invierno",
     precio: "Gs. 530.000",
     precioNota: "Eau de Toilette · 100 ml",
+    tHuele: 1.6,
+    tUsalo: 3.85,
   },
   {
     id: "yellow-dream",
@@ -72,6 +83,8 @@ export const perfumes: Perfume[] = [
     usalo: "De día y con calor",
     precio: "Gs. 680.000",
     precioNota: "Eau de Toilette · 100 ml",
+    tHuele: 1.4,
+    tUsalo: 2.85,
   },
 ];
 

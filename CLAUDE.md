@@ -34,3 +34,10 @@ La dueña eligió este estilo para editar sus videos. La referencia está en `re
   (pago, nombre, dirección), lo justo para que no se lean.
 - El fondo blanco de arriba es para las piezas gráficas (posts, historias, carruseles, portadas). En los videos
   donde ella habla, el fondo es su propia toma.
+
+## Voz para narrar
+
+Cuando un video no lleva la voz de la dueña, usá la voz **"Brian - Calm & Reflective Narrator"** (Pletor /
+ElevenLabs, `voice_id` `PyiXdGfy8z7Qvqtx4ruL`), con `generate_speech` de Pletor. No uses música de fondo salvo que
+la pida. Generá todo el guion en una sola llamada (frases separadas con "..."), transcribí el audio para saber
+cuándo empieza cada frase y sincronizá las escenas con esos tiempos.

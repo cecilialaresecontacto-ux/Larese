@@ -179,9 +179,9 @@ export const EscenaPerfume: React.FC<{ perfume: Perfume; duracion: number }> = (
             </div>
           ))}
         </div>
-        <Fila etiqueta="HUELE A" texto={p.huele} desde={14} />
-        <Fila etiqueta="USALO" texto={p.usalo} desde={30} />
-        <Fila etiqueta={p.precioNota.toUpperCase()} texto={p.precio} desde={46} grande />
+        <Fila etiqueta="HUELE A" texto={p.huele} desde={Math.round(p.tHuele * fps) - 4} />
+        <Fila etiqueta="USALO" texto={p.usalo} desde={Math.round(p.tUsalo * fps) - 4} />
+        <Fila etiqueta={p.precioNota.toUpperCase()} texto={p.precio} desde={Math.round((p.tUsalo + 0.9) * fps)} grande />
       </AbsoluteFill>
       <LogoArriba />
     </AbsoluteFill>
