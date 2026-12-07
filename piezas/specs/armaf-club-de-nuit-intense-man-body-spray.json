@@ -6,9 +6,34 @@
   "imagen": "../fotos/armaf-club-de-nuit-intense-man-body-spray.jpg",
   "precio": 55300,
   "notas": [
-    ["Salida", ["Limón", "Ananá", "Bergamota", "Grosella negra", "Manzana"]],
-    ["Corazón", ["Abedul", "Jazmín", "Rosa"]],
-    ["Fondo", ["Almizcle", "Ámbar gris", "Pachulí", "Vainilla"]]
+    [
+      "Salida",
+      [
+        "Limón",
+        "Ananá",
+        "Bergamota",
+        "Grosella negra",
+        "Manzana"
+      ]
+    ],
+    [
+      "Corazón",
+      [
+        "Abedul",
+        "Jazmín",
+        "Rosa"
+      ]
+    ],
+    [
+      "Fondo",
+      [
+        "Almizcle",
+        "Ámbar gris",
+        "Pachulí",
+        "Vainilla"
+      ]
+    ]
   ],
-  "color": "#3A3A3D"
+  "color": "#3A3A3D",
+  "linea": "Body Spray · Para él"
 }
