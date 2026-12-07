@@ -1,0 +1,11 @@
+Guion para la voz de Brian (Pletor / ElevenLabs, voice_id PyiXdGfy8z7Qvqtx4ruL), una frase por escena:
+
+Intro ........... ¿Cuál Valentino es para vos? Te muestro todas sus versiones.
+Para ella ....... Para ella.
+Donna ........... Born in Roma Donna: floral y frutal, con jazmín y arándanos. Para todos los días.
+Green ........... Green Stravaganza: té ahumado, jazmín y vainilla. Para la tarde y la noche.
+Para él ......... Para él.
+Intense ......... Born in Roma Intense: vainilla y lavanda. Para la noche, en otoño e invierno.
+Uomo ............ Valentino Uomo: avellana, chocolate y café. Para la noche y el invierno.
+Yellow Dream .... Yellow Dream: mandarina y ananá. Para el día y el calor.
+Cierre .......... ¿No sabés cuál elegir? Escribinos y te ayudamos.
