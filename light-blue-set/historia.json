@@ -1,0 +1,36 @@
+{
+ "etiqueta": "Set de regalo · Para ella",
+ "titulo": "Light Blue",
+ "subtitulo": "Dolce&Gabbana · EDT 100 ml + 2 x 10 ml",
+ "precio": 520000,
+ "notas": [
+  [
+   "Salida",
+   [
+    "Limón siciliano",
+    "Manzana",
+    "Campanilla"
+   ]
+  ],
+  [
+   "Corazón",
+   [
+    "Jazmín",
+    "Rosa blanca",
+    "Bambú"
+   ]
+  ],
+  [
+   "Fondo",
+   [
+    "Cedro",
+    "Ámbar",
+    "Almizcle"
+   ]
+  ]
+ ],
+ "imagen": "foto.jpg",
+ "descuento": "Solo 2 unidades",
+ "cta": "¡Pedí el tuyo!",
+ "formato": "historia"
+}
