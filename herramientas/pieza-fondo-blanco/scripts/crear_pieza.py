@@ -156,7 +156,8 @@ def txt(d, cx, y, t, f, color=TEXTO, esp=0):
 
 def envolver(d, t, f, maxw, esp=0):
     lineas, act = [], ""
-    for p in t.split():
+    # se corta solo en espacios comunes: un espacio duro (\u00a0) mantiene juntas "50 ml"
+    for p in [x for x in t.replace("\n", " ").replace("\t", " ").split(" ") if x]:
         prueba = (act + " " + p).strip()
         if ancho_txt(d, prueba, f, esp) <= maxw:
             act = prueba
