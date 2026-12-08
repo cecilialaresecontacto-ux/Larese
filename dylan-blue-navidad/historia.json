@@ -1,0 +1,34 @@
+{
+ "formato": "historia",
+ "etiqueta": "Regalate o regalá este perfume en esta Navidad",
+ "titulo": "Dylan Blue",
+ "subtitulo": "Versace · Set de regalo · 3 piezas",
+ "notas": [
+  [
+   "Salida",
+   [
+    "Bergamota",
+    "Pomelo",
+    "Hoja de higo"
+   ]
+  ],
+  [
+   "Corazón",
+   [
+    "Hoja de violeta",
+    "Pimienta negra",
+    "Pachulí"
+   ]
+  ],
+  [
+   "Fondo",
+   [
+    "Incienso",
+    "Haba tonka",
+    "Azafrán"
+   ]
+  ]
+ ],
+ "imagen": "foto.jpg",
+ "cta": "¡Pedí el tuyo!"
+}
