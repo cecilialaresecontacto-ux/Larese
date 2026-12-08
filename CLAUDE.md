@@ -30,6 +30,8 @@ La dueña también quiere este estilo para las próximas piezas: **fondo del col
 
 Es el estilo de la skill `larese-anuncios` tal cual (su `crear_pieza.py`, sin la versión de fondo blanco). Siempre en post y en historia.
 
+**Fondo granate (pedido de la dueña, 8/12/2026):** a partir del producto siguiente al Anua Spot Cover Patch, el estilo color va siempre con fondo **granate `#5A1020`** (el del set Devotion), sin importar el color del producto. Poné `"color": "#5A1020"` en el spec (perfumes y cosméticos). Los productos anteriores quedan como están, no se rehacen.
+
 ## Estilo preferido para perfumes: vitrina con fondo de notas
 
 **Desde ahora, todos los perfumes van en este estilo** (la dueña lo pidió): fondo blanco, logo larese bordó arriba, la marca en letra serif, el nombre en Poppins negrita, un panel grande con una foto de las notas del perfume (los ingredientes) de fondo y la foto real del perfume encima, y abajo el precio en Poppins semi gruesa y el pie.
