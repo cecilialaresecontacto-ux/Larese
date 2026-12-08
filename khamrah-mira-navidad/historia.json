@@ -1,0 +1,52 @@
+{
+ "formato": "historia",
+ "slides": [
+  {
+   "linea": "Lattafa",
+   "titulo": [
+    "Navidad"
+   ],
+   "tam_titulo": 1.4,
+   "frase": "Regalate o regalá este perfume\nen esta Navidad",
+   "bajada": "Khamrah Mira · Perfume árabe para ella",
+   "notas": [
+    [
+     "Salida",
+     [
+      "Grosella roja",
+      "Mandarina",
+      "Canela"
+     ]
+    ],
+    [
+     "Corazón",
+     [
+      "Jazmín sambac",
+      "Azahar",
+      "Castaña"
+     ]
+    ],
+    [
+     "Fondo",
+     [
+      "Vainilla",
+      "Haba tonka",
+      "Cacao"
+     ]
+    ]
+   ],
+   "productos": [
+    {
+     "foto": "frasco.webp",
+     "nombre": "Khamrah Mira",
+     "detalle": "Eau de Parfum 100 ml",
+     "precio": 290000,
+     "escala": 1.0
+    }
+   ],
+   "pildoras": [],
+   "brillos": true,
+   "cta": "Link en la bio para comprar"
+  }
+ ]
+}
