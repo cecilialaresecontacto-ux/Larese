@@ -26,6 +26,7 @@ Spec (JSON):
       "notas": [["Salida", ["Limón"]], ["Corazón", ["Azahar"]], ["Fondo", ["Vainilla"]]],  # opcional
       "brillos": true,                     # opcional: destellos crema (Navidad, fiestas)
       "tam_titulo": 1.7,                   # opcional: agranda el título
+      "frase": "Regalá esta Navidad",      # opcional: frase en cursiva debajo del título
       "cta": "Link en la bio para comprar"
     }
   ]
@@ -241,6 +242,10 @@ def slide(s, formato, base):
             f2 = cinzel(tt * (W - 110) / w)
         cp.txt(d, cx, y, l, f2, CREMA, esp=f2.size * 0.02)
         y += cp.alto_linea(f2, 1.02)
+    if s.get("frase"):  # frase en cursiva debajo del título ("Regalá esta Navidad o autoregalate")
+        ff = cp.fuente(m["titulo"] * 0.62, "Cursiva")
+        cp.txt(d, cx, y - m["titulo"] * 0.05, s["frase"], ff, ROSADO)
+        y += cp.alto_linea(ff) * 0.95
     if s.get("bajada"):
         y += m["bajada"] * 0.7
         f = cp.fuente(m["bajada"], "Medium")
