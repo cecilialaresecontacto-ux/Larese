@@ -1,0 +1,50 @@
+{
+ "formato": "historia",
+ "slides": [
+  {
+   "linea": "Rabanne",
+   "titulo": [
+    "Navidad"
+   ],
+   "tam_titulo": 1.4,
+   "frase": "Regalate o regalá este perfume\nen esta Navidad",
+   "bajada": "Invictus · Set de regalo",
+   "notas": [
+    [
+     "Salida",
+     [
+      "Pomelo",
+      "Notas marinas",
+      "Mandarina"
+     ]
+    ],
+    [
+     "Corazón",
+     [
+      "Laurel",
+      "Jazmín"
+     ]
+    ],
+    [
+     "Fondo",
+     [
+      "Ámbar gris",
+      "Guayaco",
+      "Pachulí"
+     ]
+    ]
+   ],
+   "productos": [
+    {
+     "foto": "invictus.png",
+     "nombre": "Edición Navidad",
+     "detalle": "EDT 100 ml + desodorante 150 ml",
+     "escala": 1.25
+    }
+   ],
+   "pildoras": [],
+   "brillos": true,
+   "cta": "Link en la bio para comprar"
+  }
+ ]
+}
