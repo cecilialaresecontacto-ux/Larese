@@ -520,6 +520,9 @@ def armar(spec):
     y = y_texto
     if spec.get("etiqueta"):  # en cursiva, sin mayúsculas ("Perfume · Para él")
         fe = fuente(M["eti"] * 1.8, b"Cursiva")
+        we = ancho_txt(d, spec["etiqueta"], fe)
+        if we > w - 160:  # frase larga: se achica para que no toque los bordes
+            fe = fuente(int(M["eti"] * 1.8 * (w - 160) / we), b"Cursiva")
         txt(d, cx, y, spec["etiqueta"], fe, GRIS)
         y += alto_linea(fe, 0.85)
     for l in lt:  # título en Poppins negrita y mayúsculas
