@@ -1,0 +1,25 @@
+{
+ "formato": "post",
+ "slides": [
+  {
+   "linea": "Dior",
+   "titulo": [
+    "Navidad"
+   ],
+   "tam_titulo": 1.58,
+   "frase": "Regalate o regalá este perfume\nen esta Navidad",
+   "bajada": "Ylang-ylang · Rosa de Damasco · Jazmín",
+   "productos": [
+    {
+     "foto": "jadore.png",
+     "nombre": "J'adore",
+     "detalle": "Eau de Parfum",
+     "escala": 1.17
+    }
+   ],
+   "pildoras": [],
+   "brillos": true,
+   "cta": "Link en la bio para comprar"
+  }
+ ]
+}
