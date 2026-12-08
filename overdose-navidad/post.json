@@ -1,0 +1,24 @@
+{
+ "formato": "post",
+ "slides": [
+  {
+   "linea": "Bidâya Parfums",
+   "titulo": [
+    "Navidad"
+   ],
+   "tam_titulo": 1.58,
+   "bajada": "Inspirado en Valentino",
+   "productos": [
+    {
+     "foto": "overdose.png",
+     "nombre": "Overdose",
+     "detalle": "Eau de Parfum 100 ml",
+     "escala": 1.12
+    }
+   ],
+   "pildoras": [],
+   "brillos": true,
+   "cta": "Link en la bio para comprar"
+  }
+ ]
+}
