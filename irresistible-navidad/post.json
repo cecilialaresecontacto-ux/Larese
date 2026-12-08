@@ -1,0 +1,48 @@
+{
+ "formato": "post",
+ "slides": [
+  {
+   "linea": "Givenchy",
+   "titulo": [
+    "Navidad"
+   ],
+   "tam_titulo": 1.58,
+   "frase": "Regalate o regalá este perfume\nen esta Navidad",
+   "bajada": "Irresistible · Set de regalo",
+   "notas": [
+    [
+     "Salida",
+     [
+      "Pera",
+      "Ambreta"
+     ]
+    ],
+    [
+     "Corazón",
+     [
+      "Rosa",
+      "Iris"
+     ]
+    ],
+    [
+     "Fondo",
+     [
+      "Cedro",
+      "Madera rubia"
+     ]
+    ]
+   ],
+   "productos": [
+    {
+     "foto": "foto.jpg",
+     "nombre": "Edición Navidad",
+     "detalle": "EDP 80 ml + loción 75 ml + 12,5 ml",
+     "escala": 1.25
+    }
+   ],
+   "pildoras": [],
+   "brillos": true,
+   "cta": "Link en la bio para comprar"
+  }
+ ]
+}
