@@ -1,0 +1,45 @@
+{
+ "formato": "post",
+ "slides": [
+  {
+   "linea": "Dolce&Gabbana",
+   "titulo": [
+    "Navidad"
+   ],
+   "tam_titulo": 1.58,
+   "frase": "Regalate o regalá este perfume\nen esta Navidad",
+   "bajada": "Devotion pour Homme · Set de regalo",
+   "notas": [
+    [
+     "Salida",
+     [
+      "Limón"
+     ]
+    ],
+    [
+     "Corazón",
+     [
+      "Café"
+     ]
+    ],
+    [
+     "Fondo",
+     [
+      "Pachulí"
+     ]
+    ]
+   ],
+   "productos": [
+    {
+     "foto": "devotion-homme.png",
+     "nombre": "Edición Navidad",
+     "detalle": "100 ml + 10 ml de viaje",
+     "escala": 1.2
+    }
+   ],
+   "pildoras": [],
+   "brillos": true,
+   "cta": "Link en la bio para comprar"
+  }
+ ]
+}
