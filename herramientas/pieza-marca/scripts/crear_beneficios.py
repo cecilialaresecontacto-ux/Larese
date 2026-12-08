@@ -111,28 +111,35 @@ def texto_mixto(d, x, y, texto, tam, ancho):
     """Escribe texto con partes **en negrita**, partiendo en líneas. Devuelve el alto usado."""
     fr, fb = poppins("Regular" if os.path.exists(os.path.join(cp.FUENTES, "Poppins-Regular.ttf")) else "Medium", tam), \
         poppins("Bold", tam)
-    palabras = []
+    # cada palabra es una lista de trozos (texto, negrita); "**liviana**, no" deja la coma pegada
+    palabras, pegar = [], False
     for i, trozo in enumerate(texto.split("**")):
-        for p in trozo.split():
-            palabras.append((p, i % 2 == 1))
+        for j, p in enumerate(trozo.split()):
+            if j == 0 and pegar and palabras and not trozo[:1].isspace():
+                palabras[-1].append((p, i % 2 == 1))
+            else:
+                palabras.append([(p, i % 2 == 1)])
+        pegar = bool(trozo) and not trozo[-1:].isspace()
     lineas, act, w = [], [], 0
     esp = d.textlength(" ", font=fr)
-    for p, b in palabras:
-        pw = d.textlength(p, font=fb if b else fr)
+    for pal in palabras:
+        pw = sum(d.textlength(p, font=fb if b else fr) for p, b in pal)
         if act and w + esp + pw > ancho:
             lineas.append(act)
             act, w = [], 0
         w += (esp if act else 0) + pw
-        act.append((p, b))
+        act.append(pal)
     if act:
         lineas.append(act)
     lh = cp.alto_linea(fr, 1.08)
     for k, ln in enumerate(lineas):
         xx = x
-        for p, b in ln:
-            f = fb if b else fr
-            d.text((xx, y + k * lh), p, font=f, fill=cp.TINTA if b else (90, 70, 70))
-            xx += d.textlength(p, font=f) + esp
+        for pal in ln:
+            for p, b in pal:
+                f = fb if b else fr
+                d.text((xx, y + k * lh), p, font=f, fill=cp.TINTA if b else (90, 70, 70))
+                xx += d.textlength(p, font=f)
+            xx += esp
     return lh * len(lineas)
 
 
