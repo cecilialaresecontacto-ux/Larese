@@ -1,0 +1,34 @@
+{
+ "formato": "historia",
+ "etiqueta": "Regalate o regalá este perfume en esta Navidad",
+ "titulo": "Power of You",
+ "subtitulo": "Emporio Armani · Eau de Parfum 90 ml",
+ "notas": [
+  [
+   "Salida",
+   [
+    "Maracuyá",
+    "Naranja amarga",
+    "Limón"
+   ]
+  ],
+  [
+   "Corazón",
+   [
+    "Frangipani",
+    "Notas solares"
+   ]
+  ],
+  [
+   "Fondo",
+   [
+    "Vainilla",
+    "Benjuí",
+    "Ládano"
+   ]
+  ]
+ ],
+ "precio": 840000,
+ "imagen": "foto.jpg",
+ "cta": "¡Pedí el tuyo!"
+}
