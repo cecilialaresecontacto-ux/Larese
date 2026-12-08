@@ -25,6 +25,7 @@ Spec (JSON):
       "pildoras": [{"texto": "DÍA A DÍA", "x": 0.2, "y": 0.5, "giro": 4}],   # opcionales, sueltas
       "notas": [["Salida", ["Limón"]], ["Corazón", ["Azahar"]], ["Fondo", ["Vainilla"]]],  # opcional
       "brillos": true,                     # opcional: destellos crema (Navidad, fiestas)
+      "tam_titulo": 1.7,                   # opcional: agranda el título
       "cta": "Link en la bio para comprar"
     }
   ]
@@ -230,13 +231,14 @@ def slide(s, formato, base):
         f = cp.fuente(m["linea"], "Medium")
         espaciado(d, cx, y, s["linea"].upper(), f, ROSADO, m["linea"] * 0.38)
         y += cp.alto_linea(f) + m["titulo"] * 0.3
-    ft = cinzel(m["titulo"])
+    tt = m["titulo"] * s.get("tam_titulo", 1.0)  # "tam_titulo": 1.7 para un título bien grande (NAVIDAD)
+    ft = cinzel(tt)
     for l in s["titulo"]:
         l = l.upper()
-        w = cp.ancho_txt(d, l, ft, m["titulo"] * 0.02)
+        w = cp.ancho_txt(d, l, ft, tt * 0.02)
         f2 = ft
         if w > W - 110:  # renglón largo: se achica para que entre
-            f2 = cinzel(m["titulo"] * (W - 110) / w)
+            f2 = cinzel(tt * (W - 110) / w)
         cp.txt(d, cx, y, l, f2, CREMA, esp=f2.size * 0.02)
         y += cp.alto_linea(f2, 1.02)
     if s.get("bajada"):
