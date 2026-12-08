@@ -1,0 +1,48 @@
+{
+ "formato": "post",
+ "slides": [
+  {
+   "linea": "Dolce&Gabbana",
+   "titulo": [
+    "Navidad"
+   ],
+   "tam_titulo": 1.58,
+   "frase": "Regalate o regalá este perfume\nen esta Navidad",
+   "bajada": "The One for Men · Set de regalo",
+   "notas": [
+    [
+     "Salida",
+     [
+      "Pomelo",
+      "Albahaca"
+     ]
+    ],
+    [
+     "Corazón",
+     [
+      "Jengibre",
+      "Cardamomo"
+     ]
+    ],
+    [
+     "Fondo",
+     [
+      "Tabaco",
+      "Ámbar"
+     ]
+    ]
+   ],
+   "productos": [
+    {
+     "foto": "the-one.png",
+     "nombre": "Edición Navidad",
+     "detalle": "EDT 100 ml + 10 ml + gel de ducha 50 ml",
+     "escala": 1.3
+    }
+   ],
+   "pildoras": [],
+   "brillos": true,
+   "cta": "Link en la bio para comprar"
+  }
+ ]
+}
