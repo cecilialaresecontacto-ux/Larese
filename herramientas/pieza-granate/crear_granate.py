@@ -26,7 +26,7 @@ Spec (JSON):
       "notas": [["Salida", ["Limón"]], ["Corazón", ["Azahar"]], ["Fondo", ["Vainilla"]]],  # opcional
       "brillos": true,                     # opcional: destellos crema (Navidad, fiestas)
       "tam_titulo": 1.7,                   # opcional: agranda el título
-      "frase": "Regalá esta Navidad",      # opcional: frase en cursiva debajo del título
+      "frase": "Regalá esta Navidad",      # opcional: frase en negrita cursiva debajo del título
       "cta": "Link en la bio para comprar"
     }
   ]
@@ -243,7 +243,8 @@ def slide(s, formato, base):
         cp.txt(d, cx, y, l, f2, CREMA, esp=f2.size * 0.02)
         y += cp.alto_linea(f2, 1.02)
     if s.get("frase"):  # frase en cursiva debajo del título ("Regalá esta Navidad o autoregalate")
-        ff = cp.fuente(m["titulo"] * 0.62, "Cursiva")
+        ff = ImageFont.truetype(os.path.join(EXTRA, "PlayfairDisplay-Italic.ttf"), int(m["titulo"] * 0.46))
+        ff.set_variation_by_name("Bold Italic")  # negrita cursiva
         y -= m["titulo"] * 0.05
         for renglon in s["frase"].split("\n"):  # "\n" en la frase = otro renglón
             cp.txt(d, cx, y, renglon, ff, ROSADO)
