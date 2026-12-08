@@ -1,0 +1,35 @@
+{
+ "formato": "historia",
+ "etiqueta": "Regalate o regalá este perfume en esta Navidad",
+ "titulo": "Y",
+ "subtitulo": "Yves Saint Laurent · Eau de Parfum 100 ml",
+ "notas": [
+  [
+   "Salida",
+   [
+    "Manzana",
+    "Bergamota",
+    "Jengibre"
+   ]
+  ],
+  [
+   "Corazón",
+   [
+    "Salvia",
+    "Enebro",
+    "Lavanda"
+   ]
+  ],
+  [
+   "Fondo",
+   [
+    "Vetiver",
+    "Incienso",
+    "Haba tonka"
+   ]
+  ]
+ ],
+ "precio": 680000,
+ "imagen": "foto.jpg",
+ "cta": "¡Pedí el tuyo!"
+}
