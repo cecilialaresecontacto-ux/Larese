@@ -1,0 +1,15 @@
+{
+  "marca": "Alluvi Labs",
+  "titulo": "Glow",
+  "subtitulo": "Parches para ojos · 30 pares",
+  "frase": "Colágeno + péptido GHK-Cu",
+  "imagen": "../fotos/alluvi-glow-peptide-eye-patches.png",
+  "beneficios": [
+    ["gota", "**Hidrata** el contorno de ojos"],
+    ["brillo", "Mirada más **fresca** y luminosa"],
+    ["ondas", "Ayuda con **ojeras** e hinchazón"],
+    ["masaje", "**30 pares** con espátula incluida"]
+  ],
+  "precio": 120650,
+  "cta": "¡Pedí el tuyo!"
+}
