@@ -244,8 +244,11 @@ def slide(s, formato, base):
         y += cp.alto_linea(f2, 1.02)
     if s.get("frase"):  # frase en cursiva debajo del título ("Regalá esta Navidad o autoregalate")
         ff = cp.fuente(m["titulo"] * 0.62, "Cursiva")
-        cp.txt(d, cx, y - m["titulo"] * 0.05, s["frase"], ff, ROSADO)
-        y += cp.alto_linea(ff) * 0.95
+        y -= m["titulo"] * 0.05
+        for renglon in s["frase"].split("\n"):  # "\n" en la frase = otro renglón
+            cp.txt(d, cx, y, renglon, ff, ROSADO)
+            y += cp.alto_linea(ff) * 0.9
+        y += cp.alto_linea(ff) * 0.08
     if s.get("bajada"):
         y += m["bajada"] * 0.7
         f = cp.fuente(m["bajada"], "Medium")
