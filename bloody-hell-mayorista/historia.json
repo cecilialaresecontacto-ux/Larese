@@ -1,0 +1,24 @@
+{
+ "formato": "historia",
+ "slides": [
+  {
+   "linea": "Bidâya Parfums",
+   "titulo": [
+    "Precio",
+    "mayorista"
+   ],
+   "tam_titulo": 1.15,
+   "bajada": "Inspirado en L'Interdit · Givenchy",
+   "productos": [
+    {
+     "foto": "bloody-hell.png",
+     "nombre": "Bloody Hell",
+     "detalle": "Eau de Parfum 100 ml",
+     "escala": 1.1
+    }
+   ],
+   "pildoras": [],
+   "cta": "Consultá por WhatsApp"
+  }
+ ]
+}
