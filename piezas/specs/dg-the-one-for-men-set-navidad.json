@@ -1,0 +1,35 @@
+{
+  "titulo": "The One for Men",
+  "marca": "Dolce & Gabbana",
+  "tipo": "Set EDT 100 ml + 10 ml + gel de ducha 50 ml",
+  "para": "Para él",
+  "linea": "Set de regalo · Especial Navidad",
+  "etiqueta": "Especial Navidad",
+  "imagen": "../fotos/dg-the-one-for-men-set-navidad.png",
+  "precio": null,
+  "notas": [
+    [
+      "Salida",
+      [
+        "Pomelo",
+        "Albahaca"
+      ]
+    ],
+    [
+      "Corazón",
+      [
+        "Jengibre",
+        "Cardamomo"
+      ]
+    ],
+    [
+      "Fondo",
+      [
+        "Tabaco",
+        "Ámbar"
+      ]
+    ]
+  ],
+  "color": "#5A1020",
+  "shopify_id": 15710184669397
+}
