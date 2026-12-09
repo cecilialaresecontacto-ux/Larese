@@ -14,7 +14,8 @@
      "foto": "bloody-hell.png",
      "nombre": "Bloody Hell",
      "detalle": "Eau de Parfum 100 ml",
-     "escala": 1.1
+     "escala": 0.98,
+     "precio": 189000
     }
    ],
    "pildoras": [],
