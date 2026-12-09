@@ -1,0 +1,36 @@
+{
+ "formato": "post",
+ "etiqueta": "Precio unitario",
+ "titulo": "Odyssey Aqua",
+ "subtitulo": "Armaf · Eau de Parfum 100 ml",
+ "notas": [
+  [
+   "Salida",
+   [
+    "Naranja",
+    "Pomelo",
+    "Artemisa"
+   ]
+  ],
+  [
+   "Corazón",
+   [
+    "Menta",
+    "Lavanda"
+   ]
+  ],
+  [
+   "Fondo",
+   [
+    "Ambroxan",
+    "Pachulí",
+    "Ciprés"
+   ]
+  ]
+ ],
+ "precio": 220000,
+ "descuento": "Últimas 3 unidades",
+ "imagen": "foto.jpg",
+ "cta": "¡Pedí el tuyo!",
+ "sello_lado": "izquierda"
+}
