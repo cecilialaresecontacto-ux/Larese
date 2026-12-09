@@ -1,0 +1,55 @@
+{
+ "formato": "post",
+ "slides": [
+  {
+   "linea": "Armaf",
+   "titulo": [
+    "Precio",
+    "mayorista"
+   ],
+   "tam_titulo": 1.15,
+   "bajada": "Odyssey Aqua · Fresco y acuático",
+   "notas": [
+    [
+     "Salida",
+     [
+      "Naranja",
+      "Pomelo"
+     ]
+    ],
+    [
+     "Corazón",
+     [
+      "Menta",
+      "Lavanda"
+     ]
+    ],
+    [
+     "Fondo",
+     [
+      "Ambroxan",
+      "Ciprés"
+     ]
+    ]
+   ],
+   "productos": [
+    {
+     "foto": "foto.jpg",
+     "nombre": "Odyssey Aqua",
+     "detalle": "Eau de Parfum 100 ml",
+     "precio": 189300,
+     "escala": 1.0
+    }
+   ],
+   "pildoras": [
+    {
+     "texto": "¡Últimas 3 unidades!",
+     "x": 0.33,
+     "y": 0.565,
+     "giro": -5
+    }
+   ],
+   "cta": "Consultá por WhatsApp"
+  }
+ ]
+}
