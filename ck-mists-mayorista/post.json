@@ -1,0 +1,31 @@
+{
+ "formato": "post",
+ "etiqueta": "Precio mayorista",
+ "titulo": "Body Mist",
+ "subtitulo": "Calvin Klein · Hair & Body Mist 236 ml · 4 aromas",
+ "notas": [
+  [
+   "Golosos",
+   [
+    "Nude Vanilla",
+    "Silky Coconut"
+   ]
+  ],
+  [
+   "Frutal",
+   [
+    "Sheer Peach"
+   ]
+  ],
+  [
+   "Suave",
+   [
+    "Cotton Musk"
+   ]
+  ]
+ ],
+ "precio": 132500,
+ "precio_sufijo": "c/u",
+ "imagen": "foto.jpg",
+ "cta": "¡Consultá por WhatsApp!"
+}
