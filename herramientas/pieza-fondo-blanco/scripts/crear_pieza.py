@@ -20,6 +20,7 @@ Spec (JSON). Solo "formato" y "titulo" son obligatorios:
   "subtitulo": "Carolina Herrera · 3, 5 y 10 ml",
   "precio": 40000,                        # número en guaraníes -> "Gs. 40.000"
   "precio_prefijo": "Desde",              # opcional
+  "precio_sufijo": "c/u",                 # opcional, va después del precio
   "precio_anterior": 50000,               # opcional, se muestra tachado
   "descuento": "-20%",                    # opcional, sello blanco
   "imagen": "producto.png",               # foto del producto (ideal: fondo blanco o PNG recortado)
@@ -399,6 +400,8 @@ def precio(img, cx, y, spec, tam):
     actual = guaranies(spec.get("precio"))
     if actual and spec.get("precio_prefijo"):
         actual = f'{spec["precio_prefijo"]} {actual}'
+    if actual and spec.get("precio_sufijo"):
+        actual = f'{actual} {spec["precio_sufijo"]}'
     anterior = guaranies(spec.get("precio_anterior"))
     if anterior:
         f2 = fuente(tam * 0.46, b"Medium")

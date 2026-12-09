@@ -1,0 +1,33 @@
+{
+ "formato": "post",
+ "etiqueta": "Regalate o regalá este perfume en esta Navidad",
+ "titulo": "Body Mist",
+ "subtitulo": "Calvin Klein · Hair & Body Mist 236 ml · 6 aromas",
+ "notas": [
+  [
+   "Golosos",
+   [
+    "Nude Vanilla",
+    "Silky Coconut"
+   ]
+  ],
+  [
+   "Frutales",
+   [
+    "Sheer Peach",
+    "Smooth Berry"
+   ]
+  ],
+  [
+   "Suaves",
+   [
+    "Cotton Musk",
+    "Satin Cream"
+   ]
+  ]
+ ],
+ "precio": 145600,
+ "precio_sufijo": "c/u",
+ "imagen": "foto-post.jpg",
+ "cta": "¡Pedí el tuyo!"
+}
