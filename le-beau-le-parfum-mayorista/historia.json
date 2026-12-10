@@ -1,0 +1,47 @@
+{
+ "formato": "historia",
+ "slides": [
+  {
+   "linea": "Jean Paul Gaultier",
+   "titulo": [
+    "Precio",
+    "mayorista"
+   ],
+   "tam_titulo": 1.0,
+   "bajada": "Le Beau Le Parfum · Tester",
+   "notas": [
+    [
+     "Salida",
+     [
+      "Piña",
+      "Jengibre"
+     ]
+    ],
+    [
+     "Corazón",
+     [
+      "Madera de coco"
+     ]
+    ],
+    [
+     "Fondo",
+     [
+      "Haba tonka",
+      "Sándalo"
+     ]
+    ]
+   ],
+   "productos": [
+    {
+     "foto": "producto.png",
+     "nombre": "Le Beau Le Parfum",
+     "detalle": "EDP Intense 125 ml · Tester",
+     "precio": 447300,
+     "escala": 1.0
+    }
+   ],
+   "pildoras": [],
+   "cta": "Consultá por WhatsApp"
+  }
+ ]
+}
