@@ -1,0 +1,51 @@
+{
+ "formato": "historia",
+ "slides": [
+  {
+   "linea": "Lattafa",
+   "titulo": [
+    "Precio",
+    "mayorista"
+   ],
+   "tam_titulo": 1.0,
+   "bajada": "Asad Bourbon · Perfume árabe",
+   "notas": [
+    [
+     "Salida",
+     [
+      "Pimienta rosa",
+      "Lavanda",
+      "Ciruela"
+     ]
+    ],
+    [
+     "Corazón",
+     [
+      "Cacao",
+      "Davana",
+      "Nuez moscada"
+     ]
+    ],
+    [
+     "Fondo",
+     [
+      "Vetiver",
+      "Vainilla",
+      "Ámbar"
+     ]
+    ]
+   ],
+   "productos": [
+    {
+     "foto": "producto.png",
+     "nombre": "Asad Bourbon",
+     "detalle": "Eau de Parfum 100 ml",
+     "precio": 163800,
+     "escala": 1.0
+    }
+   ],
+   "pildoras": [],
+   "cta": "Consultá por WhatsApp"
+  }
+ ]
+}
