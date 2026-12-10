@@ -1,0 +1,51 @@
+{
+ "formato": "historia",
+ "slides": [
+  {
+   "linea": "Lattafa",
+   "titulo": [
+    "Precio",
+    "mayorista"
+   ],
+   "tam_titulo": 1.0,
+   "bajada": "Asad · Perfume árabe",
+   "notas": [
+    [
+     "Salida",
+     [
+      "Pimienta negra",
+      "Piña",
+      "Tabaco"
+     ]
+    ],
+    [
+     "Corazón",
+     [
+      "Café",
+      "Pachulí",
+      "Iris"
+     ]
+    ],
+    [
+     "Fondo",
+     [
+      "Ámbar",
+      "Vainilla",
+      "Maderas secas"
+     ]
+    ]
+   ],
+   "productos": [
+    {
+     "foto": "producto.png",
+     "nombre": "Asad",
+     "detalle": "Eau de Parfum 100 ml",
+     "precio": 132900,
+     "escala": 1.0
+    }
+   ],
+   "pildoras": [],
+   "cta": "Consultá por WhatsApp"
+  }
+ ]
+}
