@@ -1,0 +1,50 @@
+{
+ "formato": "post",
+ "slides": [
+  {
+   "linea": "Orientica",
+   "titulo": [
+    "Precio",
+    "mayorista"
+   ],
+   "tam_titulo": 1.0,
+   "bajada": "Royal Amber · Luxury Collection",
+   "notas": [
+    [
+     "Salida",
+     [
+      "Bergamota",
+      "Notas verdes"
+     ]
+    ],
+    [
+     "Corazón",
+     [
+      "Melón",
+      "Piña",
+      "Ámbar"
+     ]
+    ],
+    [
+     "Fondo",
+     [
+      "Vainilla",
+      "Almizcle",
+      "Maderas"
+     ]
+    ]
+   ],
+   "productos": [
+    {
+     "foto": "producto.png",
+     "nombre": "Royal Amber",
+     "detalle": "Eau de Parfum 80 ml",
+     "precio": 378000,
+     "escala": 1.04
+    }
+   ],
+   "pildoras": [],
+   "cta": "Consultá por WhatsApp"
+  }
+ ]
+}
