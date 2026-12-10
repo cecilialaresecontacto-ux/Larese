@@ -1,0 +1,35 @@
+{
+ "formato": "historia",
+ "etiqueta": "Precio mayorista",
+ "titulo": "Eternity",
+ "subtitulo": "Calvin Klein · For Men · EDT 100 ml",
+ "notas": [
+  [
+   "Salida",
+   [
+    "Mandarina",
+    "Salvia",
+    "Gálbano"
+   ]
+  ],
+  [
+   "Corazón",
+   [
+    "Lavanda",
+    "Albahaca",
+    "Geranio"
+   ]
+  ],
+  [
+   "Fondo",
+   [
+    "Sándalo",
+    "Cedro",
+    "Ámbar"
+   ]
+  ]
+ ],
+ "precio": 219800,
+ "imagen": "producto.png",
+ "cta": "¡Consultá por WhatsApp!"
+}
