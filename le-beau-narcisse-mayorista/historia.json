@@ -1,0 +1,45 @@
+{
+ "formato": "historia",
+ "slides": [
+  {
+   "linea": "Jean Paul Gaultier",
+   "titulo": [
+    "Precio",
+    "mayorista"
+   ],
+   "tam_titulo": 1.0,
+   "bajada": "Le Beau Narcisse · Tester",
+   "notas": [
+    [
+     "Salida",
+     [
+      "Bergamota"
+     ]
+    ],
+    [
+     "Corazón",
+     [
+      "Almizcle"
+     ]
+    ],
+    [
+     "Fondo",
+     [
+      "Haba tonka"
+     ]
+    ]
+   ],
+   "productos": [
+    {
+     "foto": "producto.png",
+     "nombre": "Le Beau Narcisse",
+     "detalle": "Eau de Parfum 125 ml · Tester",
+     "precio": 466700,
+     "escala": 1.0
+    }
+   ],
+   "pildoras": [],
+   "cta": "Consultá por WhatsApp"
+  }
+ ]
+}
