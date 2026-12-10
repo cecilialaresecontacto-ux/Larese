@@ -1,0 +1,48 @@
+{
+ "formato": "post",
+ "slides": [
+  {
+   "linea": "Carolina Herrera",
+   "titulo": [
+    "Precio",
+    "mayorista"
+   ],
+   "tam_titulo": 1.0,
+   "bajada": "Good Girl Jasmine Absolute · Tester",
+   "notas": [
+    [
+     "Salida",
+     [
+      "Mandarina",
+      "Grosella negra"
+     ]
+    ],
+    [
+     "Corazón",
+     [
+      "Jazmín",
+      "Almendra"
+     ]
+    ],
+    [
+     "Fondo",
+     [
+      "Toffee",
+      "Haba tonka"
+     ]
+    ]
+   ],
+   "productos": [
+    {
+     "foto": "foto.jpg",
+     "nombre": "Jasmine Absolute",
+     "detalle": "EDP Absolute 80 ml · Tester",
+     "precio": 535500,
+     "escala": 1.04
+    }
+   ],
+   "pildoras": [],
+   "cta": "Consultá por WhatsApp"
+  }
+ ]
+}
