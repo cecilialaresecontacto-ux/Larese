@@ -1,0 +1,49 @@
+{
+ "formato": "post",
+ "slides": [
+  {
+   "linea": "Rasasi",
+   "titulo": [
+    "Precio",
+    "mayorista"
+   ],
+   "tam_titulo": 1.0,
+   "bajada": "Hawas Atlantis · For Him",
+   "notas": [
+    [
+     "Salida",
+     [
+      "Bergamota",
+      "Gálbano",
+      "Jengibre"
+     ]
+    ],
+    [
+     "Corazón",
+     [
+      "Notas minerales",
+      "Notas saladas"
+     ]
+    ],
+    [
+     "Fondo",
+     [
+      "Sándalo",
+      "Cedro"
+     ]
+    ]
+   ],
+   "productos": [
+    {
+     "foto": "producto.png",
+     "nombre": "Hawas Atlantis",
+     "detalle": "Eau de Parfum 100 ml",
+     "precio": 183709,
+     "escala": 1.04
+    }
+   ],
+   "pildoras": [],
+   "cta": "Consultá por WhatsApp"
+  }
+ ]
+}
