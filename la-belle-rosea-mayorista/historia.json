@@ -1,0 +1,45 @@
+{
+ "formato": "historia",
+ "slides": [
+  {
+   "linea": "Jean Paul Gaultier",
+   "titulo": [
+    "Precio",
+    "mayorista"
+   ],
+   "tam_titulo": 1.0,
+   "bajada": "La Belle Rosea · Tester",
+   "notas": [
+    [
+     "Salida",
+     [
+      "Acorde acuático"
+     ]
+    ],
+    [
+     "Corazón",
+     [
+      "Peonía"
+     ]
+    ],
+    [
+     "Fondo",
+     [
+      "Vainilla"
+     ]
+    ]
+   ],
+   "productos": [
+    {
+     "foto": "producto.png",
+     "nombre": "La Belle Rosea",
+     "detalle": "Eau de Parfum 100 ml · Tester",
+     "precio": 491400,
+     "escala": 1.0
+    }
+   ],
+   "pildoras": [],
+   "cta": "Consultá por WhatsApp"
+  }
+ ]
+}
