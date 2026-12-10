@@ -1,0 +1,35 @@
+{
+ "formato": "historia",
+ "etiqueta": "Perfume · Para él",
+ "titulo": "Eternity",
+ "subtitulo": "Calvin Klein · For Men · EDT 100 ml",
+ "notas": [
+  [
+   "Salida",
+   [
+    "Mandarina",
+    "Salvia",
+    "Gálbano"
+   ]
+  ],
+  [
+   "Corazón",
+   [
+    "Lavanda",
+    "Albahaca",
+    "Geranio"
+   ]
+  ],
+  [
+   "Fondo",
+   [
+    "Sándalo",
+    "Cedro",
+    "Ámbar"
+   ]
+  ]
+ ],
+ "precio": 260000,
+ "imagen": "producto.png",
+ "cta": "¡Pedí el tuyo!"
+}
