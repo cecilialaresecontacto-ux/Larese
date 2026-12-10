@@ -1,0 +1,33 @@
+{
+ "formato": "post",
+ "etiqueta": "Precio mayorista",
+ "titulo": "212 Sexy",
+ "subtitulo": "Carolina Herrera · Eau de Parfum 100 ml",
+ "notas": [
+  [
+   "Salida",
+   [
+    "Bergamota",
+    "Pimienta rosa"
+   ]
+  ],
+  [
+   "Corazón",
+   [
+    "Gardenia",
+    "Algodón de azúcar"
+   ]
+  ],
+  [
+   "Fondo",
+   [
+    "Vainilla",
+    "Sándalo",
+    "Almizcle"
+   ]
+  ]
+ ],
+ "precio": 427800,
+ "imagen": "producto.png",
+ "cta": "¡Consultá por WhatsApp!"
+}
