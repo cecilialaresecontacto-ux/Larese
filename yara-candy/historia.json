@@ -1,0 +1,33 @@
+{
+ "formato": "historia",
+ "etiqueta": "Perfume · Para ella",
+ "titulo": "Yara Candy",
+ "subtitulo": "Lattafa · Eau de Parfum 100 ml",
+ "notas": [
+  [
+   "Salida",
+   [
+    "Grosella negra",
+    "Mandarina verde"
+   ]
+  ],
+  [
+   "Corazón",
+   [
+    "Caramelo de fresa",
+    "Gardenia"
+   ]
+  ],
+  [
+   "Fondo",
+   [
+    "Vainilla",
+    "Ámbar",
+    "Sándalo"
+   ]
+  ]
+ ],
+ "precio": 138000,
+ "imagen": "producto.png",
+ "cta": "¡Pedí el tuyo!"
+}
