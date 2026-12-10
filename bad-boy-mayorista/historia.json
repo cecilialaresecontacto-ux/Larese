@@ -1,0 +1,48 @@
+{
+ "formato": "historia",
+ "slides": [
+  {
+   "linea": "Carolina Herrera",
+   "titulo": [
+    "Precio",
+    "mayorista"
+   ],
+   "tam_titulo": 1.0,
+   "bajada": "Bad Boy · Tester",
+   "notas": [
+    [
+     "Salida",
+     [
+      "Bergamota",
+      "Pimienta"
+     ]
+    ],
+    [
+     "Corazón",
+     [
+      "Salvia",
+      "Vetiver"
+     ]
+    ],
+    [
+     "Fondo",
+     [
+      "Haba tonka",
+      "Cacao"
+     ]
+    ]
+   ],
+   "productos": [
+    {
+     "foto": "producto.png",
+     "nombre": "Bad Boy",
+     "detalle": "EDT 100 ml · Tester",
+     "precio": 333500,
+     "escala": 1.0
+    }
+   ],
+   "pildoras": [],
+   "cta": "Consultá por WhatsApp"
+  }
+ ]
+}
