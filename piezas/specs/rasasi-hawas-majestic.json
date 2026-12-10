@@ -1,0 +1,14 @@
+{
+  "titulo": "Hawas Majestic",
+  "marca": "Rasasi",
+  "tipo": "Eau de Parfum 100 ml",
+  "para": "Para él",
+  "imagen": "../fotos/rasasi-hawas-majestic.jpg",
+  "precio": 282000,
+  "notas": [
+    ["Salida", ["Azafrán", "Cítricos", "Jazmín", "Hojas verdes"]],
+    ["Corazón", ["Notas minerales", "Ámbar gris", "Amberwood"]],
+    ["Fondo", ["Almizcle", "Musgo de roble", "Abeto", "Cedro"]]
+  ],
+  "color": "#8E1B1B"
+}

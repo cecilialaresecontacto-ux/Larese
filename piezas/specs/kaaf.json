@@ -1,0 +1,13 @@
+{
+  "titulo": "Kaaf",
+  "marca": "Ahmed Al Maghribi",
+  "tipo": "Extrait de Parfum 100 ml",
+  "para": "Unisex",
+  "imagen": "../fotos/kaaf.jpg",
+  "precio": 270000,
+  "notas": [
+    ["Salida", ["Frutos rojos", "Sandía", "Naranja de Sicilia", "Lavanda"]],
+    ["Corazón", ["Jazmín", "Lirio de los valles", "Loto", "Notas marinas"]],
+    ["Fondo", ["Ambroxan", "Almizcle blanco", "Sándalo"]]
+  ]
+}

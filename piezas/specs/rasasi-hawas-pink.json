@@ -1,0 +1,14 @@
+{
+  "titulo": "Hawas Pink",
+  "marca": "Rasasi",
+  "tipo": "Eau de Parfum 100 ml",
+  "para": "Para ella",
+  "imagen": "../fotos/rasasi-hawas-pink.jpg",
+  "precio": 282000,
+  "notas": [
+    ["Salida", ["Neroli", "Canela", "Nuez moscada"]],
+    ["Corazón", ["Nardo", "Malvavisco", "Azahar"]],
+    ["Fondo", ["Algodón de azúcar", "Haba tonka", "Vainilla"]]
+  ],
+  "color": "#C2477F"
+}

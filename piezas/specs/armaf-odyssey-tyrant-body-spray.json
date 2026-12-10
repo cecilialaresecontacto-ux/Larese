@@ -1,0 +1,15 @@
+{
+  "titulo": "Odyssey Tyrant",
+  "marca": "Armaf",
+  "tipo": "Perfume Body Spray 200 ml",
+  "para": "Para él",
+  "linea": "Body Spray · Para él",
+  "imagen": "../fotos/armaf-odyssey-tyrant-body-spray.jpg",
+  "precio": 55000,
+  "notas": [
+    ["Salida", ["Pomelo", "Cítricos"]],
+    ["Corazón", ["Pimienta", "Geranio", "Lavanda"]],
+    ["Fondo", ["Ambroxan", "Vetiver", "Cedro"]]
+  ],
+  "color": "#7A6A10"
+}

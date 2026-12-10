@@ -1,0 +1,33 @@
+{
+  "titulo": "Club de Nuit Untold",
+  "marca": "Armaf",
+  "detalle": "EDP 105 ml · Ámbar amaderado",
+  "tipo": "Eau de Parfum 105 ml",
+  "para": "Unisex",
+  "imagen": "../fotos/club-de-nuit-untold.png",
+  "precio": 193800,
+  "notas": [
+    [
+      "Salida",
+      [
+        "Azafrán",
+        "Jazmín"
+      ]
+    ],
+    [
+      "Corazón",
+      [
+        "Madera ambarada",
+        "Ámbar gris"
+      ]
+    ],
+    [
+      "Fondo",
+      [
+        "Resina de abeto",
+        "Cedro"
+      ]
+    ]
+  ],
+  "fondo_notas": "../fondos-notas/club-de-nuit-untold.png"
+}

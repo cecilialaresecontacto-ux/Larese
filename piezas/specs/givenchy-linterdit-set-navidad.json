@@ -1,0 +1,37 @@
+{
+  "titulo": "L'Interdit",
+  "marca": "Givenchy",
+  "tipo": "Set de regalo 3 piezas",
+  "para": "Para ella",
+  "linea": "Set de regalo · Especial Navidad",
+  "etiqueta": "Especial Navidad",
+  "imagen": "../fotos/givenchy-linterdit-set-navidad.png",
+  "precio": null,
+  "notas": [
+    [
+      "Salida",
+      [
+        "Pera",
+        "Bergamota"
+      ]
+    ],
+    [
+      "Corazón",
+      [
+        "Tuberosa",
+        "Azahar",
+        "Jazmín"
+      ]
+    ],
+    [
+      "Fondo",
+      [
+        "Pachulí",
+        "Vainilla",
+        "Vetiver"
+      ]
+    ]
+  ],
+  "color": "#5A1020",
+  "shopify_id": 15710187258069
+}

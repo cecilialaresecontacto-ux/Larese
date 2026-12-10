@@ -1,0 +1,13 @@
+{
+  "titulo": "Odyssey Aqua",
+  "marca": "Armaf",
+  "tipo": "Eau de Parfum 100 ml",
+  "para": "Para él",
+  "imagen": "../fotos/odyssey-aqua.jpg",
+  "precio": 240000,
+  "notas": [
+    ["Salida", ["Naranja", "Pomelo", "Artemisa"]],
+    ["Corazón", ["Menta", "Lavanda"]],
+    ["Fondo", ["Ambroxan", "Pachulí", "Ciprés"]]
+  ]
+}

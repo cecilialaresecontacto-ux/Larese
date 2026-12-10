@@ -1,0 +1,36 @@
+{
+  "titulo": "Wild One",
+  "marca": "Armaf Odyssey",
+  "tipo": "Perfume Body Spray 200 ml",
+  "para": "Para él",
+  "linea": "Body Spray · Para él",
+  "imagen": "../fotos/armaf-odyssey-wild-one-body-spray.jpg",
+  "precio": 43400,
+  "notas": [
+    [
+      "Salida",
+      [
+        "Bergamota",
+        "Limón",
+        "Menta"
+      ]
+    ],
+    [
+      "Corazón",
+      [
+        "Lavanda",
+        "Jengibre",
+        "Pimienta rosa"
+      ]
+    ],
+    [
+      "Fondo",
+      [
+        "Vetiver",
+        "Sándalo",
+        "Pachulí"
+      ]
+    ]
+  ],
+  "color": "#2A2622"
+}

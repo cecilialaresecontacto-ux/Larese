@@ -1,0 +1,14 @@
+{
+  "titulo": "Bloody Hell",
+  "marca": "Bidaya Parfums",
+  "tipo": "Eau de Parfum 100 ml",
+  "para": "Para ella",
+  "imagen": "../fotos/bidaya-bloody-hell.png",
+  "precio": 189000,
+  "notas": [
+    ["Salida", ["Jengibre", "Naranja sanguina", "Mandarina"]],
+    ["Corazón", ["Tuberosa", "Jazmín", "Pimienta de Jamaica"]],
+    ["Fondo", ["Pachulí", "Sándalo", "Vetiver", "Ámbar"]]
+  ],
+  "color": "#5A1020"
+}

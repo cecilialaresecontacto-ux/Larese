@@ -1,0 +1,36 @@
+{
+  "titulo": "Dubai Chocolat",
+  "marca": "Armaf Odyssey",
+  "tipo": "Perfume Body Spray 200 ml",
+  "para": "Unisex",
+  "linea": "Body Spray · Unisex",
+  "imagen": "../fotos/armaf-odyssey-dubai-chocolat-body-spray.png",
+  "precio": 56700,
+  "notas": [
+    [
+      "Salida",
+      [
+        "Pistacho",
+        "Café",
+        "Avellana"
+      ]
+    ],
+    [
+      "Corazón",
+      [
+        "Chocolate",
+        "Vainilla",
+        "Cardamomo"
+      ]
+    ],
+    [
+      "Fondo",
+      [
+        "Caramelo",
+        "Haba tonka",
+        "Ámbar"
+      ]
+    ]
+  ],
+  "color": "#5A3A26"
+}

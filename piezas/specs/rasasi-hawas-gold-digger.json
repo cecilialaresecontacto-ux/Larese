@@ -1,0 +1,35 @@
+{
+  "titulo": "Gold Digger",
+  "marca": "Rasasi Hawas",
+  "tipo": "Eau de Parfum 100 ml",
+  "para": "Para él",
+  "imagen": "../fotos/rasasi-hawas-gold-digger.jpg",
+  "precio": 230000,
+  "notas": [
+    [
+      "Salida",
+      [
+        "Lavanda",
+        "Pera",
+        "Menta",
+        "Bergamota"
+      ]
+    ],
+    [
+      "Corazón",
+      [
+        "Canela",
+        "Salvia"
+      ]
+    ],
+    [
+      "Fondo",
+      [
+        "Vainilla",
+        "Ámbar",
+        "Cedro",
+        "Pachulí"
+      ]
+    ]
+  ]
+}

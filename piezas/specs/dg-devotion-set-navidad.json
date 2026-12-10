@@ -1,0 +1,16 @@
+{
+  "titulo": "Devotion",
+  "marca": "Dolce & Gabbana",
+  "tipo": "Set EDP 100 ml + 10 ml + 5 ml",
+  "para": "Para ella",
+  "linea": "Set de regalo · Especial Navidad",
+  "etiqueta": "Especial Navidad",
+  "imagen": "../fotos/dg-devotion-set-navidad.png",
+  "precio": 490000,
+  "notas": [
+    ["Salida", ["Limón confitado"]],
+    ["Corazón", ["Azahar"]],
+    ["Fondo", ["Vainilla", "Notas cremosas"]]
+  ],
+  "color": "#5A1020"
+}

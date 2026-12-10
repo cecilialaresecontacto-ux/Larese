@@ -1,0 +1,13 @@
+{
+  "titulo": "Libre",
+  "marca": "Yves Saint Laurent",
+  "tipo": "Eau de Parfum 90 ml",
+  "para": "Para ella",
+  "imagen": "../fotos/ysl-libre-edp.png",
+  "precio": 810000,
+  "notas": [
+    ["Salida", ["Lavanda", "Mandarina", "Grosella negra", "Petitgrain"]],
+    ["Corazón", ["Lavanda", "Flor de azahar", "Jazmín"]],
+    ["Fondo", ["Vainilla de Madagascar", "Almizcle", "Cedro", "Ámbar gris"]]
+  ]
+}

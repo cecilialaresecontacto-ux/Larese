@@ -1,0 +1,14 @@
+{
+  "titulo": "La Voie",
+  "marca": "Maison Alhambra",
+  "tipo": "Eau de Parfum 100 ml",
+  "para": "Para ella",
+  "imagen": "../fotos/maison-alhambra-la-voie.png",
+  "precio": 164000,
+  "notas": [
+    ["Salida", ["Bergamota", "Azahar"]],
+    ["Corazón", ["Jazmín", "Tuberosa"]],
+    ["Fondo", ["Vainilla", "Cedro", "Almizcle blanco"]]
+  ],
+  "color": "#5A1020"
+}
