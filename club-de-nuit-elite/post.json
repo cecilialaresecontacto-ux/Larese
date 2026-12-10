@@ -1,0 +1,35 @@
+{
+ "formato": "post",
+ "etiqueta": "Perfume · Para él",
+ "titulo": "Club de Nuit Élite",
+ "subtitulo": "Armaf · Eau de Parfum 105 ml",
+ "notas": [
+  [
+   "Salida",
+   [
+    "Té verde",
+    "Bergamota",
+    "Manzana"
+   ]
+  ],
+  [
+   "Corazón",
+   [
+    "Rosa",
+    "Grosella negra",
+    "Geranio"
+   ]
+  ],
+  [
+   "Fondo",
+   [
+    "Vetiver",
+    "Cedro",
+    "Almizcle"
+   ]
+  ]
+ ],
+ "precio": 204600,
+ "imagen": "producto.png",
+ "cta": "¡Pedí el tuyo!"
+}
