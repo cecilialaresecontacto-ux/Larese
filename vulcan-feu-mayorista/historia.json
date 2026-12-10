@@ -1,0 +1,51 @@
+{
+ "formato": "historia",
+ "slides": [
+  {
+   "linea": "French Avenue",
+   "titulo": [
+    "Precio",
+    "mayorista"
+   ],
+   "tam_titulo": 1.0,
+   "bajada": "Vulcan Feu · Perfume árabe",
+   "notas": [
+    [
+     "Salida",
+     [
+      "Mango",
+      "Jengibre",
+      "Limón"
+     ]
+    ],
+    [
+     "Corazón",
+     [
+      "Pimienta rosa",
+      "Jazmín",
+      "Praliné"
+     ]
+    ],
+    [
+     "Fondo",
+     [
+      "Haba tonka",
+      "Cedro",
+      "Ámbar gris"
+     ]
+    ]
+   ],
+   "productos": [
+    {
+     "foto": "producto.png",
+     "nombre": "Vulcan Feu",
+     "detalle": "Eau de Parfum 100 ml",
+     "precio": 185600,
+     "escala": 1.0
+    }
+   ],
+   "pildoras": [],
+   "cta": "Consultá por WhatsApp"
+  }
+ ]
+}
