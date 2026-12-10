@@ -1,0 +1,37 @@
+{
+ "formato": "historia",
+ "slides": [
+  {
+   "linea": "Sumate a nuestro",
+   "titulo": [
+    "Grupo",
+    "mayorista"
+   ],
+   "tam_titulo": 1.1,
+   "frase": "Perfumes para revender\na precio mayorista",
+   "bajada": "Diseñador · Árabes · Nicho",
+   "productos": [
+    {
+     "foto": "y-ysl.jpg",
+     "nombre": "Diseñador",
+     "detalle": "YSL · Y EDP",
+     "escala": 1.0
+    },
+    {
+     "foto": "bloody-hell.png",
+     "nombre": "Árabe",
+     "detalle": "Bidâya · Bloody Hell",
+     "escala": 1.0
+    },
+    {
+     "foto": "erba-pura.jpg",
+     "nombre": "Nicho",
+     "detalle": "Xerjoff · Erba Pura",
+     "escala": 1.0
+    }
+   ],
+   "pildoras": [],
+   "cta": "Escribinos para sumarte"
+  }
+ ]
+}
