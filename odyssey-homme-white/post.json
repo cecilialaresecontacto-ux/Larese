@@ -1,0 +1,35 @@
+{
+ "formato": "post",
+ "etiqueta": "Precio mayorista",
+ "titulo": "Odyssey Homme",
+ "subtitulo": "Armaf · White Edition · EDP 100 ml",
+ "notas": [
+  [
+   "Salida",
+   [
+    "Menta",
+    "Pimienta rosa",
+    "Cardamomo"
+   ]
+  ],
+  [
+   "Corazón",
+   [
+    "Salvia",
+    "Piña",
+    "Acorde acuático"
+   ]
+  ],
+  [
+   "Fondo",
+   [
+    "Cedro",
+    "Ambarwood",
+    "Vainilla"
+   ]
+  ]
+ ],
+ "precio": 157500,
+ "imagen": "producto.png",
+ "cta": "¡Consultá por WhatsApp!"
+}
