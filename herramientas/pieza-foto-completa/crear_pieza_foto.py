@@ -169,9 +169,10 @@ def armar(spec, formato, base_dir):
         f = fuente(M["anterior"], "Medium")
         capas.append(("anterior", y, f))
         y += alto_linea(f) * 0.95
-    fp = serif(M["precio"])
-    capas.append(("precio", y, fp))
-    y += alto_linea(fp) * (1.08 if en_linea else 1.0)
+    if spec.get("precio"):  # opcional: sin precio la pieza pasa directo al botón
+        fp = serif(M["precio"])
+        capas.append(("precio", y, fp))
+        y += alto_linea(fp) * (1.08 if en_linea else 1.0)
     if spec.get("cta"):
         f = fuente(M["cta"], "SemiBold")
         capas.append(("cta", y, f))
