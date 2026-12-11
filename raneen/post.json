@@ -1,0 +1,35 @@
+{
+ "formato": "post",
+ "etiqueta": "Perfume · Para ella",
+ "titulo": "Raneen",
+ "subtitulo": "Asdaaf · Eau de Parfum 100 ml",
+ "notas": [
+  [
+   "Salida",
+   [
+    "Pitahaya",
+    "Pera",
+    "Mandarina"
+   ]
+  ],
+  [
+   "Corazón",
+   [
+    "Jazmín",
+    "Fresia",
+    "Azahar"
+   ]
+  ],
+  [
+   "Fondo",
+   [
+    "Vainilla",
+    "Haba tonka",
+    "Almizcle"
+   ]
+  ]
+ ],
+ "precio": 170000,
+ "imagen": "producto.png",
+ "cta": "¡Pedí el tuyo!"
+}
