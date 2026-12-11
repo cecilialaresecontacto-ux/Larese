@@ -21,6 +21,9 @@ Spec (JSON):
   "cursiva": "Victoria's Secret",
   "titulo": "Body Splash",
   "detalle": "Pure Seduction · Coconut Passion · Love Spell",
+  "productos": [                     # opcional: hasta 3 columnas debajo del título
+    {"medida": "5 ml", "marca": "Versace", "nombre": "Bright Crystal", "momento": "La oficina y el día a día"}
+  ],
   "precio_anterior": 135000,
   "precio": 97000,
   "cta": "¡Pedí el tuyo!"
@@ -48,9 +51,9 @@ BLANCO = (255, 255, 255)
 TAM = {"post": (1080, 1350), "historia": (1080, 1920)}
 MEDIDAS = {
     "post": dict(inicio=34, logo_w=170, pildora=27, cursiva=42, titulo=84, detalle=19, anterior=28,
-                 precio=70, cta=26, pie=0, precio_en_linea=True),
+                 precio=70, cta=26, pie=0, precio_en_linea=True, prod=19),
     "historia": dict(inicio=160, logo_w=250, pildora=46, cursiva=66, titulo=124, detalle=28,
-                     anterior=40, precio=112, cta=40, pie=29),
+                     anterior=40, precio=112, cta=40, pie=29, prod=27),
 }
 
 
@@ -118,6 +121,44 @@ def pildora(img, cx, y, texto, f, relleno, color_txt, esp=0, px=1.0, py=0.42):
     return caja[3]
 
 
+def medir_productos(d, productos, W, tam):
+    """Columnas con píldora de medida, marca, nombre y para qué momento es. Devuelve el alto."""
+    n = len(productos)
+    ancho = (W - 120) / n - tam * 1.2
+    fm, fn, fo = fuente(tam * 0.95, "SemiBold"), fuente(tam * 1.25, "SemiBold"), fuente(tam, "Medium")
+    cols = []
+    for p in productos:
+        nombre = envolver(d, p["nombre"], fn, ancho, 0)
+        momento = envolver(d, p.get("momento", ""), fo, ancho, 0) if p.get("momento") else []
+        alto = (alto_linea(fm) + 2 * fm.size * 0.42 + tam * 0.55 + alto_linea(fm) * 1.1
+                + alto_linea(fn, 1.1) * len(nombre) + tam * 0.35 + alto_linea(fo, 1.25) * len(momento))
+        cols.append((p, nombre, momento, alto))
+    return (fm, fn, fo), cols, max(c[3] for c in cols)
+
+
+def dibujar_productos(img, y, W, fuentes, cols, alto, tam):
+    d = ImageDraw.Draw(img)
+    fm, fn, fo = fuentes
+    n = len(cols)
+    paso = (W - 120) / n
+    for i, (p, nombre, momento, _) in enumerate(cols):
+        cx = 60 + paso * (i + 0.5)
+        if i:
+            d.line((60 + paso * i, y + tam * 0.4, 60 + paso * i, y + alto - tam * 0.2), fill=(*GRIS_ROSADO, 140), width=2)
+        yy = pildora(img, cx, y, p["medida"].upper(), fm, GRANATE, BLANCO, esp=fm.size * 0.08, px=0.9, py=0.35)
+        yy += tam * 0.55
+        if p.get("marca"):
+            txt(d, cx, yy, p["marca"].upper(), fm, GRANATE, esp=fm.size * 0.04)
+            yy += alto_linea(fm) * 1.1
+        for l in nombre:
+            txt(d, cx, yy, l, fn, MARRON)
+            yy += alto_linea(fn, 1.1)
+        yy += tam * 0.35
+        for l in momento:
+            txt(d, cx, yy, l, fo, MARRON)
+            yy += alto_linea(fo, 1.25)
+
+
 def pie(img, y, tam):
     w = img.size[0]
     d = ImageDraw.Draw(img)
@@ -164,6 +205,11 @@ def armar(spec, formato, base_dir):
         lineas = envolver(ImageDraw.Draw(img), spec["detalle"].upper(), f, W - 150, M["detalle"] * 0.06)
         capas.append(("detalle", y, (f, lineas)))
         y += alto_linea(f, 1.25) * len(lineas) + M["anterior"] * 0.6
+    if spec.get("productos"):
+        y += M["prod"] * 0.4
+        fuentes, cols, alto = medir_productos(ImageDraw.Draw(img), spec["productos"], W, M["prod"])
+        capas.append(("productos", y, (fuentes, cols, alto)))
+        y += alto + M["anterior"] * 0.9
     en_linea = M.get("precio_en_linea")  # precio anterior al lado del nuevo (piezas más bajas)
     if spec.get("precio_anterior") and not en_linea:
         f = fuente(M["anterior"], "Medium")
@@ -198,6 +244,10 @@ def armar(spec, formato, base_dir):
             for l in lineas:
                 txt(d, cx, yy, l, f, MARRON, esp=f.size * 0.06)
                 yy += alto_linea(f, 1.25)
+        elif tipo == "productos":
+            fuentes, cols, alto = dato
+            dibujar_productos(img, yy, W, fuentes, cols, alto, M["prod"])
+            d = ImageDraw.Draw(img)
         elif tipo == "anterior":
             t = guaranies(spec["precio_anterior"])
             w = d.textlength(t, font=dato)

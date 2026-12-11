@@ -1,13 +1,32 @@
 {
  "foto": "foto.jpg",
  "base_y": {
-  "post": 1560,
-  "historia": 1600
+  "post": 1470,
+  "historia": 1470
  },
  "pildora": "Combo limitado",
  "cursiva": "Para cada momento",
  "titulo": "Trío perfecto",
- "detalle": "Bright Crystal 5 ml, Devotion 10 ml y Light Blue 5 ml",
  "cta": "¡Reservá el tuyo!",
- "precio": 120000
+ "precio": 120000,
+ "productos": [
+  {
+   "medida": "5 ml",
+   "marca": "Versace",
+   "nombre": "Bright Crystal",
+   "momento": "La oficina, la facultad o el trabajo"
+  },
+  {
+   "medida": "10 ml",
+   "marca": "Dolce & Gabbana",
+   "nombre": "Devotion",
+   "momento": "Cenas, citas y salidas"
+  },
+  {
+   "medida": "5 ml",
+   "marca": "Dolce & Gabbana",
+   "nombre": "Light Blue",
+   "momento": "Verano, la pileta, la playa y las vacaciones"
+  }
+ ]
 }
