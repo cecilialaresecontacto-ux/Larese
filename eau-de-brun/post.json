@@ -1,0 +1,34 @@
+{
+ "formato": "post",
+ "etiqueta": "Nuevo lanzamiento",
+ "titulo": "Eau de Brun",
+ "subtitulo": "French Avenue · Eau de Parfum 100 ml",
+ "notas": [
+  [
+   "Salida",
+   [
+    "Naranja sanguina",
+    "Cardamomo",
+    "Canela"
+   ]
+  ],
+  [
+   "Corazón",
+   [
+    "Azahar",
+    "Lavanda",
+    "Oud"
+   ]
+  ],
+  [
+   "Fondo",
+   [
+    "Ámbar",
+    "Vainilla",
+    "Almizcle"
+   ]
+  ]
+ ],
+ "imagen": "foto.jpg",
+ "cta": "¡Pedí el tuyo!"
+}
