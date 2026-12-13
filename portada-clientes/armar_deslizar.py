@@ -15,7 +15,7 @@ sys.path.insert(0, os.path.join(AQUI, "..", "herramientas", "pieza-fondo-blanco"
 import crear_granate as cg  # noqa: E402
 import crear_pieza as cp  # noqa: E402
 
-PRODUCTOS = ["raneen/producto.png", "asad-polar/producto.png", "supremacy-collectors/producto.png"]
+PRODUCTOS = ["portada-clientes/fotos/libre-frasco.png", "portada-clientes/fotos/lemale.png", "bloody-hell-navidad/bloody-hell.png"]
 M = {
     "post": dict(W=1080, H=1350, y0=44, logo=170, linea=24, titulo=98, frase=48, estrella=20, prod=250,
                  cta=34, pie=26),
