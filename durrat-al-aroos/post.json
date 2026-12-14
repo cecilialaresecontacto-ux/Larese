@@ -1,0 +1,33 @@
+{
+ "formato": "post",
+ "etiqueta": "Perfume · Para ella",
+ "titulo": "Durrat",
+ "subtitulo": "Al Wataniah · Al Aroos · EDP 85 ml",
+ "notas": [
+  [
+   "Salida",
+   [
+    "Almizcle blanco",
+    "Cipriol"
+   ]
+  ],
+  [
+   "Corazón",
+   [
+    "Vainilla",
+    "Azafrán",
+    "Cardamomo"
+   ]
+  ],
+  [
+   "Fondo",
+   [
+    "Madera de gaiac",
+    "Haba tonka"
+   ]
+  ]
+ ],
+ "precio": 98450,
+ "imagen": "producto.png",
+ "cta": "¡Pedí el tuyo!"
+}
