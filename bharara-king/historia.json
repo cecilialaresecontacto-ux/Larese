@@ -1,0 +1,33 @@
+{
+ "formato": "historia",
+ "etiqueta": "Perfume · Para él",
+ "titulo": "Bharara King",
+ "subtitulo": "Bharara · Eau de Parfum 100 ml",
+ "notas": [
+  [
+   "Salida",
+   [
+    "Bergamota",
+    "Limón",
+    "Naranja"
+   ]
+  ],
+  [
+   "Corazón",
+   [
+    "Notas frutales"
+   ]
+  ],
+  [
+   "Fondo",
+   [
+    "Vainilla",
+    "Almizcle blanco",
+    "Ámbar"
+   ]
+  ]
+ ],
+ "precio": 381300,
+ "imagen": "producto.png",
+ "cta": "¡Pedí el tuyo!"
+}
