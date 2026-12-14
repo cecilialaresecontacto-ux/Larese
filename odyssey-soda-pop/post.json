@@ -1,0 +1,35 @@
+{
+ "formato": "post",
+ "etiqueta": "Perfume · Unisex",
+ "titulo": "Soda Pop",
+ "subtitulo": "Armaf · Odyssey · Eau de Parfum 100 ml",
+ "notas": [
+  [
+   "Salida",
+   [
+    "Cola",
+    "Menta",
+    "Jengibre"
+   ]
+  ],
+  [
+   "Corazón",
+   [
+    "Té negro",
+    "Canela",
+    "Nuez moscada"
+   ]
+  ],
+  [
+   "Fondo",
+   [
+    "Haba tonka",
+    "Vainilla",
+    "Almizcle blanco"
+   ]
+  ]
+ ],
+ "precio": 157600,
+ "imagen": "foto-recorte.jpg",
+ "cta": "¡Pedí el tuyo!"
+}
