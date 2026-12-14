@@ -1,0 +1,34 @@
+{
+ "formato": "post",
+ "etiqueta": "Perfume · Para ella",
+ "titulo": "Bubble Gum",
+ "subtitulo": "Moschino · Toy 2 · Eau de Toilette 100 ml",
+ "notas": [
+  [
+   "Salida",
+   [
+    "Limón",
+    "Naranja",
+    "Cítricos"
+   ]
+  ],
+  [
+   "Corazón",
+   [
+    "Chicle",
+    "Durazno",
+    "Rosa"
+   ]
+  ],
+  [
+   "Fondo",
+   [
+    "Cedro",
+    "Ámbar",
+    "Almizcle"
+   ]
+  ]
+ ],
+ "imagen": "producto.png",
+ "cta": "¡Pedí el tuyo!"
+}
