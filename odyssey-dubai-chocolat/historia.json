@@ -1,0 +1,35 @@
+{
+ "formato": "historia",
+ "etiqueta": "Perfume · Unisex",
+ "titulo": "Chocolat",
+ "subtitulo": "Armaf · Odyssey Dubai · EDP 100 ml",
+ "notas": [
+  [
+   "Salida",
+   [
+    "Pistacho",
+    "Café",
+    "Avellana"
+   ]
+  ],
+  [
+   "Corazón",
+   [
+    "Chocolate",
+    "Vainilla",
+    "Cardamomo"
+   ]
+  ],
+  [
+   "Fondo",
+   [
+    "Caramelo",
+    "Haba tonka",
+    "Ambarwood"
+   ]
+  ]
+ ],
+ "precio": 57150,
+ "imagen": "foto-tarjeta-historia.png",
+ "cta": "¡Pedí el tuyo!"
+}

@@ -1,0 +1,35 @@
+{
+ "formato": "post",
+ "etiqueta": "Perfume · Unisex",
+ "titulo": "Dubai Chocolat",
+ "subtitulo": "Armaf · Odyssey · Eau de Parfum 100 ml",
+ "notas": [
+  [
+   "Salida",
+   [
+    "Pistacho",
+    "Café",
+    "Avellana"
+   ]
+  ],
+  [
+   "Corazón",
+   [
+    "Chocolate",
+    "Vainilla",
+    "Cardamomo"
+   ]
+  ],
+  [
+   "Fondo",
+   [
+    "Caramelo",
+    "Haba tonka",
+    "Ambarwood"
+   ]
+  ]
+ ],
+ "precio": 57150,
+ "imagen": "foto-tarjeta.png",
+ "cta": "¡Pedí el tuyo!"
+}
