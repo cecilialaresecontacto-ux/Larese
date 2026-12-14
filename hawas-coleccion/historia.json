@@ -4,5 +4,7 @@
  "titulo": "Hawas",
  "subtitulo": "Rasasi · Passionate · Desire · Blush · Island",
  "imagen": "foto-tarjeta-historia.png",
- "cta": "¡Pedí el tuyo!"
+ "cta": "¡Pedí el tuyo!",
+ "precio": 264600,
+ "precio_sufijo": "c/u"
 }
