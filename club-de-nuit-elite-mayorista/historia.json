@@ -1,0 +1,35 @@
+{
+ "formato": "historia",
+ "etiqueta": "Precio mayorista",
+ "titulo": "Club de Nuit",
+ "subtitulo": "Armaf · Élite · Eau de Parfum 105 ml",
+ "notas": [
+  [
+   "Salida",
+   [
+    "Té verde",
+    "Bergamota",
+    "Manzana"
+   ]
+  ],
+  [
+   "Corazón",
+   [
+    "Rosa",
+    "Grosella negra",
+    "Geranio"
+   ]
+  ],
+  [
+   "Fondo",
+   [
+    "Vetiver",
+    "Cedro",
+    "Almizcle"
+   ]
+  ]
+ ],
+ "precio": 221200,
+ "imagen": "producto.png",
+ "cta": "¡Consultá por WhatsApp!"
+}
