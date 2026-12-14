@@ -1,0 +1,35 @@
+{
+ "formato": "post",
+ "etiqueta": "Perfume · Unisex · Tester",
+ "titulo": "CK Be",
+ "subtitulo": "Calvin Klein · Eau de Toilette 100 ml",
+ "notas": [
+  [
+   "Salida",
+   [
+    "Bergamota",
+    "Mandarina",
+    "Lavanda"
+   ]
+  ],
+  [
+   "Corazón",
+   [
+    "Jazmín",
+    "Magnolia",
+    "Durazno"
+   ]
+  ],
+  [
+   "Fondo",
+   [
+    "Sándalo",
+    "Almizcle",
+    "Ámbar"
+   ]
+  ]
+ ],
+ "precio": 111112,
+ "imagen": "producto.png",
+ "cta": "¡Pedí el tuyo!"
+}
