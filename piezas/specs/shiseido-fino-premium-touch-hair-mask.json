@@ -1,0 +1,16 @@
+{
+  "marca": "Shiseido",
+  "titulo": "Fino Premium Touch",
+  "subtitulo": "Mascarilla capilar · 230 g",
+  "frase": "El N°1 de Japón para el pelo dañado",
+  "imagen": "../fotos/shiseido-fino-premium-touch-hair-mask.png",
+  "beneficios": [
+    ["gota", "**Hidrata** en profundidad"],
+    ["masaje", "**Repara** puntas y reduce el frizz"],
+    ["brillo", "Pelo **suave y con brillo**"],
+    ["peine", "Ideal para pelo **teñido o con planchita**"]
+  ],
+  "precio": 67130,
+  "cta": "¡Pedí el tuyo!",
+  "shopify_id": 15764164313301
+}
