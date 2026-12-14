@@ -1,0 +1,35 @@
+{
+ "formato": "historia",
+ "etiqueta": "Perfume · Para él",
+ "titulo": "Hawas Kobra",
+ "subtitulo": "Rasasi · Eau de Parfum 100 ml",
+ "notas": [
+  [
+   "Salida",
+   [
+    "Jengibre",
+    "Bergamota",
+    "Mandarina"
+   ]
+  ],
+  [
+   "Corazón",
+   [
+    "Té verde",
+    "Neroli",
+    "Canela"
+   ]
+  ],
+  [
+   "Fondo",
+   [
+    "Almizcle",
+    "Maderas",
+    "Ámbar"
+   ]
+  ]
+ ],
+ "precio": 158750,
+ "imagen": "foto-tarjeta-historia.png",
+ "cta": "¡Pedí el tuyo!"
+}
