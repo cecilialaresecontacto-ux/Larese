@@ -1,0 +1,48 @@
+{
+ "formato": "historia",
+ "slides": [
+  {
+   "linea": "Carolina Herrera",
+   "titulo": [
+    "212 VIP",
+    "Rosé"
+   ],
+   "tam_titulo": 1.0,
+   "bajada": "Set de regalo · Travel Exclusive",
+   "notas": [
+    [
+     "Salida",
+     [
+      "Champaña rosé",
+      "Pimienta rosa"
+     ]
+    ],
+    [
+     "Corazón",
+     [
+      "Flor de duraznero",
+      "Rosas"
+     ]
+    ],
+    [
+     "Fondo",
+     [
+      "Maderas",
+      "Almizcle"
+     ]
+    ]
+   ],
+   "productos": [
+    {
+     "foto": "producto.png",
+     "nombre": "212 VIP Rosé",
+     "detalle": "EDP 80 ml + 10 ml",
+     "precio": 560000,
+     "escala": 1.0
+    }
+   ],
+   "pildoras": [],
+   "cta": "Pedí el tuyo por WhatsApp"
+  }
+ ]
+}
