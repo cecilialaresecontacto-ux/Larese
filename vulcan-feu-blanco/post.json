@@ -1,0 +1,35 @@
+{
+ "formato": "post",
+ "etiqueta": "Precio mayorista",
+ "titulo": "Vulcan Feu",
+ "subtitulo": "French Avenue · Eau de Parfum 100 ml",
+ "notas": [
+  [
+   "Salida",
+   [
+    "Mango",
+    "Jengibre",
+    "Limón"
+   ]
+  ],
+  [
+   "Corazón",
+   [
+    "Pimienta rosa",
+    "Jazmín",
+    "Praliné"
+   ]
+  ],
+  [
+   "Fondo",
+   [
+    "Haba tonka",
+    "Cedro",
+    "Ámbar gris"
+   ]
+  ]
+ ],
+ "precio": 184150,
+ "imagen": "foto-tarjeta.png",
+ "cta": "¡Consultá por WhatsApp!"
+}
