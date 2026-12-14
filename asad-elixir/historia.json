@@ -1,0 +1,34 @@
+{
+ "formato": "historia",
+ "etiqueta": "Perfume · Para él",
+ "titulo": "Asad Elixir",
+ "subtitulo": "Lattafa · Eau de Parfum 100 ml",
+ "notas": [
+  [
+   "Salida",
+   [
+    "Pimienta rosa",
+    "Azafrán",
+    "Pomelo"
+   ]
+  ],
+  [
+   "Corazón",
+   [
+    "Tabaco",
+    "Cedro",
+    "Vainilla"
+   ]
+  ],
+  [
+   "Fondo",
+   [
+    "Pachulí",
+    "Incienso",
+    "Ámbar"
+   ]
+  ]
+ ],
+ "imagen": "producto.png",
+ "cta": "¡Pedí el tuyo!"
+}
