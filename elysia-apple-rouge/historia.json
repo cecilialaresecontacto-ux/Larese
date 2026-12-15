@@ -1,0 +1,35 @@
+{
+ "formato": "historia",
+ "etiqueta": "Perfume · Para ella",
+ "titulo": "Apple Rouge",
+ "subtitulo": "Fragrance World · Elysia · EDP 100 ml",
+ "notas": [
+  [
+   "Salida",
+   [
+    "Manzana roja",
+    "Lichi",
+    "Grosella negra"
+   ]
+  ],
+  [
+   "Corazón",
+   [
+    "Frutos rojos",
+    "Rosa",
+    "Jazmín"
+   ]
+  ],
+  [
+   "Fondo",
+   [
+    "Vainilla",
+    "Ámbar",
+    "Almizcle"
+   ]
+  ]
+ ],
+ "imagen": "producto.png",
+ "cta": "¡Pedí el tuyo!",
+ "precio": 101500
+}
