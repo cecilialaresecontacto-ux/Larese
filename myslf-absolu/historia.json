@@ -1,0 +1,32 @@
+{
+ "formato": "historia",
+ "etiqueta": "Perfume · Para él",
+ "titulo": "MYSLF L'Absolu",
+ "subtitulo": "Yves Saint Laurent · Parfum 100 ml · Tester",
+ "notas": [
+  [
+   "Salida",
+   [
+    "Bergamota",
+    "Jengibre",
+    "Cardamomo"
+   ]
+  ],
+  [
+   "Corazón",
+   [
+    "Azahar"
+   ]
+  ],
+  [
+   "Fondo",
+   [
+    "Pachulí",
+    "Maderas"
+   ]
+  ]
+ ],
+ "imagen": "producto.png",
+ "cta": "¡Pedí el tuyo!",
+ "precio": 654050
+}
