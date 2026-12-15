@@ -1,0 +1,33 @@
+{
+ "formato": "post",
+ "etiqueta": "Perfume · Para ella",
+ "titulo": "Crush Absolu",
+ "subtitulo": "Chanel · Coco Mademoiselle · EDP 100 ml",
+ "notas": [
+  [
+   "Salida",
+   [
+    "Lichi",
+    "Pomelo"
+   ]
+  ],
+  [
+   "Corazón",
+   [
+    "Rosa",
+    "Jazmín"
+   ]
+  ],
+  [
+   "Fondo",
+   [
+    "Pachulí",
+    "Vetiver",
+    "Vainilla"
+   ]
+  ]
+ ],
+ "precio": 1158400,
+ "imagen": "foto-tarjeta.png",
+ "cta": "¡Pedí el tuyo!"
+}
