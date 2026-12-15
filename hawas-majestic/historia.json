@@ -1,0 +1,35 @@
+{
+ "formato": "historia",
+ "etiqueta": "Perfume · Para él",
+ "titulo": "Hawas Majestic",
+ "subtitulo": "Rasasi · Eau de Parfum 100 ml",
+ "notas": [
+  [
+   "Salida",
+   [
+    "Azafrán",
+    "Cítricos",
+    "Jazmín"
+   ]
+  ],
+  [
+   "Corazón",
+   [
+    "Notas minerales",
+    "Ámbar gris",
+    "Amberwood"
+   ]
+  ],
+  [
+   "Fondo",
+   [
+    "Almizcle",
+    "Musgo de roble",
+    "Cedro"
+   ]
+  ]
+ ],
+ "precio": 193680,
+ "imagen": "foto-tarjeta-historia.png",
+ "cta": "¡Pedí el tuyo!"
+}
