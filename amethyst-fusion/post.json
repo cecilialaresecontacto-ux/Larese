@@ -1,0 +1,36 @@
+{
+ "formato": "post",
+ "etiqueta": "Perfume · Unisex",
+ "titulo": "Amethyst Fusion",
+ "subtitulo": "Lattafa · Bade'e Al Oud · EDP 100 ml",
+ "notas": [
+  [
+   "Salida",
+   [
+    "Ron",
+    "Mandarina",
+    "Amaretto"
+   ]
+  ],
+  [
+   "Corazón",
+   [
+    "Ámbar",
+    "Pachulí",
+    "Caramelo"
+   ]
+  ],
+  [
+   "Fondo",
+   [
+    "Benjuí",
+    "Sándalo",
+    "Vainilla"
+   ]
+  ]
+ ],
+ "precio": 128700,
+ "imagen": "producto.png",
+ "recorte": false,
+ "cta": "¡Pedí el tuyo!"
+}

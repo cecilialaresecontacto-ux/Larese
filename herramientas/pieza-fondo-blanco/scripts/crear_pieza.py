@@ -22,6 +22,7 @@ Spec (JSON). Solo "formato" y "titulo" son obligatorios:
   "precio_prefijo": "Desde",              # opcional
   "precio_sufijo": "c/u",                 # opcional, va después del precio
   "precio_anterior": 50000,               # opcional, se muestra tachado
+  "imagen_grande": true,                  # por defecto: producto más grande, textos más compactos (false = tamaño anterior)
   "descuento": "-20%",                    # opcional, sello blanco
   "imagen": "producto.png",               # foto del producto (ideal: fondo blanco o PNG recortado)
   "recorte": [x0, y0, x1, y1],            # opcional: parte de la foto a mostrar si va en recuadro
@@ -306,7 +307,7 @@ def pegar_producto(img, prod, recortado, caja):
         p = prod.resize((max(1, int(prod.width * esc)), max(1, int(prod.height * esc))), Image.LANCZOS)
     else:
         # foto con fondo: va como tarjeta redondeada
-        p = ImageOps.fit(prod.convert("RGB"), (int(bw * 0.78), int(bh * 0.94)), Image.LANCZOS).convert("RGBA")
+        p = ImageOps.fit(prod.convert("RGB"), (int(bw * 0.92), int(bh * 0.98)), Image.LANCZOS).convert("RGBA")
         m = Image.new("L", p.size, 0)
         ImageDraw.Draw(m).rounded_rectangle((0, 0, p.width, p.height), radius=48, fill=255)
         p.putalpha(m)
@@ -443,7 +444,19 @@ def armar(spec):
     if formato not in TAMANOS:
         raise SystemExit(f"Formato desconocido: {formato}. Usá: {', '.join(list(TAMANOS) + ['carrusel'])}")
     w, h = TAMANOS[formato]
-    M = MEDIDAS[formato]
+    M = dict(MEDIDAS[formato])
+    # imagen grande (pedido de la dueña: "que se vea siempre más grande la imagen"):
+    # textos de arriba un poco más compactos para dejarle más lugar al producto
+    grande = spec.get("imagen_grande", True) and formato != "portada"
+    if grande:
+        M["tit"] = (M["tit"][0] * 0.86, M["tit"][1] * 0.86)
+        for k in ("eti", "sub", "pre"):
+            M[k] = M[k] * 0.9
+        M["logo_w"] = int(M["logo_w"] * 0.88)
+        M["logo_y"] = int(M["logo_y"] * (0.75 if formato == "historia" else 0.7))
+        M["cta"] = M["cta"] * 0.9
+        M["pie"] = M["pie"] * 0.9
+        M["pie_y"] = M["pie_y"] * (0.8 if formato == "historia" else 0.6)
 
     prod, recortado = cargar_producto(spec.get("imagen"))
     if prod is not None and not recortado and spec.get("recorte"):
@@ -487,10 +500,13 @@ def armar(spec):
     abajo -= alto_precio(spec, M["pre"]) + M["pre"] * 0.25
 
     margen_x = w * (0.09 if formato in ("historia", "portada") else 0.13)
+    if grande:
+        margen_x = w * 0.045
     if formato == "portada":
         caja = (margen_x, arriba + 40, w - margen_x, h - 380)
     else:
-        caja = (margen_x, arriba + h * 0.015, w - margen_x, abajo - h * 0.01)
+        hueco = 0.006 if grande else 0.015
+        caja = (margen_x, arriba + h * hueco, w - margen_x, abajo - h * (0.004 if grande else 0.01))
 
     # --- fondo: marca de agua y esquinas ---
     if prod is not None:  # sin foto, el monograma ocupa ese lugar y no se mezclan
