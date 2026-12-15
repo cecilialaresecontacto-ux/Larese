@@ -1,0 +1,33 @@
+{
+ "formato": "post",
+ "etiqueta": "Perfume · Unisex",
+ "titulo": "Amnia",
+ "subtitulo": "Al Wataniah · Eau de Parfum 100 ml",
+ "notas": [
+  [
+   "Salida",
+   [
+    "Almendra",
+    "Pimienta rosa"
+   ]
+  ],
+  [
+   "Corazón",
+   [
+    "Tuberosa",
+    "Azahar"
+   ]
+  ],
+  [
+   "Fondo",
+   [
+    "Vainilla",
+    "Haba tonka",
+    "Pachulí"
+   ]
+  ]
+ ],
+ "precio": 95800,
+ "imagen": "foto-tarjeta.png",
+ "cta": "¡Pedí el tuyo!"
+}
