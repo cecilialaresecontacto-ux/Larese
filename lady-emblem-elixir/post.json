@@ -1,0 +1,41 @@
+{
+ "formato": "post",
+ "etiqueta": "Perfume · Para ella",
+ "titulo": "Lady Emblem",
+ "subtitulo": "Montblanc · Elixir · Eau de Parfum 75 ml",
+ "imagen": "producto.png",
+ "cta": "¡Pedí el tuyo!",
+ "precio": 211200,
+ "acordes": [
+  [
+   "rosa",
+   "#F2388A",
+   100
+  ],
+  [
+   "atalcado",
+   "#E8D6C6",
+   87
+  ],
+  [
+   "cítrico",
+   "#F3F58A",
+   77
+  ],
+  [
+   "fresco especiado",
+   "#86C232",
+   69
+  ],
+  [
+   "afrutado",
+   "#F7603A",
+   62
+  ],
+  [
+   "floral blanco",
+   "#E2E9F4",
+   55
+  ]
+ ]
+}

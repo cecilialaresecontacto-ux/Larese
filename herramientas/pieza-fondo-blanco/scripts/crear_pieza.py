@@ -32,6 +32,9 @@ Spec (JSON). Solo "formato" y "titulo" son obligatorios:
   "cta": "¡Pedí el tuyo!",                # texto del botón
   "notas": [["Salida", ["Mandarina", "Naranja"]], ["Corazón", ["Caramelo"]], ["Fondo", ["Ambroxan"]]],
                                           # opcional: notas en columnas bajo el título
+  "acordes": [["rosa", "#F2397E", 100], ["atalcado", "#E3D2C3", 88]],
+                                          # opcional: acordes principales en barras de colores
+                                          # (nombre, color, ancho %) al lado del producto
   "gancho": "...",                        # solo portada: frase grande en lugar del título
   "slides": [ {...}, {...} ]              # solo carrusel: un spec de post por slide
 }
@@ -298,6 +301,32 @@ def esquinas_desenfocadas(img, fuentes_img, zona_libre):
         img.alpha_composite(copia, (x, y))
 
 
+def acordes_barras(img, caja, acordes, tam):
+    """Acordes principales en barras de colores, alineadas a la izquierda y con el
+    borde derecho redondeado; el ancho de cada barra marca cuánto pesa el acorde."""
+    d = ImageDraw.Draw(img)
+    x0, y0, x1, y1 = caja
+    fh = fuente(tam * 0.72, b"SemiBold")
+    n = len(acordes)
+    bh = min(tam * 2.05, (y1 - y0 - alto_linea(fh, 2.0)) / max(n, 1))
+    fb = fuente(bh * 0.44, b"Medium")
+    total = alto_linea(fh, 1.9) + bh * n
+    y = y0 + (y1 - y0 - total) / 2
+    aw = x1 - x0
+    txt(d, x0 + aw / 2, y, "ACORDES PRINCIPALES", fh, GRIS, esp=fh.size * 0.16)
+    y += alto_linea(fh, 1.9)
+    for nombre, color, ancho in acordes:
+        rgb = hex_a_rgb(color) if isinstance(color, str) else tuple(color)
+        bw = aw * max(0.3, min(1.0, ancho / 100))
+        r = int(bh * 0.28)
+        d.rounded_rectangle((x0, y, x0 + bw, y + bh - 1), radius=r, fill=rgb)
+        d.rectangle((x0, y, x0 + r + 1, y + bh - 1), fill=rgb)
+        color_t = TEXTO if luminancia(rgb) > 0.32 else BLANCO
+        ty = y + (bh - (fb.getbbox(nombre)[3] - fb.getbbox(nombre)[1])) / 2 - fb.getbbox(nombre)[1]
+        txt(d, x0 + bw / 2, ty, nombre, fb, color_t)
+        y += bh
+
+
 def pegar_producto(img, prod, recortado, caja):
     """Pone el producto lo más grande posible dentro de caja, con sombra suave."""
     x0, y0, x1, y1 = (int(v) for v in caja)
@@ -486,7 +515,8 @@ def armar(spec):
     if spec.get("subtitulo"):
         fs, ls, _ = ajustar(d, spec["subtitulo"].upper(), M["sub"], M["sub"] * 0.7, w - 180, 2, b"Medium", 0.04)
         arriba += alto_linea(fs, 1.15) * len(ls) + 6
-    notas = spec.get("notas") or []
+    acordes = spec.get("acordes") or []
+    notas = [] if acordes else (spec.get("notas") or [])
     if notas:
         fnl, fnn = fuente(M["sub"] * 0.7, b"SemiBold"), fuente(M["sub"] * 0.95, b"Light")
         lineas_notas = max(len(t) if isinstance(t, list) else 2 for _, t in notas)
@@ -520,6 +550,16 @@ def armar(spec):
     esquinas_desenfocadas(img, esquinas, caja)
 
     # --- producto ---
+    caja_acordes = None
+    if acordes and formato == "historia":  # historia: producto arriba y acordes debajo
+        alto_ac = min((caja[3] - caja[1]) * 0.42, M["sub"] * (2.05 * len(acordes) + 2.6))
+        corte = caja[3] - alto_ac
+        caja_acordes = (w * 0.15, corte, w * 0.85, caja[3])
+        caja = (caja[0], caja[1], caja[2], corte - h * 0.025)
+    elif acordes:  # producto a la izquierda y acordes a la derecha, como en Fragrantica
+        corte = caja[0] + (caja[2] - caja[0]) * 0.5
+        caja_acordes = (corte + w * 0.02, caja[1], caja[2] - w * 0.015, caja[3])
+        caja = (caja[0], caja[1], corte, caja[3])
     if prod is not None:
         pcaja = pegar_producto(img, prod, recortado, caja)
     else:
@@ -570,6 +610,9 @@ def armar(spec):
             for l in lineas:
                 txt(d, c, yy, l, fnn, TEXTO)
                 yy += alto_linea(fnn, 1.08)
+
+    if caja_acordes:
+        acordes_barras(img, caja_acordes, acordes, M["sub"])
 
     # --- bloque de abajo ---
     if formato == "portada":
