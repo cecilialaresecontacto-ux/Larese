@@ -1,0 +1,35 @@
+{
+ "formato": "post",
+ "etiqueta": "Perfume · Unisex",
+ "titulo": "Hawas Elixir",
+ "subtitulo": "Rasasi · Eau de Parfum 100 ml",
+ "notas": [
+  [
+   "Salida",
+   [
+    "Menta",
+    "Bergamota",
+    "Artemisa"
+   ]
+  ],
+  [
+   "Corazón",
+   [
+    "Chocolate amargo",
+    "Lavanda",
+    "Benjuí"
+   ]
+  ],
+  [
+   "Fondo",
+   [
+    "Vainilla",
+    "Haba tonka",
+    "Almizcle blanco"
+   ]
+  ]
+ ],
+ "precio": 127000,
+ "imagen": "producto.png",
+ "cta": "¡Pedí el tuyo!"
+}
