@@ -1,0 +1,35 @@
+{
+ "formato": "historia",
+ "etiqueta": "Perfume · Para él",
+ "titulo": "Spectre Ghost",
+ "subtitulo": "French Avenue · Eau de Parfum 80 ml",
+ "notas": [
+  [
+   "Salida",
+   [
+    "Jengibre",
+    "Bergamota",
+    "Cardamomo"
+   ]
+  ],
+  [
+   "Corazón",
+   [
+    "Grosella negra",
+    "Pimienta rosa",
+    "Rosa"
+   ]
+  ],
+  [
+   "Fondo",
+   [
+    "Vainilla",
+    "Cedro",
+    "Pachulí"
+   ]
+  ]
+ ],
+ "precio": 185600,
+ "imagen": "foto-tarjeta-historia.png",
+ "cta": "¡Pedí el tuyo!"
+}
