@@ -1,0 +1,35 @@
+{
+ "formato": "post",
+ "etiqueta": "Perfume · Unisex",
+ "titulo": "Freeze",
+ "subtitulo": "Riiffs · Extrait de Parfum 100 ml",
+ "notas": [
+  [
+   "Salida",
+   [
+    "Menta",
+    "Bergamota",
+    "Limón"
+   ]
+  ],
+  [
+   "Corazón",
+   [
+    "Jengibre",
+    "Té",
+    "Salvia"
+   ]
+  ],
+  [
+   "Fondo",
+   [
+    "Ámbar",
+    "Peonía blanca",
+    "Cedro"
+   ]
+  ]
+ ],
+ "imagen": "foto-tarjeta.png",
+ "cta": "¡Pedí el tuyo!",
+ "precio": 172800
+}
