@@ -1,0 +1,35 @@
+{
+ "formato": "post",
+ "etiqueta": "Perfume · Para ella",
+ "titulo": "Odyssey Femme",
+ "subtitulo": "Armaf · Eau de Parfum 80 ml",
+ "notas": [
+  [
+   "Salida",
+   [
+    "Bergamota",
+    "Tuberosa",
+    "Miel"
+   ]
+  ],
+  [
+   "Corazón",
+   [
+    "Rosa",
+    "Jazmín",
+    "Azafrán"
+   ]
+  ],
+  [
+   "Fondo",
+   [
+    "Cacao",
+    "Almizcle",
+    "Haba tonka"
+   ]
+  ]
+ ],
+ "precio": 123850,
+ "imagen": "producto.png",
+ "cta": "¡Pedí el tuyo!"
+}
