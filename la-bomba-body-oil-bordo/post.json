@@ -1,0 +1,45 @@
+{
+ "formato": "post",
+ "slides": [
+  {
+   "linea": "Carolina Herrera",
+   "titulo": [
+    "La Bomba"
+   ],
+   "tam_titulo": 1.1,
+   "bajada": "Aceite corporal con brillo",
+   "notas": [
+    [
+     "Salida",
+     [
+      "Pitahaya"
+     ]
+    ],
+    [
+     "Corazón",
+     [
+      "Peonía cereza",
+      "Frangipani rojo"
+     ]
+    ],
+    [
+     "Fondo",
+     [
+      "Vainilla"
+     ]
+    ]
+   ],
+   "productos": [
+    {
+     "foto": "producto.png",
+     "nombre": "La Bomba",
+     "detalle": "Body Oil 150 ml",
+     "precio": 328800,
+     "escala": 1.1
+    }
+   ],
+   "pildoras": [],
+   "cta": "Pedí el tuyo por WhatsApp"
+  }
+ ]
+}
