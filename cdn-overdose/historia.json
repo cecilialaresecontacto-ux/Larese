@@ -1,0 +1,35 @@
+{
+ "formato": "historia",
+ "etiqueta": "Perfume · Para él",
+ "titulo": "Overdose",
+ "subtitulo": "Armaf · Club de Nuit Intense · EDP 105 ml",
+ "notas": [
+  [
+   "Salida",
+   [
+    "Bergamota",
+    "Mandarina",
+    "Ananá"
+   ]
+  ],
+  [
+   "Corazón",
+   [
+    "Flor de vainilla",
+    "Musgo de roble",
+    "Ciruela"
+   ]
+  ],
+  [
+   "Fondo",
+   [
+    "Pachulí",
+    "Haba tonka",
+    "Ámbar"
+   ]
+  ]
+ ],
+ "precio": 237900,
+ "imagen": "foto-tarjeta-historia.png",
+ "cta": "¡Pedí el tuyo!"
+}
