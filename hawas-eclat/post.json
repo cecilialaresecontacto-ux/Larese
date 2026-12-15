@@ -1,0 +1,34 @@
+{
+ "formato": "post",
+ "etiqueta": "Perfume · Para ella",
+ "titulo": "Hawas Éclat",
+ "subtitulo": "Rasasi · For Her · Eau de Parfum 100 ml",
+ "notas": [
+  [
+   "Salida",
+   [
+    "Lichi",
+    "Pera",
+    "Pistacho"
+   ]
+  ],
+  [
+   "Corazón",
+   [
+    "Rosa",
+    "Incienso"
+   ]
+  ],
+  [
+   "Fondo",
+   [
+    "Vainilla",
+    "Ámbar",
+    "Almizcle"
+   ]
+  ]
+ ],
+ "precio": 139700,
+ "imagen": "producto.png",
+ "cta": "¡Pedí el tuyo!"
+}
