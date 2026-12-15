@@ -1,0 +1,33 @@
+{
+ "formato": "post",
+ "etiqueta": "Perfume · Para ella",
+ "titulo": "Shagaf al Ward",
+ "subtitulo": "Al Wataniah · Eau de Parfum 100 ml",
+ "notas": [
+  [
+   "Salida",
+   [
+    "Rosa de mayo",
+    "Jazmín",
+    "Osmanto"
+   ]
+  ],
+  [
+   "Corazón",
+   [
+    "Nardo",
+    "Narciso"
+   ]
+  ],
+  [
+   "Fondo",
+   [
+    "Ámbar",
+    "Cedro"
+   ]
+  ]
+ ],
+ "precio": 55700,
+ "imagen": "producto.png",
+ "cta": "¡Pedí el tuyo!"
+}
