@@ -1,0 +1,35 @@
+{
+ "formato": "historia",
+ "etiqueta": "Perfume · Para ella",
+ "titulo": "Odyssey Candee",
+ "subtitulo": "Armaf · Eau de Parfum 100 ml",
+ "notas": [
+  [
+   "Salida",
+   [
+    "Frutilla",
+    "Frambuesa",
+    "Durazno"
+   ]
+  ],
+  [
+   "Corazón",
+   [
+    "Caramelo",
+    "Jazmín",
+    "Maracuyá"
+   ]
+  ],
+  [
+   "Fondo",
+   [
+    "Pachulí",
+    "Almizcle",
+    "Ámbar"
+   ]
+  ]
+ ],
+ "precio": 58400,
+ "imagen": "foto-tarjeta-historia.png",
+ "cta": "¡Pedí el tuyo!"
+}
