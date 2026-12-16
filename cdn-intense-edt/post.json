@@ -1,0 +1,41 @@
+{
+ "formato": "post",
+ "etiqueta": "Perfume · Para él",
+ "titulo": "Club de Nuit",
+ "subtitulo": "Armaf · Intense Man · EDT 105 ml",
+ "imagen": "producto.png",
+ "cta": "¡Pedí el tuyo!",
+ "precio": 176400,
+ "acordes": [
+  [
+   "cítrico",
+   "#F3F58A",
+   100
+  ],
+  [
+   "afrutado",
+   "#F7603A",
+   88
+  ],
+  [
+   "cuero",
+   "#7E4A3C",
+   79
+  ],
+  [
+   "ahumado",
+   "#B9B3C9",
+   71
+  ],
+  [
+   "amaderado",
+   "#774414",
+   64
+  ],
+  [
+   "aromático",
+   "#37A089",
+   56
+  ]
+ ]
+}
