@@ -55,9 +55,20 @@ def pie_texto(img, texto):
     cg.espaciado(d, W / 2, H - 70, texto, f, cg.ROSADO, 21 * 0.42)
 
 
+def titulo_resenas(img):
+    """Arriba de cada captura: EXCELENTES RESEÑAS / de nuestros servicios."""
+    d = ImageDraw.Draw(img)
+    ft = cg.cinzel(64)
+    cp.txt(d, W / 2, 128, "EXCELENTES RESEÑAS", ft, cg.CREMA, esp=ft.size * 0.03)
+    ff = ImageFont.truetype(os.path.join(cg.EXTRA, "PlayfairDisplay-Italic.ttf"), 44)
+    ff.set_variation_by_name("Bold Italic")
+    cp.txt(d, W / 2, 128 + cp.alto_linea(ft, 1.0), "de nuestros servicios", ff, cg.ROSADO)
+
+
 def lamina_captura(ruta, n, total):
     img = base(n)
-    top, bottom = 140, 120
+    titulo_resenas(img)
+    top, bottom = 290, 120
     caja, pad = marco(Image.open(ruta).convert("RGB"), W - 170, H - top - bottom - 2 * BORDE)
     x = int(W / 2 - caja.width / 2)
     y = int(top + (H - top - bottom - (caja.height - 2 * pad)) / 2 - pad)
