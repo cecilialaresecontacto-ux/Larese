@@ -1,0 +1,47 @@
+{
+ "formato": "post",
+ "slides": [
+  {
+   "linea": "Valentino",
+   "titulo": [
+    "Born in Roma"
+   ],
+   "tam_titulo": 1.0,
+   "bajada": "Donna Extradose · Parfum",
+   "notas": [
+    [
+     "Salida",
+     [
+      "Grosella negra"
+     ]
+    ],
+    [
+     "Corazón",
+     [
+      "Jazmín sambac",
+      "Ron"
+     ]
+    ],
+    [
+     "Fondo",
+     [
+      "Vainilla",
+      "Benjuí",
+      "Cashmeran"
+     ]
+    ]
+   ],
+   "productos": [
+    {
+     "foto": "producto.png",
+     "nombre": "Extradose",
+     "detalle": "Parfum 100 ml",
+     "precio": 898000,
+     "escala": 1.1
+    }
+   ],
+   "pildoras": [],
+   "cta": "Pedí el tuyo por WhatsApp"
+  }
+ ]
+}
