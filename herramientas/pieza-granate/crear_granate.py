@@ -27,6 +27,8 @@ Spec (JSON):
       "brillos": true,                     # opcional: destellos crema (Navidad, fiestas)
       "tam_titulo": 1.7,                   # opcional: agranda el título
       "frase": "Regalá esta Navidad",      # opcional: frase en negrita cursiva debajo del título
+      "precio_total": 99000,               # opcional: un solo precio grande para todo el combo
+      "precio_total_texto": "Los 3 por",   # opcional: línea chica arriba de ese precio
       "cta": "Link en la bio para comprar"
     }
   ]
@@ -264,6 +266,13 @@ def slide(s, formato, base):
     fp = cp.fuente(m["precio"] * (1.75 if len(prods) == 1 else 1.0), "SemiBold")  # un solo producto: precio grande
     con_texto = any(p.get("precio") or p.get("detalle") for p in prods)
     abajo_txt = (m["nombre"] * 1.2 + cp.alto_linea(fn) * 1.3 + cp.alto_linea(fp) * 1.1) if con_texto else 0
+    ft = cp.fuente(m["precio"] * 1.9, "SemiBold")
+    alto_total = 0
+    if s.get("precio_total"):  # precio único del combo, grande y centrado debajo de los frascos
+        alto_total = cp.alto_linea(ft) * 1.1 + (cp.alto_linea(fn) * 1.3 if s.get("precio_total_texto") else 0)
+        if not con_texto:
+            abajo_txt = m["nombre"] * 1.2
+        abajo_txt += alto_total
     top = y + m["titulo"] * 0.55
     base_y = m["cta_y"] - m["cta"] * 1.1 - abajo_txt - m["nombre"] * 1.2
     n = max(1, len(prods))
@@ -300,6 +309,18 @@ def slide(s, formato, base):
             yy += cp.alto_linea(fn) * 1.3
         if p.get("precio"):
             cp.txt(d, pcx, yy, cp.guaranies(p["precio"]), fp, CREMA)
+    if s.get("precio_total") and stickers:
+        d = ImageDraw.Draw(img)
+        yy = base_y + m["nombre"] * 2.0
+        if any(p.get("detalle") for p in prods):
+            yy += cp.alto_linea(fn) * 1.3
+        if any(p.get("precio") for p in prods):
+            yy += cp.alto_linea(fp) * 1.1
+        yy += m["nombre"] * 0.3
+        if s.get("precio_total_texto"):
+            espaciado(d, cx, yy, s["precio_total_texto"].upper(), fn, ROSADO, m["detalle"] * 0.2)
+            yy += cp.alto_linea(fn) * 1.3
+        cp.txt(d, cx, yy, cp.guaranies(s["precio_total"]), ft, CREMA)
     for pl in s.get("pildoras") or []:
         pildora(img, W * pl["x"], H * pl["y"], pl["texto"].upper(), pl.get("tam", m["nombre"] * 1.15), pl.get("giro", 0))
 

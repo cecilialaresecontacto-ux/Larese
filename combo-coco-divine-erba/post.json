@@ -1,0 +1,20 @@
+{
+ "formato": "post",
+ "slides": [
+  {
+   "linea": "Decants de 5 ml",
+   "titulo": ["Combo trío"],
+   "tam_titulo": 1.25,
+   "frase": "Tres perfumes para probar y enamorarte",
+   "productos": [
+    {"foto": "coco.png", "nombre": "Coco Mademoiselle", "detalle": "Chanel · Intense · 5 ml", "escala": 0.82},
+    {"foto": "divine.png", "nombre": "Divine Couture", "detalle": "Gaultier · 5 ml", "escala": 1.0},
+    {"foto": "erba.png", "nombre": "Erba Pura", "detalle": "Xerjoff · 5 ml", "escala": 1.0}
+   ],
+   "precio_total": 99000,
+   "precio_total_texto": "Los 3 por",
+   "pildoras": [],
+   "cta": "Pedí el tuyo por WhatsApp"
+  }
+ ]
+}
