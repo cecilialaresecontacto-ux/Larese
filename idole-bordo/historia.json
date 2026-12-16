@@ -1,0 +1,49 @@
+{
+ "formato": "historia",
+ "slides": [
+  {
+   "linea": "Lancôme",
+   "titulo": [
+    "Idôle"
+   ],
+   "tam_titulo": 1.1,
+   "bajada": "Le Parfum · Para ella",
+   "notas": [
+    [
+     "Salida",
+     [
+      "Bergamota",
+      "Pera",
+      "Pimienta rosa"
+     ]
+    ],
+    [
+     "Corazón",
+     [
+      "Rosa",
+      "Jazmín"
+     ]
+    ],
+    [
+     "Fondo",
+     [
+      "Almizcle blanco",
+      "Vainilla",
+      "Pachulí"
+     ]
+    ]
+   ],
+   "productos": [
+    {
+     "foto": "producto.png",
+     "nombre": "Idôle",
+     "detalle": "Le Parfum 50 ml",
+     "precio": 720000,
+     "escala": 1.06
+    }
+   ],
+   "pildoras": [],
+   "cta": "Pedí el tuyo por WhatsApp"
+  }
+ ]
+}
