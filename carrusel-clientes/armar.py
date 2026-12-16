@@ -18,6 +18,15 @@ import crear_granate as cg  # noqa: E402
 import crear_pieza as cp  # noqa: E402
 
 W, H = 1080, 1350
+# medidas por formato: alto, y del logo, y del título, arriba y abajo de la captura, pie
+FORMATOS = {"post": (1350, 42, 128, 290, 120, 70), "historia": (1920, 150, 290, 470, 520, 190)}
+F = dict(zip(("alto", "logo", "titulo", "top", "bottom", "pie"), FORMATOS["post"]))
+
+
+def usar_formato(nombre):
+    global H, F
+    F = dict(zip(("alto", "logo", "titulo", "top", "bottom", "pie"), FORMATOS[nombre]))
+    H = F["alto"]
 BORDE = 14
 RADIO = 30
 
@@ -45,37 +54,43 @@ def marco(foto, max_w, max_h):
 def base(semilla):
     img = cg.fondo_granate(W, H)
     logo = cp.logo_mascara("texto", 150)
-    img.alpha_composite(cp.capa_color(logo, cg.CREMA), (int(W / 2 - logo.width / 2), 42))
+    img.alpha_composite(cp.capa_color(logo, cg.CREMA), (int(W / 2 - logo.width / 2), F["logo"]))
     return img
 
 
 def pie_texto(img, texto):
     d = ImageDraw.Draw(img)
     f = cp.fuente(21, "Medium")
-    cg.espaciado(d, W / 2, H - 70, texto, f, cg.ROSADO, 21 * 0.42)
+    cg.espaciado(d, W / 2, H - F["pie"], texto, f, cg.ROSADO, 21 * 0.42)
 
 
 def titulo_resenas(img):
     """Arriba de cada captura: EXCELENTES RESEÑAS / de nuestros servicios."""
     d = ImageDraw.Draw(img)
     ft = cg.cinzel(64)
-    cp.txt(d, W / 2, 128, "EXCELENTES RESEÑAS", ft, cg.CREMA, esp=ft.size * 0.03)
+    cp.txt(d, W / 2, F["titulo"], "EXCELENTES RESEÑAS", ft, cg.CREMA, esp=ft.size * 0.03)
     ff = ImageFont.truetype(os.path.join(cg.EXTRA, "PlayfairDisplay-Italic.ttf"), 44)
     ff.set_variation_by_name("Bold Italic")
-    cp.txt(d, W / 2, 128 + cp.alto_linea(ft, 1.0), "de nuestros servicios", ff, cg.ROSADO)
+    cp.txt(d, W / 2, F["titulo"] + cp.alto_linea(ft, 1.0), "de nuestros servicios", ff, cg.ROSADO)
 
 
 def lamina_captura(ruta, n, total):
     img = base(n)
     titulo_resenas(img)
-    top, bottom = 290, 120
-    caja, pad = marco(Image.open(ruta).convert("RGB"), W - 170, H - top - bottom - 2 * BORDE)
+    top, bottom = F["top"], F["bottom"]
+    ancho = W - (110 if H > 1500 else 170)
+    caja, pad = marco(Image.open(ruta).convert("RGB"), ancho, H - top - bottom - 2 * BORDE)
     x = int(W / 2 - caja.width / 2)
     y = int(top + (H - top - bottom - (caja.height - 2 * pad)) / 2 - pad)
     img.alpha_composite(caja, (x, y))
     cg.brillos(img, [(20, 90, 90, 300, 2), (W - 90, 90, W - 20, 300, 2),
                      (20, H - 330, 80, H - 140, 1), (W - 80, H - 330, W - 20, H - 140, 1)], semilla=n * 7)
-    pie_texto(img, f"OPINIONES DE NUESTROS CLIENTES   ·   {n}/{total}")
+    if total:
+        pie_texto(img, f"OPINIONES DE NUESTROS CLIENTES   ·   {n}/{total}")
+    else:  # historia: botón y pie de contacto debajo de la captura
+        yb = cg.boton_blanco(img, W / 2, H - 440, "Pedí el tuyo por WhatsApp", 38) + 50
+        cg.pie(img, yb, 28)
+        pie_texto(img, "OPINIONES DE NUESTROS CLIENTES")
     return img
 
 
@@ -115,6 +130,14 @@ def main():
         lamina_captura(ruta, i, total).convert("RGB").save(os.path.join(salida, f"{i:02d}.png"))
     lamina_cierre().convert("RGB").save(os.path.join(salida, f"{total:02d}-cierre.png"))
     print(total, "láminas en", salida)
+    # historias: una por opinión, 1080x1920, sin numeración de carrusel
+    usar_formato("historia")
+    salida_h = os.path.join(AQUI, "historias")
+    os.makedirs(salida_h, exist_ok=True)
+    for i, ruta in enumerate(capturas, start=1):
+        lamina_captura(ruta, i, 0).convert("RGB").save(os.path.join(salida_h, f"historia-{i:02d}.png"))
+    usar_formato("post")
+    print(len(capturas), "historias en", salida_h)
 
 
 if __name__ == "__main__":
