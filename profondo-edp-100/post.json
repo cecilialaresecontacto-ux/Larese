@@ -1,0 +1,41 @@
+{
+ "formato": "post",
+ "etiqueta": "Perfume · Para él",
+ "titulo": "Acqua di Giò Profondo",
+ "subtitulo": "Giorgio Armani · EDP 100 ml",
+ "acordes": [
+  [
+   "marino",
+   "#4FB8D6",
+   100
+  ],
+  [
+   "aromático",
+   "#37A089",
+   88
+  ],
+  [
+   "cítrico",
+   "#F3F58A",
+   78
+  ],
+  [
+   "fresco",
+   "#9FE3EC",
+   68
+  ],
+  [
+   "mineral",
+   "#9AA4AB",
+   58
+  ],
+  [
+   "ámbar",
+   "#BC4D10",
+   50
+  ]
+ ],
+ "precio": 720000,
+ "imagen": "producto.png",
+ "cta": "¡Pedí el tuyo!"
+}
