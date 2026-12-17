@@ -1,0 +1,36 @@
+{
+ "formato": "historia",
+ "etiqueta": "Precio mayorista",
+ "titulo": "Emporio Armani",
+ "subtitulo": "He · Eau de Toilette 100 ml",
+ "acordes": [
+  [
+   "amaderado",
+   "#774414",
+   100
+  ],
+  [
+   "especiado",
+   "#C8452E",
+   88
+  ],
+  [
+   "fresco",
+   "#9FE3EC",
+   78
+  ],
+  [
+   "cítrico",
+   "#F3F58A",
+   68
+  ],
+  [
+   "afrutado",
+   "#F7603A",
+   56
+  ]
+ ],
+ "precio": 331200,
+ "imagen": "producto.png",
+ "cta": "¡Consultá por WhatsApp!"
+}
