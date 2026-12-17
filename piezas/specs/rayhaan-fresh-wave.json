@@ -1,0 +1,13 @@
+{
+  "titulo": "Fresh Wave",
+  "marca": "Rayhaan",
+  "tipo": "Eau de Parfum 100 ml",
+  "para": "Para él",
+  "imagen": "../fotos/rayhaan-fresh-wave.png",
+  "precio": 140000,
+  "notas": [
+    ["Salida", ["Menta", "Lavanda", "Cilantro", "Romero"]],
+    ["Corazón", ["Geranio", "Neroli", "Jazmín"]],
+    ["Fondo", ["Cedro", "Almizcle", "Ámbar"]]
+  ]
+}

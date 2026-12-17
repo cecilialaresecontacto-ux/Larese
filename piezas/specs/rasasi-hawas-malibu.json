@@ -1,0 +1,14 @@
+{
+  "titulo": "Hawas Malibu",
+  "marca": "Rasasi",
+  "tipo": "Eau de Parfum 100 ml",
+  "para": "Para él",
+  "imagen": "../fotos/rasasi-hawas-malibu.jpg",
+  "precio": 185600,
+  "notas": [
+    ["Salida", ["Ananá", "Naranja", "Pomelo"]],
+    ["Corazón", ["Ámbar", "Iris", "Lavanda"]],
+    ["Fondo", ["Haba tonka", "Almizcle", "Pachulí", "Cashmeran"]]
+  ],
+  "color": "#1F6E7E"
+}

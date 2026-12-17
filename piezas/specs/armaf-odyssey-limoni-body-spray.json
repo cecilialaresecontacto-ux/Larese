@@ -1,0 +1,15 @@
+{
+  "titulo": "Odyssey Limoni",
+  "marca": "Armaf",
+  "tipo": "Perfume Body Spray 200 ml",
+  "para": "Unisex",
+  "linea": "Body Spray · Unisex",
+  "imagen": "../fotos/armaf-odyssey-limoni-body-spray.png",
+  "precio": 55000,
+  "notas": [
+    ["Salida", ["Limón", "Naranja dulce", "Bergamota"]],
+    ["Corazón", ["Jengibre", "Notas marinas", "Azahar"]],
+    ["Fondo", ["Té", "Almizcle", "Ámbar"]]
+  ],
+  "color": "#6F8A1F"
+}

@@ -1,0 +1,39 @@
+{
+  "titulo": "Club de Nuit Woman",
+  "marca": "Armaf",
+  "tipo": "Desodorante en barra 75 g",
+  "para": "Para ella",
+  "imagen": "../fotos/armaf-club-de-nuit-woman-deo-stick.jpg",
+  "precio": 56700,
+  "notas": [
+    [
+      "Salida",
+      [
+        "Naranja",
+        "Pomelo",
+        "Bergamota",
+        "Durazno"
+      ]
+    ],
+    [
+      "Corazón",
+      [
+        "Rosa",
+        "Geranio",
+        "Jazmín",
+        "Lichi"
+      ]
+    ],
+    [
+      "Fondo",
+      [
+        "Pachulí",
+        "Vainilla",
+        "Almizcle",
+        "Vetiver"
+      ]
+    ]
+  ],
+  "color": "#C9A98C",
+  "linea": "Desodorante · Para ella"
+}

@@ -1,0 +1,13 @@
+{
+  "titulo": "Hawas Exotic",
+  "marca": "Rasasi",
+  "tipo": "Eau de Parfum 100 ml",
+  "para": "Para él",
+  "imagen": "../fotos/rasasi-hawas-exotic.jpg",
+  "precio": 254000,
+  "notas": [
+    ["Salida", ["Artemisa", "Bergamota", "Coco", "Cardamomo"]],
+    ["Corazón", ["Canela", "Iris", "Jazmín"]],
+    ["Fondo", ["Ámbar gris", "Benjuí", "Almizcle", "Pachulí"]]
+  ]
+}

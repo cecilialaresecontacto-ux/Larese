@@ -1,0 +1,42 @@
+{
+  "titulo": "The One for Men",
+  "marca": "Dolce & Gabbana",
+  "detalle": "Tester EDP 100 ml",
+  "imagen": "../fotos/the-one-for-men.jpg",
+  "recorte": [
+    195,
+    600,
+    742,
+    1400
+  ],
+  "precio": 309600,
+  "notas": [
+    [
+      "Salida",
+      [
+        "Pomelo",
+        "Cilantro",
+        "Albahaca"
+      ]
+    ],
+    [
+      "Corazón",
+      [
+        "Cardamomo",
+        "Jengibre",
+        "Azahar"
+      ]
+    ],
+    [
+      "Fondo",
+      [
+        "Tabaco",
+        "Ámbar",
+        "Cedro"
+      ]
+    ]
+  ],
+  "tipo": "Eau de Parfum 100 ml",
+  "para": "Para él",
+  "tester": true
+}

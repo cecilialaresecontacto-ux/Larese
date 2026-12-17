@@ -1,0 +1,15 @@
+{
+  "titulo": "Gris Dior",
+  "marca": "Christian Dior",
+  "tipo": "La Collection Privée · EDP 125 ml",
+  "para": "Unisex",
+  "imagen": "../fotos/dior-gris-dior.png",
+  "precio": 2852000,
+  "notas": [
+    ["Salida", ["Cítricos"]],
+    ["Corazón", ["Rosa", "Violeta"]],
+    ["Fondo", ["Musgo de roble"]]
+  ],
+  "color": "#5A1020",
+  "shopify_id": 15764191051989
+}

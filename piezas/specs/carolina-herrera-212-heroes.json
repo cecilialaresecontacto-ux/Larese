@@ -1,0 +1,15 @@
+{
+  "titulo": "212 Heroes",
+  "marca": "Carolina Herrera",
+  "tipo": "Eau de Toilette 90 ml",
+  "para": "Para él",
+  "imagen": "../fotos/carolina-herrera-212-heroes.png",
+  "precio": 480000,
+  "notas": [
+    ["Salida", ["Pera", "Jengibre"]],
+    ["Corazón", ["Salvia", "Geranio"]],
+    ["Fondo", ["Cuero", "Almizcle"]]
+  ],
+  "color": "#5A1020",
+  "shopify_id": 15713638777045
+}

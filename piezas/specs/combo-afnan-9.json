@@ -1,0 +1,25 @@
+{
+  "linea": "Combo · 4 perfumes",
+  "titulo": "Combo Afnan 9",
+  "productos": [
+    {
+      "nombre": "9 AM Dive",
+      "imagen": "../fotos/combos/9am-dive.png"
+    },
+    {
+      "nombre": "9 PM Rebel",
+      "imagen": "../fotos/combos/9pm-rebel.png"
+    },
+    {
+      "nombre": "9 PM Elixir",
+      "imagen": "../fotos/combos/9pm-elixir.png"
+    },
+    {
+      "nombre": "9 PM Night Out",
+      "imagen": "../fotos/combos/9pm-night-out.png"
+    }
+  ],
+  "precio": 872300,
+  "precio_texto": "Los 4 perfumes por",
+  "cta": "¡Pedí tu combo por WhatsApp!"
+}

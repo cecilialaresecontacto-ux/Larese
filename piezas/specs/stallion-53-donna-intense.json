@@ -1,0 +1,14 @@
+{
+  "titulo": "Donna Intense",
+  "marca": "Stallion 53",
+  "tipo": "Eau de Parfum 100 ml + 20 ml",
+  "para": "Para ella",
+  "imagen": "../fotos/stallion-53-donna-intense.png",
+  "precio": 165000,
+  "notas": [
+    ["Salida", ["Azahar", "Bergamota", "Pomelo"]],
+    ["Corazón", ["Jazmín", "Tuberosa"]],
+    ["Fondo", ["Vainilla", "Pachulí", "Ámbar", "Almizcle blanco"]]
+  ],
+  "color": "#5A1020"
+}

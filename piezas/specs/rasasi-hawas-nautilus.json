@@ -1,0 +1,14 @@
+{
+  "titulo": "Hawas Nautilus",
+  "marca": "Rasasi",
+  "tipo": "Eau de Parfum 100 ml",
+  "para": "Para él",
+  "imagen": "../fotos/rasasi-hawas-nautilus.jpg",
+  "precio": 274600,
+  "notas": [
+    ["Salida", ["Ámbar gris", "Agua de mar"]],
+    ["Corazón", ["Ciprés", "Cedro"]],
+    ["Fondo", ["Madera de deriva", "Arena"]]
+  ],
+  "color": "#1C5FA8"
+}

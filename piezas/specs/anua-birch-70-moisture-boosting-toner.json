@@ -1,0 +1,15 @@
+{
+  "marca": "Anua",
+  "titulo": "Birch 70+",
+  "subtitulo": "Tónico hidratante · 250 ml",
+  "frase": "Savia de abedul + hialurónico",
+  "imagen": "../fotos/anua-birch-70-moisture-boosting-toner.png",
+  "beneficios": [
+    ["gota", "**Hidratación** al instante"],
+    ["brillo", "Acabado **luminoso**, sin pegajosidad"],
+    ["ondas", "**Prepara** la piel para el sérum y la crema"],
+    ["masaje", "Skincare **coreano** para todo tipo de piel"]
+  ],
+  "precio": 104775,
+  "cta": "¡Pedí el tuyo!"
+}

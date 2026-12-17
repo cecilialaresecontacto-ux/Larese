@@ -1,0 +1,14 @@
+{
+  "titulo": "Hawas London",
+  "marca": "Rasasi",
+  "tipo": "Eau de Parfum 100 ml",
+  "para": "Para él",
+  "imagen": "../fotos/rasasi-hawas-london.jpg",
+  "precio": 202600,
+  "notas": [
+    ["Salida", ["Pimienta rosa", "Azafrán", "Pera"]],
+    ["Corazón", ["Rosa", "Incienso", "Flores blancas"]],
+    ["Fondo", ["Maderas rubias", "Ámbar", "Almizcle", "Vainilla"]]
+  ],
+  "color": "#2F6FB0"
+}
