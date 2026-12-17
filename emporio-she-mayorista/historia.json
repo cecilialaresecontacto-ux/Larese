@@ -1,0 +1,36 @@
+{
+ "formato": "historia",
+ "etiqueta": "Precio mayorista",
+ "titulo": "Emporio Armani",
+ "subtitulo": "She · Eau de Parfum",
+ "acordes": [
+  [
+   "atalcado",
+   "#E8D6C6",
+   100
+  ],
+  [
+   "floral",
+   "#FF6FA0",
+   90
+  ],
+  [
+   "dulce",
+   "#E8395E",
+   80
+  ],
+  [
+   "oriental",
+   "#C46A2B",
+   68
+  ],
+  [
+   "amaderado",
+   "#774414",
+   58
+  ]
+ ],
+ "imagen": "producto.png",
+ "cta": "¡Consultá por WhatsApp!",
+ "precio": 398400
+}
