@@ -113,7 +113,56 @@ def historia():
     print(salida)
 
 
+def tienda():
+    """Imagen 4:5 para la página del producto: frascos grandes, un poco superpuestos."""
+    W, H = 1080, 1350
+    img = g.fondo_granate(W, H)
+    g.brillos(img, [(20, 20, 200, 120, 3), (W - 200, 20, W - 20, 120, 3)])
+    d = ImageDraw.Draw(img)
+    cx = W / 2
+    logo = cp.logo_mascara("texto", 170)
+    img.alpha_composite(cp.capa_color(logo, g.CREMA), (int(cx - logo.width / 2), 48))
+    y = 48 + logo.height + 26
+    f = cp.fuente(20, "Medium")
+    g.espaciado(d, cx, y, "COMBO", f, g.ROSADO, 8)
+    y += cp.alto_linea(f) + 6
+    ft = g.cinzel(64)
+    cp.txt(d, cx, y, "DÍA · OFICINA · NOCHE", ft, g.CREMA, esp=1)
+    y += cp.alto_linea(ft, 1.0) + 4
+    ff = frase_font(34)
+    cp.txt(d, cx, y, "Un perfume para cada momento", ff, g.ROSADO)
+    # frascos: (foto, momento, detalle, alto, centro x, base y, orden de dibujo)
+    base = 1150
+    items = [
+        (PRODUCTOS[1], 760, 540, base - 40),   # J'adore atrás, al centro
+        (PRODUCTOS[0], 500, 240, base),        # Bright Crystal adelante a la izquierda
+        (PRODUCTOS[2], 670, 860, base),        # L'Interdit adelante a la derecha
+    ]
+    giros = {"Día": -3, "Oficina": 2, "Noche": -2}
+    pills = []
+    for (foto, momento, detalle), alto, pcx, by in items:
+        prod, _ = cp.cargar_producto(os.path.join(RAIZ, foto))
+        esc = alto / prod.height
+        if prod.width * esc > 410:
+            esc = 410 / prod.width
+        prod = prod.resize((int(prod.width * esc), int(prod.height * esc)), Image.LANCZOS)
+        st = g.sticker(prod, 9)
+        pad = 27
+        img.alpha_composite(st, (int(pcx - st.width / 2), int(by - st.height + pad)))
+        pills.append((pcx, by, momento, detalle))
+    fd = cp.fuente(16, "Medium")
+    for pcx, by, momento, detalle in pills:
+        g.pildora(img, pcx, by + 12, momento.upper(), 24, giros[momento], ancho_max=330)
+        d = ImageDraw.Draw(img)
+        g.espaciado(d, pcx, by + 50, detalle.upper(), fd, g.CREMA, 3)
+    g.pie(img, 1268, 21)
+    salida = os.path.join(AQUI, "combo-momentos-tienda.png")
+    img.convert("RGB").save(salida)
+    print(salida)
+
+
 if __name__ == "__main__":
     web()
     post()
     historia()
+    tienda()
