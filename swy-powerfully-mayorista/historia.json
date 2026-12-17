@@ -1,0 +1,41 @@
+{
+ "formato": "historia",
+ "etiqueta": "Precio mayorista",
+ "titulo": "Stronger With You",
+ "subtitulo": "Emporio Armani · Powerfully · EDP 100 ml",
+ "acordes": [
+  [
+   "dulce",
+   "#E8395E",
+   100
+  ],
+  [
+   "afrutado",
+   "#F7603A",
+   88
+  ],
+  [
+   "cálido especiado",
+   "#C8452E",
+   78
+  ],
+  [
+   "vainilla",
+   "#F5E7C4",
+   68
+  ],
+  [
+   "ámbar",
+   "#BC4D10",
+   58
+  ],
+  [
+   "aromático",
+   "#37A089",
+   48
+  ]
+ ],
+ "precio": 684800,
+ "imagen": "producto.png",
+ "cta": "¡Consultá por WhatsApp!"
+}
