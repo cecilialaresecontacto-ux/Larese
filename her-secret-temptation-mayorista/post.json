@@ -1,0 +1,41 @@
+{
+ "formato": "post",
+ "etiqueta": "Precio mayorista",
+ "titulo": "Her Secret Temptation",
+ "subtitulo": "Antonio Banderas · EDT 80 ml",
+ "acordes": [
+  [
+   "floral blanco",
+   "#E2E9F4",
+   100
+  ],
+  [
+   "fresco especiado",
+   "#86C232",
+   86
+  ],
+  [
+   "cítrico",
+   "#F3F58A",
+   76
+  ],
+  [
+   "atalcado",
+   "#E8D6C6",
+   66
+  ],
+  [
+   "almizclado",
+   "#E6E1F0",
+   58
+  ],
+  [
+   "ámbar",
+   "#BC4D10",
+   48
+  ]
+ ],
+ "precio": 109000,
+ "imagen": "producto.png",
+ "cta": "¡Consultá por WhatsApp!"
+}
