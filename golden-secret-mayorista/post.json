@@ -1,0 +1,36 @@
+{
+ "formato": "post",
+ "etiqueta": "Precio mayorista",
+ "titulo": "The Golden Secret",
+ "subtitulo": "Banderas · EDT 200 ml",
+ "acordes": [
+  [
+   "dulce",
+   "#E8395E",
+   100
+  ],
+  [
+   "cálido especiado",
+   "#C8452E",
+   90
+  ],
+  [
+   "afrutado",
+   "#F7603A",
+   80
+  ],
+  [
+   "cuero",
+   "#7E4A3C",
+   70
+  ],
+  [
+   "amaderado",
+   "#774414",
+   60
+  ]
+ ],
+ "precio": 108000,
+ "imagen": "producto.png",
+ "cta": "¡Consultá por WhatsApp!"
+}
