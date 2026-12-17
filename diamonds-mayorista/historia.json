@@ -1,0 +1,36 @@
+{
+ "formato": "historia",
+ "etiqueta": "Precio mayorista",
+ "titulo": "Diamonds",
+ "subtitulo": "Emporio Armani · Eau de Parfum",
+ "acordes": [
+  [
+   "afrutado",
+   "#F7603A",
+   100
+  ],
+  [
+   "dulce",
+   "#E8395E",
+   90
+  ],
+  [
+   "floral",
+   "#FF6FA0",
+   80
+  ],
+  [
+   "fresco",
+   "#9FE3EC",
+   68
+  ],
+  [
+   "rosas",
+   "#F2388A",
+   58
+  ]
+ ],
+ "precio": 524800,
+ "imagen": "producto.png",
+ "cta": "¡Consultá por WhatsApp!"
+}
