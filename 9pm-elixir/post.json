@@ -1,0 +1,41 @@
+{
+ "formato": "post",
+ "etiqueta": "Perfume · Unisex",
+ "titulo": "9pm Elixir",
+ "subtitulo": "Afnan · Parfum Intense 100 ml",
+ "acordes": [
+  [
+   "cálido especiado",
+   "#C8452E",
+   100
+  ],
+  [
+   "cuero",
+   "#7E4A3C",
+   86
+  ],
+  [
+   "vainilla",
+   "#F5E7C4",
+   78
+  ],
+  [
+   "aromático",
+   "#37A089",
+   68
+  ],
+  [
+   "ámbar",
+   "#BC4D10",
+   60
+  ],
+  [
+   "amaderado",
+   "#774414",
+   52
+  ]
+ ],
+ "precio": 234000,
+ "imagen": "producto.png",
+ "cta": "¡Pedí el tuyo!"
+}
