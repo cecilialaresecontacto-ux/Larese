@@ -22,6 +22,7 @@ Spec (JSON). Solo "formato" y "titulo" son obligatorios:
   "precio_prefijo": "Desde",              # opcional
   "precio_sufijo": "c/u",                 # opcional, va después del precio
   "precio_anterior": 50000,               # opcional, se muestra tachado
+  "precios": [["Unitario", 135000], ["Mayorista", 94000]],  # opcional: dos precios lado a lado, sin tachar
   "imagen_grande": true,                  # por defecto: producto más grande, textos más compactos (false = tamaño anterior)
   "descuento": "-20%",                    # opcional, sello blanco
   "imagen": "producto.png",               # foto del producto (ideal: fondo blanco o PNG recortado)
@@ -427,6 +428,24 @@ def pie(img, y, tam, color_circulo):
 
 def precio(img, cx, y, spec, tam):
     d = ImageDraw.Draw(img)
+    if spec.get("precios"):  # dos (o más) precios con su nombre arriba, separados por una línea fina
+        ps = spec["precios"]
+        fe = fuente(tam * 0.3, b"SemiBold")
+        f = fuente(tam * (0.8 if len(ps) > 1 else 1.0), b"SemiBold")
+        anchos = [max(d.textlength(guaranies(v), font=f), ancho_txt(d, n.upper(), fe, tam * 0.08)) for n, v in ps]
+        sep = tam * 0.9
+        total = sum(anchos) + sep * (len(ps) - 1)
+        x = cx - total / 2
+        ye = alto_linea(fe, 1.25)
+        for i, ((n, v), aw) in enumerate(zip(ps, anchos)):
+            c = x + aw / 2
+            txt(d, c, y, n.upper(), fe, GRIS, tam * 0.08)
+            txt(d, c, y + ye, guaranies(v), f)
+            if i < len(ps) - 1:
+                lx = x + aw + sep / 2
+                d.line((lx, y + 4, lx, y + ye + alto_linea(f, 0.95)), fill=(200, 185, 182, 255), width=2)
+            x += aw + sep
+        return y + ye + alto_linea(f, 1.05)
     actual = guaranies(spec.get("precio"))
     if actual and spec.get("precio_prefijo"):
         actual = f'{spec["precio_prefijo"]} {actual}'
@@ -449,6 +468,9 @@ def precio(img, cx, y, spec, tam):
 
 
 def alto_precio(spec, tam):
+    if spec.get("precios"):
+        ps = spec["precios"]
+        return alto_linea(fuente(tam * 0.3, b"SemiBold"), 1.25) + alto_linea(fuente(tam * (0.8 if len(ps) > 1 else 1.0), b"SemiBold"), 1.05)
     al = 0
     if spec.get("precio_anterior"):
         al += alto_linea(fuente(tam * 0.46, b"Medium"), 1.05)
