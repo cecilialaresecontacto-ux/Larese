@@ -1,0 +1,41 @@
+{
+ "formato": "historia",
+ "etiqueta": "Precio mayorista",
+ "titulo": "Acqua di Giò Profondo",
+ "subtitulo": "Giorgio Armani · EDT 100 ml",
+ "acordes": [
+  [
+   "marino",
+   "#4FB8D6",
+   100
+  ],
+  [
+   "cítrico",
+   "#F3F58A",
+   88
+  ],
+  [
+   "fresco",
+   "#9FE3EC",
+   78
+  ],
+  [
+   "fresco especiado",
+   "#86C232",
+   68
+  ],
+  [
+   "amaderado",
+   "#774414",
+   58
+  ],
+  [
+   "mineral",
+   "#9AA4AB",
+   50
+  ]
+ ],
+ "precio": 506700,
+ "imagen": "producto.png",
+ "cta": "¡Consultá por WhatsApp!"
+}
