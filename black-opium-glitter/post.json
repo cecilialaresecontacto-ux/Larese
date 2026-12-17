@@ -1,0 +1,47 @@
+{
+ "formato": "post",
+ "etiqueta": "Perfume · Para ella",
+ "titulo": "Black Opium",
+ "subtitulo": "Yves Saint Laurent · Glitter · Eau de Parfum",
+ "acordes": [
+  [
+   "dulce",
+   "#E8395E",
+   100
+  ],
+  [
+   "vainilla",
+   "#F5E7C4",
+   90
+  ],
+  [
+   "goloso",
+   "#C98A4B",
+   80
+  ],
+  [
+   "floral blanco",
+   "#E2E9F4",
+   70
+  ],
+  [
+   "almizclado",
+   "#E6E1F0",
+   62
+  ],
+  [
+   "afrutado",
+   "#F7603A",
+   54
+  ]
+ ],
+ "precio": 798000,
+ "imagen": "foto.jpg",
+ "cta": "¡Pedí el tuyo!",
+ "recorte": [
+  82,
+  0,
+  482,
+  600
+ ]
+}
