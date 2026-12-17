@@ -1,0 +1,36 @@
+{
+ "formato": "historia",
+ "etiqueta": "Perfume · Para ella",
+ "titulo": "Power of You",
+ "subtitulo": "Emporio Armani · Eau de Parfum",
+ "acordes": [
+  [
+   "afrutado",
+   "#F7603A",
+   100
+  ],
+  [
+   "dulce",
+   "#E8395E",
+   90
+  ],
+  [
+   "cremoso",
+   "#F2E6C9",
+   80
+  ],
+  [
+   "floral",
+   "#FF6FA0",
+   70
+  ],
+  [
+   "cítrico",
+   "#F3F58A",
+   58
+  ]
+ ],
+ "precio": 824400,
+ "imagen": "producto.png",
+ "cta": "¡Pedí el tuyo!"
+}
