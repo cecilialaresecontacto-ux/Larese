@@ -1,0 +1,36 @@
+{
+ "formato": "post",
+ "etiqueta": "Precio mayorista",
+ "titulo": "Cuir Rubis",
+ "subtitulo": "Armani Privé · Eau de Parfum Intense",
+ "acordes": [
+  [
+   "cuero",
+   "#7E4A3C",
+   100
+  ],
+  [
+   "afrutado",
+   "#F7603A",
+   84
+  ],
+  [
+   "dulce",
+   "#E8395E",
+   74
+  ],
+  [
+   "vainilla",
+   "#F5E7C4",
+   66
+  ],
+  [
+   "ámbar",
+   "#BC4D10",
+   56
+  ]
+ ],
+ "precio": 1493100,
+ "imagen": "producto.png",
+ "cta": "¡Consultá por WhatsApp!"
+}
