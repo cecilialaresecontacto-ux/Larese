@@ -1,0 +1,41 @@
+{
+ "formato": "historia",
+ "etiqueta": "Perfume · Para él",
+ "titulo": "Acqua di Giò",
+ "subtitulo": "Giorgio Armani · Parfum 100 ml",
+ "acordes": [
+  [
+   "acuático",
+   "#4FB8D6",
+   100
+  ],
+  [
+   "fresco",
+   "#9FE3EC",
+   90
+  ],
+  [
+   "cítrico",
+   "#F3F58A",
+   80
+  ],
+  [
+   "fresco especiado",
+   "#86C232",
+   70
+  ],
+  [
+   "verde",
+   "#2E9E3E",
+   60
+  ],
+  [
+   "aromático",
+   "#37A089",
+   52
+  ]
+ ],
+ "precio": 710000,
+ "imagen": "producto.png",
+ "cta": "¡Pedí el tuyo!"
+}
