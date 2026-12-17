@@ -1,5 +1,9 @@
 # LARESE STORE: reglas de diseño
 
+## Productos nuevos: solo la página web (pedido de la dueña, 17/12/2026)
+
+Cuando la dueña manda un producto con su precio, **solo cargalo en la tienda** (Shopify: foto recortada sobre fondo blanco, precio, descripción con notas, publicado). **No hagas los diseños ni los anuncios** salvo que ella los pida. Las reglas de diseño de abajo valen para cuando los pida.
+
 ## Para cada perfume nuevo: mandá TODOS los diseños
 
 La dueña quiere elegir ella. A cada perfume nuevo, armá su spec en `piezas/specs/<perfume>.json` y generá todos los estilos guardados de una vez, en post y en historia:
