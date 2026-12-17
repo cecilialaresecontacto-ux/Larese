@@ -1,0 +1,41 @@
+{
+ "formato": "post",
+ "etiqueta": "Precio mayorista",
+ "titulo": "Black Seduction",
+ "subtitulo": "Antonio Banderas · EDT 100 ml",
+ "acordes": [
+  [
+   "dulce",
+   "#E8395E",
+   100
+  ],
+  [
+   "cálido especiado",
+   "#C8452E",
+   92
+  ],
+  [
+   "amaderado",
+   "#774414",
+   82
+  ],
+  [
+   "ámbar",
+   "#BC4D10",
+   70
+  ],
+  [
+   "cítrico",
+   "#F3F58A",
+   58
+  ],
+  [
+   "afrutado",
+   "#F7603A",
+   48
+  ]
+ ],
+ "precio": 108000,
+ "imagen": "producto.png",
+ "cta": "¡Consultá por WhatsApp!"
+}
