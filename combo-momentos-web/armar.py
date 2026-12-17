@@ -1,7 +1,7 @@
 """Combo "Un perfume para cada momento" (día, oficina, noche) en fondo bordo, sin precios, para la página web.
 
 Uso: python3 combo-momentos-web/armar.py   (desde la raíz del repo)
-Sale combo-momentos-web/combo-momentos-web.png (banner 1920x800) y combo-momentos-post.png (1080x1350).
+Sale combo-momentos-web/combo-momentos-web.png (banner 1920x800) y combo-momentos-post.png (1080x1350) y combo-momentos-historia.png (1080x1920).
 """
 import os
 import sys
@@ -100,6 +100,20 @@ def post():
     print(salida)
 
 
+def historia():
+    W, H = 1080, 1920
+    img = g.fondo_granate(W, H)
+    g.brillos(img, [(30, H * 0.15, W * 0.2, H * 0.27, 3), (W * 0.8, H * 0.15, W - 30, H * 0.27, 3)])
+    y = encabezado(img, W / 2, 330, 230, 26, 92, 46)
+    productos(img, W * 0.03, W * 0.97, y + 60, 1560, 25, 17, 10)
+    g.boton_blanco(img, W / 2, 1600, CTA, 32)
+    g.pie(img, 1720, 26)
+    salida = os.path.join(AQUI, "combo-momentos-historia.png")
+    img.convert("RGB").save(salida)
+    print(salida)
+
+
 if __name__ == "__main__":
     web()
     post()
+    historia()
