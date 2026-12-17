@@ -1,0 +1,36 @@
+{
+ "formato": "historia",
+ "etiqueta": "Perfume · Para él",
+ "titulo": "Armani Code",
+ "subtitulo": "Giorgio Armani · EDT 125 ml",
+ "acordes": [
+  [
+   "fresco",
+   "#9FE3EC",
+   100
+  ],
+  [
+   "dulce",
+   "#E8395E",
+   90
+  ],
+  [
+   "amaderado",
+   "#774414",
+   80
+  ],
+  [
+   "especiado",
+   "#C8452E",
+   70
+  ],
+  [
+   "cremoso",
+   "#F2E6C9",
+   60
+  ]
+ ],
+ "precio": 560000,
+ "imagen": "producto.png",
+ "cta": "¡Pedí el tuyo!"
+}
