@@ -3,7 +3,7 @@
  "etiqueta": "Body Mist · Para ella",
  "titulo": "Moonlight",
  "subtitulo": "Ariana Grande · Body Mist 236 ml",
- "precio": 135000,
+ "precio": 94000,
  "imagen": "producto.png",
  "cta": "¡Pedí el tuyo!",
  "acordes": [
@@ -32,5 +32,6 @@
    "#FF6FA0",
    60
   ]
- ]
+ ],
+ "precio_anterior": 135000
 }
