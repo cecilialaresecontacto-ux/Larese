@@ -3,33 +3,39 @@
  "etiqueta": "Perfume · Para él",
  "titulo": "Hawas Thunder",
  "subtitulo": "Rasasi · Eau de Parfum 100 ml",
- "notas": [
-  [
-   "Salida",
-   [
-    "Bergamota",
-    "Manzana",
-    "Jengibre"
-   ]
-  ],
-  [
-   "Corazón",
-   [
-    "Cardamomo",
-    "Canela",
-    "Pimienta negra"
-   ]
-  ],
-  [
-   "Fondo",
-   [
-    "Sándalo",
-    "Vetiver",
-    "Ámbar"
-   ]
-  ]
- ],
  "precio": 227300,
  "imagen": "foto.jpg",
- "cta": "¡Pedí el tuyo!"
+ "cta": "¡Pedí el tuyo!",
+ "acordes": [
+  [
+   "cálido especiado",
+   "#C8452E",
+   100
+  ],
+  [
+   "canela",
+   "#C98A4B",
+   86
+  ],
+  [
+   "cítrico",
+   "#F3F58A",
+   80
+  ],
+  [
+   "afrutado",
+   "#F7603A",
+   72
+  ],
+  [
+   "amaderado",
+   "#774414",
+   66
+  ],
+  [
+   "ámbar",
+   "#BC4D10",
+   58
+  ]
+ ]
 }
