@@ -1,0 +1,41 @@
+{
+ "formato": "historia",
+ "etiqueta": "Precio mayorista",
+ "titulo": "Hawas Reina",
+ "subtitulo": "Rasasi · Eau de Parfum 100 ml",
+ "acordes": [
+  [
+   "dulce",
+   "#E8395E",
+   100
+  ],
+  [
+   "afrutado",
+   "#F7603A",
+   86
+  ],
+  [
+   "vainilla",
+   "#F5E7C4",
+   80
+  ],
+  [
+   "floral blanco",
+   "#E2E9F4",
+   72
+  ],
+  [
+   "goloso",
+   "#C98A4B",
+   64
+  ],
+  [
+   "cálido especiado",
+   "#C8452E",
+   52
+  ]
+ ],
+ "precio": 176000,
+ "imagen": "foto.jpg",
+ "cta": "¡Consultá por WhatsApp!"
+}
