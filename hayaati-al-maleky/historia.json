@@ -1,0 +1,36 @@
+{
+ "formato": "historia",
+ "etiqueta": "Perfume · Para él",
+ "titulo": "Hayaati",
+ "subtitulo": "Lattafa · Al Maleky · EDP 100 ml",
+ "acordes": [
+  [
+   "cálido especiado",
+   "#C8452E",
+   100
+  ],
+  [
+   "amaderado",
+   "#774414",
+   90
+  ],
+  [
+   "ámbar",
+   "#BC4D10",
+   78
+  ],
+  [
+   "cítrico",
+   "#F3F58A",
+   66
+  ],
+  [
+   "almizclado",
+   "#E6E1F0",
+   56
+  ]
+ ],
+ "precio": 145000,
+ "imagen": "producto.png",
+ "cta": "¡Pedí el tuyo!"
+}
