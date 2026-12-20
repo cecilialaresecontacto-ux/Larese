@@ -1,6 +1,7 @@
 """Combo "Un perfume para cada momento" (día, oficina, noche) en fondo bordo, sin precios, para la página web.
 
 Uso: python3 combo-momentos-web/armar.py   (desde la raíz del repo)
+Con "precio" como argumento arma solo el feed con precio: python3 combo-momentos-web/armar.py precio 190000
 Sale combo-momentos-web/combo-momentos-web.png (banner 1920x800) y combo-momentos-post.png (1080x1350) y combo-momentos-historia.png (1080x1920).
 """
 import os
@@ -100,6 +101,25 @@ def post():
     print(salida)
 
 
+def post_precio(precio=190000):
+    """Feed 1080x1350 con el precio del combo ("Los 3 por Gs. ...")."""
+    W, H = 1080, 1350
+    img = g.fondo_granate(W, H)
+    g.brillos(img, [(30, H * 0.06, W * 0.2, H * 0.2, 3), (W * 0.8, H * 0.06, W - 30, H * 0.2, 3)])
+    y = encabezado(img, W / 2, 50, 180, 21, 80, 38)
+    productos(img, W * 0.04, W * 0.96, y + 20, 1020, 21, 15, 8)
+    d = ImageDraw.Draw(img)
+    f = cp.fuente(19, "Medium")
+    g.espaciado(d, W / 2, 1030, "LOS 3 POR", f, g.ROSADO, 7)
+    fp = cp.fuente(64, "SemiBold")
+    cp.txt(d, W / 2, 1058, cp.guaranies(precio), fp, g.CREMA)
+    g.boton_blanco(img, W / 2, 1180, CTA, 27)
+    g.pie(img, 1270, 21)
+    salida = os.path.join(AQUI, "combo-momentos-post-precio.png")
+    img.convert("RGB").save(salida)
+    print(salida)
+
+
 def historia():
     W, H = 1080, 1920
     img = g.fondo_granate(W, H)
@@ -162,6 +182,9 @@ def tienda():
 
 
 if __name__ == "__main__":
+    if len(sys.argv) > 2 and sys.argv[1] == "precio":
+        post_precio(int(sys.argv[2]))
+        sys.exit()
     web()
     post()
     historia()
