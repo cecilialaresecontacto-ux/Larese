@@ -1,0 +1,56 @@
+{
+ "formato": "post",
+ "slides": [
+  {
+   "linea": "Rasasi · Para él",
+   "titulo": [
+    "Hawas",
+    "Thunder"
+   ],
+   "tam_titulo": 1.0,
+   "bajada": "Eau de Parfum · 100 ml",
+   "acordes": [
+    [
+     "cálido especiado",
+     "#C8452E",
+     100
+    ],
+    [
+     "canela",
+     "#C98A4B",
+     86
+    ],
+    [
+     "cítrico",
+     "#F3F58A",
+     80
+    ],
+    [
+     "afrutado",
+     "#F7603A",
+     72
+    ],
+    [
+     "amaderado",
+     "#774414",
+     66
+    ],
+    [
+     "ámbar",
+     "#BC4D10",
+     58
+    ]
+   ],
+   "productos": [
+    {
+     "foto": "producto.png",
+     "nombre": "Hawas Thunder",
+     "precio": 298000,
+     "escala": 1.0
+    }
+   ],
+   "pildoras": [],
+   "cta": "Pedí el tuyo por WhatsApp"
+  }
+ ]
+}

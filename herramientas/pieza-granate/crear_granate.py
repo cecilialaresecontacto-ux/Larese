@@ -24,6 +24,8 @@ Spec (JSON):
       ],
       "pildoras": [{"texto": "DÍA A DÍA", "x": 0.2, "y": 0.5, "giro": 4}],   # opcionales, sueltas
       "notas": [["Salida", ["Limón"]], ["Corazón", ["Azahar"]], ["Fondo", ["Vainilla"]]],  # opcional
+      "acordes": [["cálido especiado", "#C8452E", 100], ["cítrico", "#F3F58A", 80]],  # opcional, con 1 producto:
+                                           # el frasco va a la izquierda y las barras a la derecha
       "brillos": true,                     # opcional: destellos crema (Navidad, fiestas)
       "tam_titulo": 1.7,                   # opcional: agranda el título
       "frase": "Regalá esta Navidad",      # opcional: frase en negrita cursiva debajo del título
@@ -217,6 +219,31 @@ def notas(img, y, lista, m):
     return y + alto
 
 
+def acordes_barras(img, caja, acordes, tam):
+    """ACORDES PRINCIPALES en barras de colores (como en las piezas blancas), sobre el granate."""
+    d = ImageDraw.Draw(img)
+    x0, y0, x1, y1 = caja
+    fh = cp.fuente(tam * 0.72, "SemiBold")
+    n = len(acordes)
+    bh = min(tam * 2.05, (y1 - y0 - cp.alto_linea(fh, 2.0)) / max(n, 1))
+    fb = cp.fuente(bh * 0.44, "Medium")
+    total = cp.alto_linea(fh, 1.9) + bh * n
+    y = y0 + (y1 - y0 - total) / 2
+    aw = x1 - x0
+    espaciado(d, x0 + aw / 2, y, "ACORDES PRINCIPALES", fh, ROSADO, fh.size * 0.16)
+    y += cp.alto_linea(fh, 1.9)
+    for nombre, color, ancho in acordes:
+        rgb = cp.hex_a_rgb(color) if isinstance(color, str) else tuple(color)
+        bw = aw * max(0.3, min(1.0, ancho / 100))
+        r = int(bh * 0.28)
+        d.rounded_rectangle((x0, y, x0 + bw, y + bh - 1), radius=r, fill=rgb)
+        d.rectangle((x0, y, x0 + r + 1, y + bh - 1), fill=rgb)
+        color_t = cp.TEXTO if cp.luminancia(rgb) > 0.32 else (255, 255, 255)
+        bb = fb.getbbox(nombre)
+        cp.txt(d, x0 + bw / 2, y + (bh - (bb[3] - bb[1])) / 2 - bb[1], nombre, fb, color_t)
+        y += bh
+
+
 def slide(s, formato, base):
     W, H = TAM[formato]
     m = M[formato]
@@ -273,11 +300,20 @@ def slide(s, formato, base):
         if not con_texto:
             abajo_txt = m["nombre"] * 1.2
         abajo_txt += alto_total
+    con_acordes = bool(s.get("acordes")) and len(prods) == 1
+    acordes_abajo = con_acordes and formato == "historia"
+    tam_ac = m["nombre"] * 1.15
+    alto_ac = (cp.alto_linea(cp.fuente(tam_ac * 0.72, "SemiBold"), 1.9) + tam_ac * 1.45 * len(s.get("acordes") or [])
+               + m["nombre"] * 1.2) if acordes_abajo else 0
+    abajo_txt += alto_ac
     top = y + m["titulo"] * 0.55
     base_y = m["cta_y"] - m["cta"] * 1.1 - abajo_txt - m["nombre"] * 1.2
     n = max(1, len(prods))
     margen = 44
     col = (W - 2 * margen) / n
+    if con_acordes and not acordes_abajo:  # post: frasco a la izquierda, barras a la derecha
+        col = W * 0.46
+        margen = W * 0.27 - col / 2
     alto_max = base_y - top
     stickers = []
     for p in prods:
@@ -308,7 +344,13 @@ def slide(s, formato, base):
             espaciado(d, pcx, yy, p["detalle"].upper(), fn, ROSADO, m["detalle"] * 0.2)
             yy += cp.alto_linea(fn) * 1.3
         if p.get("precio"):
-            cp.txt(d, pcx, yy, cp.guaranies(p["precio"]), fp, CREMA)
+            cp.txt(d, cx if con_acordes else pcx, yy, cp.guaranies(p["precio"]), fp, CREMA)
+            yy += cp.alto_linea(fp) * 1.1
+        if acordes_abajo:
+            acordes_barras(img, (W * 0.16, yy + m["nombre"] * 0.4, W * 0.84, yy + alto_ac - m["nombre"] * 0.4),
+                           s["acordes"], tam_ac)
+    if con_acordes and not acordes_abajo and stickers:
+        acordes_barras(img, (W * 0.53, base_y - hmax, W - 52, base_y), s["acordes"], m["nombre"] * 1.15)
     if s.get("precio_total") and stickers:
         d = ImageDraw.Draw(img)
         yy = base_y + m["nombre"] * 2.0
