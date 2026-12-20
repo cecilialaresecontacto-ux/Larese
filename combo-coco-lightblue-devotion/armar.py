@@ -70,7 +70,7 @@ def armar(fmt):
     alto_max = base - p0
     for i, (foto, nombre, marca) in enumerate(PRODUCTOS):
         prod = Image.open(os.path.join(AQUI, foto)).convert("RGBA")
-        esc = min(cw * 0.8 / prod.width, alto_max / prod.height)
+        esc = min(cw * 0.94 / prod.width, alto_max / prod.height)
         prod = prod.resize((int(prod.width * esc), int(prod.height * esc)), Image.LANCZOS)
         pcx = x0 + cw * (i + 0.5)
         # sombra suave
