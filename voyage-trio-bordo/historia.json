@@ -1,0 +1,26 @@
+{
+ "formato": "historia",
+ "slides": [
+  {
+   "linea": "Maison Asrar",
+   "titulo": [
+    "Voyage",
+    "Trio Set"
+   ],
+   "tam_titulo": 1.0,
+   "bajada": "Eau de Parfum · 3 x 15 ml",
+   "frase": "Milky Way, Vanilla Voyage y Coffee Blend",
+   "productos": [
+    {
+     "foto": "producto.png",
+     "nombre": "Set de regalo",
+     "detalle": "3 perfumes gourmand de 15 ml",
+     "precio": 160000,
+     "escala": 0.98
+    }
+   ],
+   "pildoras": [],
+   "cta": "Pedí el tuyo por WhatsApp"
+  }
+ ]
+}
