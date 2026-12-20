@@ -8,11 +8,19 @@ spec.json:
   "lineas": ["CAROLINA HERRERA POUR HOMME", "EDP 100 ML + GEL DE DUCHA 100 ML"],
   "precio": 590000,
   "imagen": "producto.png",      # recorte con fondo transparente (relativo al spec)
-  "alto_producto": 560           # opcional
+  "alto_producto": 560,          # opcional
+  "formato": "post"              # "post" (1080x1350) o "historia" (1080x1920)
 }
-El fondo (logo, "SET DE REGALO · NAVIDAD", ramas, nieve, botón y pie) sale de fondo.png.
+El fondo (logo, "SET DE REGALO · NAVIDAD", ramas, nieve, botón y pie) sale de fondo.png
+o de fondo-historia.png (este se arma con armar_fondo_historia.py).
 """
 import json, os, sys
+
+# posiciones por formato: título, primera línea, base del producto, alto del producto, precio
+MEDIDAS = {
+    "post": dict(fondo="fondo.png", titulo=262, linea=338, base=985, alto=560, precio=1068),
+    "historia": dict(fondo="fondo-historia.png", titulo=412, linea=488, base=1330, alto=700, precio=1425),
+}
 from PIL import Image, ImageDraw, ImageFont, ImageFilter
 
 AQUI = os.path.dirname(os.path.abspath(__file__))
@@ -42,30 +50,31 @@ def texto_centro(d, cy, t, f, esp=0, color=(255, 255, 255), max_w=None):
 def main(spec_path, salida):
     spec = json.load(open(spec_path))
     base = os.path.dirname(os.path.abspath(spec_path))
-    img = Image.open(os.path.join(AQUI, "fondo.png")).convert("RGBA")
+    M = MEDIDAS[spec.get("formato", "post")]
+    img = Image.open(os.path.join(AQUI, M["fondo"])).convert("RGBA")
     d = ImageDraw.Draw(img)
 
     # título y líneas
-    texto_centro(d, 262, spec["titulo"].upper(), poppins(106, "Bold"), esp=1, max_w=900)
+    texto_centro(d, M["titulo"], spec["titulo"].upper(), poppins(106, "Bold"), esp=1, max_w=900)
     for i, l in enumerate(spec.get("lineas", [])[:2]):
-        texto_centro(d, 338 + i * 46, l.upper(), poppins(29, "Medium"), esp=2, max_w=900)
+        texto_centro(d, M["linea"] + i * 46, l.upper(), poppins(29, "Medium"), esp=2, max_w=900)
 
     # producto con sombra suave
     prod = Image.open(os.path.join(base, spec["imagen"])).convert("RGBA")
-    alto = spec.get("alto_producto", 560)
+    alto = spec.get("alto_producto", M["alto"])
     esc = min(alto / prod.height, 820 / prod.width)
     prod = prod.resize((int(prod.width * esc), int(prod.height * esc)), Image.LANCZOS)
     x = 540 - prod.width // 2
-    y = 985 - prod.height
+    y = M["base"] - prod.height
     sombra = Image.new("RGBA", img.size, (0, 0, 0, 0))
-    ImageDraw.Draw(sombra).ellipse((x + 20, 965, x + prod.width - 20, 1005), fill=(0, 10, 40, 120))
+    ImageDraw.Draw(sombra).ellipse((x + 20, M["base"] - 20, x + prod.width - 20, M["base"] + 20), fill=(0, 10, 40, 120))
     img = Image.alpha_composite(img, sombra.filter(ImageFilter.GaussianBlur(14)))
     img.alpha_composite(prod, (x, y))
 
     # precio
     d = ImageDraw.Draw(img)
     precio = "Gs. " + f"{int(spec['precio']):,}".replace(",", ".")
-    texto_centro(d, 1068, precio, poppins(84, "Bold"), esp=1)
+    texto_centro(d, M["precio"], precio, poppins(84, "Bold"), esp=1)
 
     img.convert("RGB").save(salida)
 
