@@ -1,0 +1,25 @@
+{
+ "formato": "post",
+ "slides": [
+  {
+   "linea": "Dolce & Gabbana · Para él",
+   "titulo": [
+    "Light Blue"
+   ],
+   "tam_titulo": 1.0,
+   "bajada": "Set de regalo · Navidad",
+   "frase": "EDT 50 ml + EDT 10 ml",
+   "productos": [
+    {
+     "foto": "producto.png",
+     "nombre": "Pour Homme",
+     "detalle": "Edición Navidad",
+     "precio": 370000,
+     "escala": 1.05
+    }
+   ],
+   "pildoras": [],
+   "cta": "Pedí el tuyo por WhatsApp"
+  }
+ ]
+}
