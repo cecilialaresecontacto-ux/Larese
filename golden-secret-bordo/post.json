@@ -1,0 +1,56 @@
+{
+ "formato": "post",
+ "slides": [
+  {
+   "linea": "Antonio Banderas · Para él",
+   "titulo": [
+    "The Golden",
+    "Secret"
+   ],
+   "tam_titulo": 1.0,
+   "bajada": "Eau de Toilette · 100 ml",
+   "acordes": [
+    [
+     "cálido especiado",
+     "#C8452E",
+     100
+    ],
+    [
+     "afrutado",
+     "#F7603A",
+     86
+    ],
+    [
+     "aromático",
+     "#37A089",
+     74
+    ],
+    [
+     "cuero",
+     "#7E4A3C",
+     64
+    ],
+    [
+     "amaderado",
+     "#774414",
+     56
+    ],
+    [
+     "almizclado",
+     "#E6E1F0",
+     46
+    ]
+   ],
+   "productos": [
+    {
+     "foto": "producto.png",
+     "nombre": "The Golden Secret",
+     "precio": 182300,
+     "escala": 1.0
+    }
+   ],
+   "pildoras": [],
+   "cta": "Pedí el tuyo por WhatsApp"
+  }
+ ]
+}
