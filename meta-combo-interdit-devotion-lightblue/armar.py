@@ -1,4 +1,4 @@
-"""Anuncio para Meta Ads: combo de 3 decants de 5 ml (L'Interdit, Devotion y Light Blue) por Gs. 110.000.
+"""Anuncio para Meta Ads: combo de 3 decants de 5 ml (L'Interdit, Devotion y Light Blue) por Gs. 170.000.
 Fondo blanco con la tipografía de la marca.
 
 Uso: python3 meta-combo-interdit-devotion-lightblue/armar.py   (desde la raíz del repo)
@@ -24,7 +24,7 @@ PRODUCTOS = [  # foto, nombre, marca
 CURSIVA = "Combo · Perfumes originales"
 TITULO = "TRÍO DE LUJO"
 BAJADA = "3 decants de 5 ml · Ideales para la cartera"
-PRECIO = 110000
+PRECIO = 170000
 CTA = "¡Pedí el tuyo!"
 
 F = {
