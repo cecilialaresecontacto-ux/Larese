@@ -14,7 +14,9 @@ import crear_granate as g  # noqa: E402
 
 cp = g.cp
 AQUI = os.path.join(RAIZ, "portada-envios")
-FOTOS = ["foto-cajas.jpg", "foto-envio.jpg"]
+FOTOS = ["foto-cajas.jpg", "foto-caja-verde.jpg", "foto-envio.jpg",
+         "foto-caja-blanca.jpg", "foto-caja-tsi.jpg", "foto-caja-etiquetas.jpg"]
+GIROS = [3, -2, 4, -3, 2, -4]
 
 
 def frase_font(tam):
@@ -56,22 +58,26 @@ def pieza(W, H, m, salida):
     for r in ["Gracias por confiar en nosotros", "¡Así salen tus pedidos!"]:
         cp.txt(d, cx, y, r, ff, g.ROSADO)
         y += cp.alto_linea(ff, 1.05)
-    # dos fotos tipo polaroid, apenas giradas
+    # grilla de fotos tipo polaroid, apenas giradas
     zona0, zona1 = y + m["gap"], m["zona_fin"]
-    alto = int((zona1 - zona0) * 0.92)
-    ancho = int(alto * 0.56)
-    a = polaroid(FOTOS[0], ancho, alto, m["borde"], 4)
-    b = polaroid(FOTOS[1], ancho, alto, m["borde"], -4)
-    yc = (zona0 + zona1) / 2
-    img.alpha_composite(a, (int(cx - m["sep"] - a.width / 2), int(yc - a.height / 2)))
-    img.alpha_composite(b, (int(cx + m["sep"] - b.width / 2), int(yc - b.height / 2)))
+    cols, filas = m["grilla"]
+    celda_w = (W - 80) / cols
+    celda_h = (zona1 - zona0) / filas
+    alto = int(celda_h * 0.86) - 2 * m["borde"]
+    ancho = min(int(celda_w * 0.88) - 2 * m["borde"], int(alto * m.get("aspecto", 0.8)))
+    for i, ruta in enumerate(FOTOS):
+        f, c = divmod(i, cols)
+        pol = polaroid(ruta, ancho, alto, m["borde"], GIROS[i])
+        px = 40 + celda_w * (c + 0.5)
+        py = zona0 + celda_h * (f + 0.5)
+        img.alpha_composite(pol, (int(px - pol.width / 2), int(py - pol.height / 2)))
     g.boton_blanco(img, cx, m["cta_y"], "Pedí el tuyo por WhatsApp", m["cta"])
     g.pie(img, m["pie_y"], m["pie"])
     img.convert("RGB").save(os.path.join(AQUI, salida), quality=95)
 
 
 if __name__ == "__main__":
-    pieza(1080, 1350, dict(top=52, logo=170, linea=19, titulo=84, frase=34, gap=20, zona_fin=1130, borde=14,
-                           sep=235, cta=27, cta_y=1150, pie=21, pie_y=1268), "portada-envios-post.png")
-    pieza(1080, 1920, dict(top=200, logo=220, linea=23, titulo=100, frase=40, gap=30, zona_fin=1630, borde=16,
-                           sep=245, cta=32, cta_y=1650, pie=25, pie_y=1770), "portada-envios-historia.png")
+    pieza(1080, 1350, dict(top=52, logo=170, linea=19, titulo=84, frase=34, gap=10, zona_fin=1140, borde=10, grilla=(3, 2),
+                           cta=27, cta_y=1150, pie=21, pie_y=1268), "portada-envios-post.png")
+    pieza(1080, 1920, dict(top=200, logo=220, linea=23, titulo=100, frase=40, gap=20, zona_fin=1640, borde=12, grilla=(2, 3), aspecto=1.55,
+                           cta=32, cta_y=1650, pie=25, pie_y=1770), "portada-envios-historia.png")
