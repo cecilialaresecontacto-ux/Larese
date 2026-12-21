@@ -112,7 +112,7 @@ TODAS = FOTOS + ["foto-guia-1.jpg", "foto-guia-2.jpg", "foto-guia-3.jpg", "foto-
                  "foto-caja-ladrillo.jpg", "foto-tropikalys.jpg"]
 
 
-def collage_blanco(W, H, m, salida):
+def collage_blanco(W, H, m, salida, fotos=None):
     """Todas las fotos juntas en una sola pieza con fondo blanco y la tipografía de la marca."""
     img = Image.new("RGBA", (W, H), cp.FONDO + (255,))
     d = ImageDraw.Draw(img)
@@ -125,16 +125,27 @@ def collage_blanco(W, H, m, salida):
     cp.txt(d, cx, y, "Gracias por confiar en nosotros", fc, cp.COLOR_DEFECTO)
     y += cp.alto_linea(fc, 1.12)
     ft = cp.fuente(m["titulo"], "Bold")
-    cp.txt(d, cx, y, "ENVÍOS DEL MES", ft, cp.TEXTO)
+    cp.txt(d, cx, y, m.get("titulo_txt", "ENVÍOS DEL MES"), ft, cp.TEXTO)
     y += cp.alto_linea(ft, 1.0)
     fd = cp.fuente(m["detalle"], "Medium")
-    cp.txt(d, cx, y, "DICIEMBRE 2026 · ASÍ SALEN TUS PEDIDOS", fd, cp.COLOR_DEFECTO, esp=m["detalle"] * 0.12)
+    cp.txt(d, cx, y, m.get("detalle_txt", "DICIEMBRE 2026 · ASÍ SALEN TUS PEDIDOS"), fd, cp.COLOR_DEFECTO, esp=m["detalle"] * 0.12)
     y += cp.alto_linea(fd) + m["gap"]
-    cols, filas = m["grilla"]
+    if m.get("diagonal"):  # dos fotos grandes en diagonal, un poco superpuestas, sin recortarlas
+        a = fotos or TODAS
+        zona = m["zona_fin"] - y
+        ah = int(zona * 0.64) - 2 * m["borde"]
+        aw = int(ah * 0.75)
+        p1 = polaroid(a[0], aw, ah, m["borde"], 4)
+        p2 = polaroid(a[1], aw, ah, m["borde"], -4)
+        img.alpha_composite(p1, (int(cx - p1.width * 0.86), int(y)))
+        img.alpha_composite(p2, (int(cx - p2.width * 0.14), int(m["zona_fin"] - p2.height)))
+        cols, filas = 1, 1
+    else:
+        cols, filas = m["grilla"]
     zona1 = m["zona_fin"]
     celda_w = (W - 60) / cols
     celda_h = (zona1 - y) / filas
-    for i, ruta in enumerate(TODAS):
+    for i, ruta in enumerate([] if m.get("diagonal") else (fotos or TODAS)):
         f, c = divmod(i, cols)
         aw = int(celda_w * 0.9) - 2 * m["borde"]
         ah = int(celda_h * 0.9) - 2 * m["borde"]
@@ -154,3 +165,14 @@ if __name__ == "__main__":
     collage_blanco(1080, 1920, dict(top=170, logo=180, cursiva=56, titulo=80, detalle=23, gap=20, grilla=(3, 4),
                                     zona_fin=1640, borde=9, cta=30, cta_y=1665, pie=24, pie_y=1775),
                    "envios-juntos-historia.png")
+
+    # solo las dos últimas fotos (caja a Caacupé y Tropikalys Karma), una al lado de la otra
+    DOS = ["foto-caja-ladrillo.jpg", "foto-tropikalys.jpg"]
+    collage_blanco(1080, 1350, dict(top=50, logo=150, cursiva=50, titulo=70, detalle=20, gap=20, grilla=(2, 1), titulo_txt="ENVÍO DE HOY",
+                                    detalle_txt="21 DE DICIEMBRE · ASÍ SALEN TUS PEDIDOS",
+                                    zona_fin=1150, borde=12, cta=26, cta_y=1165, pie=20, pie_y=1268),
+                   "envio-de-hoy-post.png", DOS)
+    collage_blanco(1080, 1920, dict(top=180, logo=190, cursiva=60, titulo=86, detalle=24, gap=30, diagonal=True, titulo_txt="ENVÍO DE HOY",
+                                    detalle_txt="21 DE DICIEMBRE · ASÍ SALEN TUS PEDIDOS",
+                                    zona_fin=1640, borde=14, cta=30, cta_y=1665, pie=24, pie_y=1775),
+                   "envio-de-hoy-historia.png", DOS)
