@@ -101,5 +101,7 @@ def lamina(ruta, n, salida, W=1080, H=1350):
 
 
 if __name__ == "__main__":
-    for i, ruta in enumerate(FOTOS):
-        lamina(ruta, i, f"envio-{i + 1:02d}.png")
+    # comprobantes de envío (nombres, RUC, proveedores y precios tapados)
+    GUIAS = ["foto-guia-1.jpg", "foto-guia-2.jpg", "foto-guia-3.jpg", "foto-guia-4.jpg"]
+    for i, ruta in enumerate(FOTOS + GUIAS):
+        lamina(ruta, i % len(GIROS), f"envio-{i + 1:02d}.png")
