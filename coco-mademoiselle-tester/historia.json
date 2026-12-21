@@ -1,0 +1,37 @@
+{
+ "formato": "historia",
+ "etiqueta": "Tester original · Para ella",
+ "titulo": "Coco",
+ "subtitulo": "Chanel · Mademoiselle · EDP Intense",
+ "precio": 982000,
+ "descuento": "TESTER",
+ "imagen": "producto.png",
+ "cta": "¡Pedí el tuyo!",
+ "acordes": [
+  [
+   "amaderado",
+   "#774414",
+   100
+  ],
+  [
+   "vainilla",
+   "#F5E7C4",
+   82
+  ],
+  [
+   "floral",
+   "#FF6FA0",
+   70
+  ],
+  [
+   "cítrico",
+   "#F3F58A",
+   58
+  ],
+  [
+   "almizclado",
+   "#E6E1F0",
+   48
+  ]
+ ]
+}
