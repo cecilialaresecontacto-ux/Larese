@@ -106,3 +106,51 @@ if __name__ == "__main__":
     NUEVAS = ["foto-caja-ladrillo.jpg", "foto-tropikalys.jpg"]
     for i, ruta in enumerate(FOTOS + GUIAS + NUEVAS):
         lamina(ruta, i % len(GIROS), f"envio-{i + 1:02d}.png")
+
+
+TODAS = FOTOS + ["foto-guia-1.jpg", "foto-guia-2.jpg", "foto-guia-3.jpg", "foto-guia-4.jpg",
+                 "foto-caja-ladrillo.jpg", "foto-tropikalys.jpg"]
+
+
+def collage_blanco(W, H, m, salida):
+    """Todas las fotos juntas en una sola pieza con fondo blanco y la tipografía de la marca."""
+    img = Image.new("RGBA", (W, H), cp.FONDO + (255,))
+    d = ImageDraw.Draw(img)
+    cx = W / 2
+    logo = cp.logo_mascara("texto", m["logo"])
+    y = m["top"]
+    img.alpha_composite(cp.capa_color(logo, cp.GRANATE), (int(cx - logo.width / 2), int(y)))
+    y += logo.height + m["cursiva"] * 0.35
+    fc = cp.fuente(m["cursiva"], "Cursiva")
+    cp.txt(d, cx, y, "Gracias por confiar en nosotros", fc, cp.COLOR_DEFECTO)
+    y += cp.alto_linea(fc, 1.12)
+    ft = cp.fuente(m["titulo"], "Bold")
+    cp.txt(d, cx, y, "ENVÍOS DEL MES", ft, cp.TEXTO)
+    y += cp.alto_linea(ft, 1.0)
+    fd = cp.fuente(m["detalle"], "Medium")
+    cp.txt(d, cx, y, "DICIEMBRE 2026 · ASÍ SALEN TUS PEDIDOS", fd, cp.COLOR_DEFECTO, esp=m["detalle"] * 0.12)
+    y += cp.alto_linea(fd) + m["gap"]
+    cols, filas = m["grilla"]
+    zona1 = m["zona_fin"]
+    celda_w = (W - 60) / cols
+    celda_h = (zona1 - y) / filas
+    for i, ruta in enumerate(TODAS):
+        f, c = divmod(i, cols)
+        aw = int(celda_w * 0.9) - 2 * m["borde"]
+        ah = int(celda_h * 0.9) - 2 * m["borde"]
+        pol = polaroid(ruta, aw, ah, m["borde"], GIROS[i % len(GIROS)] * 0.7)
+        px = 30 + celda_w * (c + 0.5)
+        py = y + celda_h * (f + 0.5)
+        img.alpha_composite(pol, (int(px - pol.width / 2), int(py - pol.height / 2)))
+    cp.boton(img, cx, m["cta_y"], "¡Pedí el tuyo por WhatsApp!", m["cta"], cp.GRANATE)
+    cp.pie(img, m["pie_y"], m["pie"], cp.GRANATE)
+    img.convert("RGB").save(os.path.join(AQUI, salida), quality=95)
+
+
+if __name__ == "__main__":
+    collage_blanco(1080, 1350, dict(top=40, logo=140, cursiva=46, titulo=64, detalle=19, gap=14, grilla=(4, 3),
+                                    zona_fin=1150, borde=7, cta=25, cta_y=1165, pie=20, pie_y=1268),
+                   "envios-juntos-post.png")
+    collage_blanco(1080, 1920, dict(top=170, logo=180, cursiva=56, titulo=80, detalle=23, gap=20, grilla=(3, 4),
+                                    zona_fin=1640, borde=9, cta=30, cta_y=1665, pie=24, pie_y=1775),
+                   "envios-juntos-historia.png")
