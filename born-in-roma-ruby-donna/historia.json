@@ -1,0 +1,36 @@
+{
+ "formato": "historia",
+ "etiqueta": "Edición limitada · Para ella",
+ "titulo": "Born in Roma",
+ "subtitulo": "Valentino · Donna Ruby · EDP",
+ "precio": 830000,
+ "imagen": "producto.png",
+ "cta": "¡Pedí el tuyo!",
+ "acordes": [
+  [
+   "afrutado",
+   "#F7603A",
+   100
+  ],
+  [
+   "dulce",
+   "#E8395E",
+   88
+  ],
+  [
+   "floral blanco",
+   "#E2E9F4",
+   76
+  ],
+  [
+   "vainilla",
+   "#F5E7C4",
+   68
+  ],
+  [
+   "ámbar",
+   "#BC4D10",
+   56
+  ]
+ ]
+}
