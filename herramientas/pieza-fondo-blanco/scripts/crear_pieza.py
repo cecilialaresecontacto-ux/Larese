@@ -34,6 +34,7 @@ Spec (JSON). Solo "formato" y "titulo" son obligatorios:
   "notas": [["Salida", ["Mandarina", "Naranja"]], ["Corazón", ["Caramelo"]], ["Fondo", ["Ambroxan"]]],
                                           # opcional: notas en columnas bajo el título
   "acordes": [["rosa", "#F2397E", 100], ["atalcado", "#E3D2C3", 88]],
+  "acordes_abajo": true,                  # opcional: acordes debajo del producto también en post (para cajas o fotos anchas)
                                           # opcional: acordes principales en barras de colores
                                           # (nombre, color, ancho %) al lado del producto
   "gancho": "...",                        # solo portada: frase grande en lugar del título
@@ -573,7 +574,7 @@ def armar(spec):
 
     # --- producto ---
     caja_acordes = None
-    if acordes and formato == "historia":  # historia: producto arriba y acordes debajo
+    if acordes and (formato == "historia" or spec.get("acordes_abajo")):  # historia (o producto ancho): producto arriba y acordes debajo
         alto_ac = min((caja[3] - caja[1]) * 0.42, M["sub"] * (2.05 * len(acordes) + 2.6))
         corte = caja[3] - alto_ac
         caja_acordes = (w * 0.15, corte, w * 0.85, caja[3])

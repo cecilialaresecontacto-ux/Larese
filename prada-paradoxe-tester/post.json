@@ -1,0 +1,44 @@
+{
+ "formato": "post",
+ "etiqueta": "Tester original · Para ella",
+ "titulo": "Paradoxe",
+ "subtitulo": "Prada · Eau de Parfum 90 ml",
+ "precio": 675000,
+ "imagen": "producto.png",
+ "cta": "¡Pedí el tuyo!",
+ "acordes": [
+  [
+   "floral blanco",
+   "#E2E9F4",
+   100
+  ],
+  [
+   "afrutado",
+   "#F7603A",
+   80
+  ],
+  [
+   "vainilla",
+   "#F5E7C4",
+   74
+  ],
+  [
+   "ámbar",
+   "#BC4D10",
+   64
+  ],
+  [
+   "cítrico",
+   "#F3F58A",
+   56
+  ],
+  [
+   "almizclado",
+   "#E6E1F0",
+   48
+  ]
+ ],
+ "descuento": "TESTER",
+ "sello_lado": "izquierda",
+ "acordes_abajo": true
+}
