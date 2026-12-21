@@ -81,3 +81,25 @@ if __name__ == "__main__":
                            cta=27, cta_y=1150, pie=21, pie_y=1268), "portada-envios-post.png")
     pieza(1080, 1920, dict(top=200, logo=220, linea=23, titulo=100, frase=40, gap=20, zona_fin=1640, borde=12, grilla=(2, 3), aspecto=1.55,
                            cta=32, cta_y=1650, pie=25, pie_y=1770), "portada-envios-historia.png")
+
+
+def lamina(ruta, n, salida, W=1080, H=1350):
+    """Una foto sola, grande, para el carrusel que sigue a la portada."""
+    img = Image.new("RGBA", (W, H), cp.FONDO + (255,))  # fondo blanco, como pidió la dueña
+    d = ImageDraw.Draw(img)
+    cx = W / 2
+    logo = cp.logo_mascara("texto", 150)
+    img.alpha_composite(cp.capa_color(logo, cp.GRANATE), (int(cx - logo.width / 2), 50))
+    fl = cp.fuente(19, "Medium")
+    g.espaciado(d, cx, 50 + logo.height + 28, "ENVÍOS DEL MES · DICIEMBRE 2026", fl, cp.GRIS, 7)
+    fw, fh = Image.open(os.path.join(AQUI, ruta)).size
+    esc = min(880 / fw, 960 / fh)  # la foto entera, sin recortar
+    pol = polaroid(ruta, int(fw * esc), int(fh * esc), 18, GIROS[n] * 0.6)
+    img.alpha_composite(pol, (int(cx - pol.width / 2), int(700 - pol.height / 2)))
+    cp.pie(img, 1262, 21, cp.GRANATE)
+    img.convert("RGB").save(os.path.join(AQUI, salida), quality=95)
+
+
+if __name__ == "__main__":
+    for i, ruta in enumerate(FOTOS):
+        lamina(ruta, i, f"envio-{i + 1:02d}.png")
