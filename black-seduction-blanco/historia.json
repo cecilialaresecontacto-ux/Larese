@@ -4,7 +4,7 @@
  "titulo": "Black Seduction",
  "subtitulo": "Antonio Banderas · Eau de Toilette 100 ml",
  "precio": 106000,
- "imagen": "producto.png",
+ "imagen": "foto.jpg",
  "cta": "¡Consultá por WhatsApp!",
  "acordes": [
   [
@@ -37,5 +37,6 @@
    "#E6E1F0",
    44
   ]
- ]
+ ],
+ "foto_entera": true
 }

@@ -27,6 +27,7 @@ Spec (JSON). Solo "formato" y "titulo" son obligatorios:
   "descuento": "-20%",                    # opcional, sello blanco
   "imagen": "producto.png",               # foto del producto (ideal: fondo blanco o PNG recortado)
   "recorte": [x0, y0, x1, y1],            # opcional: parte de la foto a mostrar si va en recuadro
+  "foto_entera": true,                    # opcional: la foto con fondo se muestra entera, sin cortarla
   "elementos": ["flor.png"],              # opcional: imágenes extra para las esquinas desenfocadas
   "color": "#D4848C",                     # opcional: fuerza el color de fondo
   "categoria": "perfume",                 # perfume | joya | maquillaje | cosmetico | electronica
@@ -329,11 +330,18 @@ def acordes_barras(img, caja, acordes, tam):
         y += bh
 
 
-def pegar_producto(img, prod, recortado, caja):
-    """Pone el producto lo más grande posible dentro de caja, con sombra suave."""
+def pegar_producto(img, prod, recortado, caja, entera=False):
+    """Pone el producto lo más grande posible dentro de caja, con sombra suave.
+    entera=True: la foto con fondo se achica sin cortarle nada (no se recorta al recuadro)."""
     x0, y0, x1, y1 = (int(v) for v in caja)
     bw, bh = x1 - x0, y1 - y0
-    if recortado:
+    if not recortado and entera:
+        esc = min(bw * 0.96 / prod.width, bh * 0.98 / prod.height)
+        p = prod.convert("RGB").resize((max(1, int(prod.width * esc)), max(1, int(prod.height * esc))), Image.LANCZOS).convert("RGBA")
+        m = Image.new("L", p.size, 0)
+        ImageDraw.Draw(m).rounded_rectangle((0, 0, p.width, p.height), radius=40, fill=255)
+        p.putalpha(m)
+    elif recortado:
         esc = min(bw / prod.width, bh / prod.height)
         p = prod.resize((max(1, int(prod.width * esc)), max(1, int(prod.height * esc))), Image.LANCZOS)
     else:
@@ -584,7 +592,7 @@ def armar(spec):
         caja_acordes = (corte + w * 0.02, caja[1], caja[2] - w * 0.015, caja[3])
         caja = (caja[0], caja[1], corte, caja[3])
     if prod is not None:
-        pcaja = pegar_producto(img, prod, recortado, caja)
+        pcaja = pegar_producto(img, prod, recortado, caja, spec.get("foto_entera", False))
     else:
         monograma_grande(img, caja)
         ancho_c = caja[2] - caja[0]
