@@ -1,0 +1,55 @@
+{
+ "formato": "post",
+ "slides": [
+  {
+   "linea": "Carolina Herrera · Para él",
+   "titulo": [
+    "212 Heroes"
+   ],
+   "tam_titulo": 1.0,
+   "bajada": "Men · Eau de Toilette · 90 ml",
+   "acordes": [
+    [
+     "afrutado",
+     "#F7603A",
+     100
+    ],
+    [
+     "aromático",
+     "#37A089",
+     86
+    ],
+    [
+     "cálido especiado",
+     "#C8452E",
+     72
+    ],
+    [
+     "cuero",
+     "#7E4A3C",
+     64
+    ],
+    [
+     "almizclado",
+     "#E6E1F0",
+     54
+    ],
+    [
+     "fresco",
+     "#9FE3EC",
+     48
+    ]
+   ],
+   "productos": [
+    {
+     "foto": "producto.png",
+     "nombre": "Forever Young",
+     "precio": 420000,
+     "escala": 1.0
+    }
+   ],
+   "pildoras": [],
+   "cta": "Pedí el tuyo por WhatsApp"
+  }
+ ]
+}

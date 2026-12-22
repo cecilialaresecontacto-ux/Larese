@@ -1,0 +1,41 @@
+{
+ "formato": "post",
+ "etiqueta": "Precio mayorista",
+ "titulo": "212 Heroes",
+ "subtitulo": "Carolina Herrera · Men · EDT 90 ml",
+ "precio": 355000,
+ "imagen": "producto.png",
+ "cta": "¡Consultá por WhatsApp!",
+ "acordes": [
+  [
+   "afrutado",
+   "#F7603A",
+   100
+  ],
+  [
+   "aromático",
+   "#37A089",
+   86
+  ],
+  [
+   "cálido especiado",
+   "#C8452E",
+   72
+  ],
+  [
+   "cuero",
+   "#7E4A3C",
+   64
+  ],
+  [
+   "almizclado",
+   "#E6E1F0",
+   54
+  ],
+  [
+   "fresco",
+   "#9FE3EC",
+   48
+  ]
+ ]
+}
