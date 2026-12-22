@@ -1,0 +1,41 @@
+{
+ "formato": "post",
+ "etiqueta": "Precio mayorista",
+ "titulo": "Black Seduction",
+ "subtitulo": "Antonio Banderas · Eau de Toilette 100 ml",
+ "precio": 106000,
+ "imagen": "producto.png",
+ "cta": "¡Consultá por WhatsApp!",
+ "acordes": [
+  [
+   "cálido especiado",
+   "#C8452E",
+   100
+  ],
+  [
+   "amaderado",
+   "#774414",
+   84
+  ],
+  [
+   "ámbar",
+   "#BC4D10",
+   72
+  ],
+  [
+   "afrutado",
+   "#F7603A",
+   60
+  ],
+  [
+   "cítrico",
+   "#F3F58A",
+   52
+  ],
+  [
+   "almizclado",
+   "#E6E1F0",
+   44
+  ]
+ ]
+}

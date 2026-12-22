@@ -1,0 +1,55 @@
+{
+ "formato": "historia",
+ "slides": [
+  {
+   "linea": "Antonio Banderas · Para él",
+   "titulo": [
+    "Black Seduction"
+   ],
+   "tam_titulo": 0.9,
+   "bajada": "Eau de Toilette · 100 ml",
+   "acordes": [
+    [
+     "cálido especiado",
+     "#C8452E",
+     100
+    ],
+    [
+     "amaderado",
+     "#774414",
+     84
+    ],
+    [
+     "ámbar",
+     "#BC4D10",
+     72
+    ],
+    [
+     "afrutado",
+     "#F7603A",
+     60
+    ],
+    [
+     "cítrico",
+     "#F3F58A",
+     52
+    ],
+    [
+     "almizclado",
+     "#E6E1F0",
+     44
+    ]
+   ],
+   "productos": [
+    {
+     "foto": "producto.png",
+     "nombre": "Black Seduction",
+     "precio": 126000,
+     "escala": 1.16
+    }
+   ],
+   "pildoras": [],
+   "cta": "Pedí el tuyo por WhatsApp"
+  }
+ ]
+}
