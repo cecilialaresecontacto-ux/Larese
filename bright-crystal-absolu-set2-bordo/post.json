@@ -1,0 +1,56 @@
+{
+ "formato": "post",
+ "slides": [
+  {
+   "linea": "Versace · Para ella",
+   "titulo": [
+    "Bright Crystal Absolu"
+   ],
+   "tam_titulo": 0.78,
+   "bajada": "Set de regalo · EDP 90 ml + gel + loción + neceser",
+   "acordes": [
+    [
+     "floral",
+     "#FF6FA0",
+     100
+    ],
+    [
+     "afrutado",
+     "#F7603A",
+     86
+    ],
+    [
+     "almizclado",
+     "#E6E1F0",
+     70
+    ],
+    [
+     "ámbar",
+     "#BC4D10",
+     60
+    ],
+    [
+     "cítrico",
+     "#F3F58A",
+     52
+    ],
+    [
+     "amaderado",
+     "#774414",
+     44
+    ]
+   ],
+   "productos": [
+    {
+     "foto": "producto.png",
+     "nombre": "Set de regalo",
+     "precio": 662200,
+     "escala": 1.0
+    }
+   ],
+   "pildoras": [],
+   "cta": "Pedí el tuyo por WhatsApp",
+   "acordes_abajo": true
+  }
+ ]
+}
