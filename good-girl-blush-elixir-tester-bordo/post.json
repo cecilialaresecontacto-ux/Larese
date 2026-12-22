@@ -1,0 +1,55 @@
+{
+ "formato": "post",
+ "slides": [
+  {
+   "linea": "Tester original · Para ella",
+   "titulo": [
+    "Good Girl Blush"
+   ],
+   "tam_titulo": 0.9,
+   "bajada": "Elixir · Eau de Parfum · 50 ml",
+   "acordes": [
+    [
+     "vainilla",
+     "#F5E7C4",
+     100
+    ],
+    [
+     "dulce",
+     "#E8395E",
+     86
+    ],
+    [
+     "floral",
+     "#FF6FA0",
+     74
+    ],
+    [
+     "cítrico",
+     "#F3F58A",
+     60
+    ],
+    [
+     "atalcado",
+     "#E8D6C6",
+     52
+    ],
+    [
+     "amaderado",
+     "#774414",
+     44
+    ]
+   ],
+   "productos": [
+    {
+     "foto": "producto.png",
+     "nombre": "Tester original",
+     "precio": 594000,
+     "escala": 1.0
+    }
+   ],
+   "pildoras": [],
+   "cta": "Pedí el tuyo por WhatsApp"
+  }
+ ]
+}

@@ -1,0 +1,43 @@
+{
+ "formato": "historia",
+ "etiqueta": "Tester original · Precio mayorista",
+ "titulo": "Good Girl Blush",
+ "subtitulo": "Carolina Herrera · Elixir · EDP 50 ml",
+ "precio": 454600,
+ "descuento": "TESTER",
+ "imagen": "producto.png",
+ "cta": "¡Consultá por WhatsApp!",
+ "acordes": [
+  [
+   "vainilla",
+   "#F5E7C4",
+   100
+  ],
+  [
+   "dulce",
+   "#E8395E",
+   86
+  ],
+  [
+   "floral",
+   "#FF6FA0",
+   74
+  ],
+  [
+   "cítrico",
+   "#F3F58A",
+   60
+  ],
+  [
+   "atalcado",
+   "#E8D6C6",
+   52
+  ],
+  [
+   "amaderado",
+   "#774414",
+   44
+  ]
+ ],
+ "sello_lado": "derecha"
+}
