@@ -51,3 +51,10 @@ python3 herramientas/pieza-granate/crear_granate.py spec.json carpeta_salida/
 ```
 
 Ejemplo completo: `carrusel-momentos/carrusel.json` (perfumes para cada momento, con precios de la tienda).
+
+## Dos precios: blanco y bordo
+
+Cuando la dueña pasa dos precios para un producto, se hacen dos piezas (post e historia cada una):
+
+- **Fondo bordo = siempre el mejor costo** (el precio más bajo, mayorista): `herramientas/pieza-granate/crear_granate.py`, con "Precio mayorista · Para él/ella" y el botón "Consultá por WhatsApp".
+- **Fondo blanco = el precio más alto** (unitario): `crear_pieza.py`, con "Perfume · Para él/ella" y el botón "¡Pedí el tuyo!".
