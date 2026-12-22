@@ -1,0 +1,41 @@
+{
+ "formato": "historia",
+ "etiqueta": "Precio mayorista",
+ "titulo": "212 Heroes",
+ "subtitulo": "Carolina Herrera · For Her · EDP 80 ml",
+ "precio": 398000,
+ "imagen": "producto.png",
+ "cta": "¡Consultá por WhatsApp!",
+ "acordes": [
+  [
+   "afrutado",
+   "#F7603A",
+   100
+  ],
+  [
+   "floral blanco",
+   "#E2E9F4",
+   84
+  ],
+  [
+   "cítrico",
+   "#F3F58A",
+   70
+  ],
+  [
+   "amaderado",
+   "#774414",
+   62
+  ],
+  [
+   "almizclado",
+   "#E6E1F0",
+   52
+  ],
+  [
+   "dulce",
+   "#E8395E",
+   46
+  ]
+ ]
+}

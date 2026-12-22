@@ -54,4 +54,9 @@ Ejemplo completo: `carrusel-momentos/carrusel.json` (perfumes para cada momento,
 
 ## Dos precios: blanco y bordo
 
-Cuando la dueña pasa dos precios para un producto, se hacen dos piezas (post e historia cada una), una con fondo blanco (`crear_pieza.py`) y otra con fondo bordo (`herramientas/pieza-granate/crear_granate.py`). Ella dice qué precio va en el bordo; si no lo dice, preguntale antes de armarlas. La pieza con el precio más bajo lleva "Precio mayorista" y "Consultá por WhatsApp"; la del precio más alto, "Perfume · Para él/ella" y "Pedí el tuyo".
+Cuando la dueña pasa dos precios para un producto, se hacen dos piezas (post e historia cada una):
+
+- **Fondo bordo = el precio más alto** (unitario, "el mejor costo" para la tienda): `herramientas/pieza-granate/crear_granate.py`, con "Marca · Para él/ella" y el botón "Pedí el tuyo por WhatsApp".
+- **Fondo blanco = el precio más bajo** (mayorista): `crear_pieza.py`, con "Precio mayorista" y el botón "¡Consultá por WhatsApp!".
+
+Si ella indica otra cosa para un producto, se hace como dice.

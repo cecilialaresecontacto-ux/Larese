@@ -1,0 +1,55 @@
+{
+ "formato": "historia",
+ "slides": [
+  {
+   "linea": "Carolina Herrera · Para ella",
+   "titulo": [
+    "212 Heroes"
+   ],
+   "tam_titulo": 1.0,
+   "bajada": "For Her · Eau de Parfum · 80 ml",
+   "acordes": [
+    [
+     "afrutado",
+     "#F7603A",
+     100
+    ],
+    [
+     "floral blanco",
+     "#E2E9F4",
+     84
+    ],
+    [
+     "cítrico",
+     "#F3F58A",
+     70
+    ],
+    [
+     "amaderado",
+     "#774414",
+     62
+    ],
+    [
+     "almizclado",
+     "#E6E1F0",
+     52
+    ],
+    [
+     "dulce",
+     "#E8395E",
+     46
+    ]
+   ],
+   "productos": [
+    {
+     "foto": "producto.png",
+     "nombre": "Forever Young",
+     "precio": 445000,
+     "escala": 1.16
+    }
+   ],
+   "pildoras": [],
+   "cta": "Pedí el tuyo por WhatsApp"
+  }
+ ]
+}
