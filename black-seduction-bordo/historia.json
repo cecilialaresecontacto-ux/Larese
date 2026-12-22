@@ -2,7 +2,7 @@
  "formato": "historia",
  "slides": [
   {
-   "linea": "Antonio Banderas · Para él",
+   "linea": "Tester original · Para él",
    "titulo": [
     "Black Seduction"
    ],
@@ -43,7 +43,7 @@
    "productos": [
     {
      "foto": "foto.jpg",
-     "nombre": "Black Seduction",
+     "nombre": "Tester original",
      "precio": 126000,
      "escala": 1.16
     }

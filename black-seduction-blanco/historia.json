@@ -1,6 +1,6 @@
 {
  "formato": "historia",
- "etiqueta": "Precio mayorista",
+ "etiqueta": "Tester original · Precio mayorista",
  "titulo": "Black Seduction",
  "subtitulo": "Antonio Banderas · Eau de Toilette 100 ml",
  "precio": 106000,
@@ -38,5 +38,7 @@
    44
   ]
  ],
- "foto_entera": true
+ "foto_entera": true,
+ "descuento": "TESTER",
+ "sello_lado": "derecha"
 }
