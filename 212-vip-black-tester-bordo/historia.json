@@ -1,0 +1,55 @@
+{
+ "formato": "historia",
+ "slides": [
+  {
+   "linea": "Tester original · Para él",
+   "titulo": [
+    "212 VIP Black"
+   ],
+   "tam_titulo": 0.92,
+   "bajada": "Eau de Parfum · 100 ml",
+   "acordes": [
+    [
+     "aromático",
+     "#37A089",
+     100
+    ],
+    [
+     "vainilla",
+     "#F5E7C4",
+     84
+    ],
+    [
+     "almizclado",
+     "#E6E1F0",
+     70
+    ],
+    [
+     "cálido especiado",
+     "#C8452E",
+     62
+    ],
+    [
+     "fresco",
+     "#9FE3EC",
+     50
+    ],
+    [
+     "amaderado",
+     "#774414",
+     44
+    ]
+   ],
+   "productos": [
+    {
+     "foto": "producto.png",
+     "nombre": "Tester original",
+     "precio": 435000,
+     "escala": 1.16
+    }
+   ],
+   "pildoras": [],
+   "cta": "Pedí el tuyo por WhatsApp"
+  }
+ ]
+}
