@@ -222,3 +222,106 @@ def envio_22dic():
                                     pos=[(540, 0.5, 0.7, -2), (800, 0.75, 0.52, 5), (285, 0.26, 0.52, -5)],
                                     cta=30, cta_y=1680, pie=24, pie_y=1790, **txt),
                    "envios-22dic-historia.png", tres)
+
+
+def mosaico_blanco(W, H, m, salida, fotos):
+    """Una foto grande a la izquierda y dos apiladas a la derecha, sin superponerse ni recortarlas."""
+    img = Image.new("RGBA", (W, H), cp.FONDO + (255,))
+    d = ImageDraw.Draw(img)
+    cx = W / 2
+    logo = cp.logo_mascara("texto", m["logo"])
+    y = m["top"]
+    img.alpha_composite(cp.capa_color(logo, cp.GRANATE), (int(cx - logo.width / 2), int(y)))
+    y += logo.height + m["cursiva"] * 0.35
+    fc = cp.fuente(m["cursiva"], "Cursiva")
+    cp.txt(d, cx, y, "Gracias por confiar en nosotros", fc, cp.COLOR_DEFECTO)
+    y += cp.alto_linea(fc, 1.12)
+    ft = cp.fuente(m["titulo"], "Bold")
+    cp.txt(d, cx, y, m["titulo_txt"], ft, cp.TEXTO)
+    y += cp.alto_linea(ft, 1.0)
+    fd = cp.fuente(m["detalle"], "Medium")
+    cp.txt(d, cx, y, m["detalle_txt"], fd, cp.COLOR_DEFECTO, esp=m["detalle"] * 0.12)
+    y += cp.alto_linea(fd) + m["gap"]
+    zona = m["zona_fin"] - y
+    b, sep = m["borde"], m["sep"]
+    ims = [Image.open(os.path.join(AQUI, r)) for r in fotos]
+    # alto de cada foto (con marco) para que todo entre en la zona
+    hg = zona - 2 * b
+    hc = (zona - sep) / 2 - 2 * b
+    wg = hg * ims[0].width / ims[0].height
+    wc = max(hc * ims[1].width / ims[1].height, hc * ims[2].width / ims[2].height)
+    total = wg + wc + 4 * b + sep
+    if total > W - 2 * m["margen"]:  # achica todo en proporción si no entra a lo ancho
+        k = (W - 2 * m["margen"] - 4 * b - sep) / (wg + wc)
+        hg, hc, wg, wc = hg * k, hc * k, wg * k, wc * k
+        total = wg + wc + 4 * b + sep
+    x0 = (W - total) / 2
+    alto_der = 2 * (hc + 2 * b) + sep
+    alto_izq = hg + 2 * b
+    y_izq = y + (zona - alto_izq) / 2
+    y_der = y + (zona - alto_der) / 2
+    cajas = [(x0, y_izq, wg, hg),
+             (x0 + wg + 2 * b + sep, y_der, wc, hc),
+             (x0 + wg + 2 * b + sep, y_der + hc + 2 * b + sep, wc, hc)]
+    for ruta, im, (bx, by, bw, bh) in zip(fotos, ims, cajas):
+        ah = int(bh)
+        aw = int(ah * im.width / im.height)
+        p = polaroid(ruta, aw, ah, b, 0)
+        # polaroid agrega 30 px de sombra alrededor
+        img.alpha_composite(p, (int(bx + (bw - aw) / 2 - 30), int(by - 30)))
+    cp.boton(img, cx, m["cta_y"], "¡Pedí el tuyo por WhatsApp!", m["cta"], cp.GRANATE)
+    cp.pie(img, m["pie_y"], m["pie"], cp.GRANATE)
+    img.convert("RGB").save(os.path.join(AQUI, salida), quality=95)
+
+
+def envio_22dic_mosaico():
+    tres = ["foto-22dic-1.jpg", "foto-22dic-3.jpg", "foto-22dic-2.jpg"]
+    txt = dict(titulo_txt="ENVÍOS DE HOY", detalle_txt="22 DE DICIEMBRE · ASÍ SALEN TUS PEDIDOS")
+    mosaico_blanco(1080, 1350, dict(top=34, logo=120, cursiva=40, titulo=62, detalle=18, gap=6, zona_fin=1172, borde=10,
+                                    sep=22, margen=30, cta=25, cta_y=1192, pie=20, pie_y=1282, **txt),
+                   "envios-22dic-post.png", tres)
+    dos_y_una_blanco(1080, 1920, dict(top=120, logo=160, cursiva=52, titulo=82, detalle=22, gap=16, zona_fin=1660, borde=12,
+                                      sep=24, margen=40, cta=30, cta_y=1685, pie=24, pie_y=1792, **txt),
+                     "envios-22dic-historia.png", ["foto-22dic-1.jpg", "foto-22dic-3.jpg", "foto-22dic-2h.jpg"])
+
+
+def dos_y_una_blanco(W, H, m, salida, fotos):
+    """Dos fotos verticales arriba y una horizontal abajo, sin superponerse ni recortarlas (para historia)."""
+    img = Image.new("RGBA", (W, H), cp.FONDO + (255,))
+    d = ImageDraw.Draw(img)
+    cx = W / 2
+    logo = cp.logo_mascara("texto", m["logo"])
+    y = m["top"]
+    img.alpha_composite(cp.capa_color(logo, cp.GRANATE), (int(cx - logo.width / 2), int(y)))
+    y += logo.height + m["cursiva"] * 0.35
+    fc = cp.fuente(m["cursiva"], "Cursiva")
+    cp.txt(d, cx, y, "Gracias por confiar en nosotros", fc, cp.COLOR_DEFECTO)
+    y += cp.alto_linea(fc, 1.12)
+    ft = cp.fuente(m["titulo"], "Bold")
+    cp.txt(d, cx, y, m["titulo_txt"], ft, cp.TEXTO)
+    y += cp.alto_linea(ft, 1.0)
+    fd = cp.fuente(m["detalle"], "Medium")
+    cp.txt(d, cx, y, m["detalle_txt"], fd, cp.COLOR_DEFECTO, esp=m["detalle"] * 0.12)
+    y += cp.alto_linea(fd) + m["gap"]
+    zona = m["zona_fin"] - y
+    b, sep, mg = m["borde"], m["sep"], m["margen"]
+    ims = [Image.open(os.path.join(AQUI, r)) for r in fotos]
+    ancho = W - 2 * mg
+    r1, r2, r3 = (i.width / i.height for i in ims)
+    # fila de arriba: dos fotos del mismo alto que llenan el ancho; abajo, una que llena el ancho
+    ha = (ancho - sep - 4 * b) / (r1 + r2)
+    hb = (ancho - 2 * b) / r3
+    k = min(1, (zona - sep - 4 * b) / (ha + hb))
+    ha, hb = ha * k, hb * k
+    alto_tot = ha + hb + 4 * b + sep
+    yy = y + (zona - alto_tot) / 2
+    wa1, wa2, wb = ha * r1, ha * r2, hb * r3
+    xa = (W - (wa1 + wa2 + 4 * b + sep)) / 2
+    for ruta, aw, ah, px, py in [(fotos[0], wa1, ha, xa, yy),
+                                 (fotos[1], wa2, ha, xa + wa1 + 2 * b + sep, yy),
+                                 (fotos[2], wb, hb, (W - wb - 2 * b) / 2, yy + ha + 2 * b + sep)]:
+        p = polaroid(ruta, int(aw), int(ah), b, 0)
+        img.alpha_composite(p, (int(px - 30), int(py - 30)))
+    cp.boton(img, cx, m["cta_y"], "¡Pedí el tuyo por WhatsApp!", m["cta"], cp.GRANATE)
+    cp.pie(img, m["pie_y"], m["pie"], cp.GRANATE)
+    img.convert("RGB").save(os.path.join(AQUI, salida), quality=95)
