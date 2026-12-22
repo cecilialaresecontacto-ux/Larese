@@ -1,0 +1,55 @@
+{
+ "formato": "post",
+ "slides": [
+  {
+   "linea": "Tester original · Para ella",
+   "titulo": [
+    "Good Girl Jasmine"
+   ],
+   "tam_titulo": 0.86,
+   "bajada": "Absolute · Eau de Parfum · 80 ml",
+   "acordes": [
+    [
+     "goloso",
+     "#C98A4B",
+     100
+    ],
+    [
+     "floral blanco",
+     "#E2E9F4",
+     88
+    ],
+    [
+     "dulce",
+     "#E8395E",
+     76
+    ],
+    [
+     "ámbar",
+     "#BC4D10",
+     64
+    ],
+    [
+     "afrutado",
+     "#F7603A",
+     54
+    ],
+    [
+     "cítrico",
+     "#F3F58A",
+     44
+    ]
+   ],
+   "productos": [
+    {
+     "foto": "producto.png",
+     "nombre": "Tester original",
+     "precio": 604000,
+     "escala": 1.0
+    }
+   ],
+   "pildoras": [],
+   "cta": "Pedí el tuyo por WhatsApp"
+  }
+ ]
+}
