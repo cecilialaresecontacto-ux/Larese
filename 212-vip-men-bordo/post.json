@@ -1,0 +1,55 @@
+{
+ "formato": "post",
+ "slides": [
+  {
+   "linea": "Carolina Herrera · Para él",
+   "titulo": [
+    "212 VIP Men"
+   ],
+   "tam_titulo": 1.0,
+   "bajada": "Eau de Toilette · 100 ml",
+   "acordes": [
+    [
+     "cítrico",
+     "#F3F58A",
+     100
+    ],
+    [
+     "aromático",
+     "#37A089",
+     86
+    ],
+    [
+     "cálido especiado",
+     "#C8452E",
+     74
+    ],
+    [
+     "amaderado",
+     "#774414",
+     66
+    ],
+    [
+     "ámbar",
+     "#BC4D10",
+     58
+    ],
+    [
+     "afrutado",
+     "#F7603A",
+     48
+    ]
+   ],
+   "productos": [
+    {
+     "foto": "producto.png",
+     "nombre": "212 VIP Men",
+     "precio": 450000,
+     "escala": 1.0
+    }
+   ],
+   "pildoras": [],
+   "cta": "Pedí el tuyo por WhatsApp"
+  }
+ ]
+}

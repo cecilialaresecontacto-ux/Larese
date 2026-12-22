@@ -1,0 +1,41 @@
+{
+ "formato": "post",
+ "etiqueta": "Precio mayorista",
+ "titulo": "212 VIP Men",
+ "subtitulo": "Carolina Herrera · Eau de Toilette 100 ml",
+ "precio": 342000,
+ "imagen": "producto.png",
+ "cta": "¡Consultá por WhatsApp!",
+ "acordes": [
+  [
+   "cítrico",
+   "#F3F58A",
+   100
+  ],
+  [
+   "aromático",
+   "#37A089",
+   86
+  ],
+  [
+   "cálido especiado",
+   "#C8452E",
+   74
+  ],
+  [
+   "amaderado",
+   "#774414",
+   66
+  ],
+  [
+   "ámbar",
+   "#BC4D10",
+   58
+  ],
+  [
+   "afrutado",
+   "#F7603A",
+   48
+  ]
+ ]
+}
