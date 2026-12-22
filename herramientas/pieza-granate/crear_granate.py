@@ -301,7 +301,7 @@ def slide(s, formato, base):
             abajo_txt = m["nombre"] * 1.2
         abajo_txt += alto_total
     con_acordes = bool(s.get("acordes")) and len(prods) == 1
-    acordes_abajo = con_acordes and formato == "historia"
+    acordes_abajo = con_acordes and (formato == "historia" or bool(s.get("acordes_abajo")))
     tam_ac = m["nombre"] * 1.15
     alto_ac = (cp.alto_linea(cp.fuente(tam_ac * 0.72, "SemiBold"), 1.9) + tam_ac * 1.45 * len(s.get("acordes") or [])
                + m["nombre"] * 1.2) if acordes_abajo else 0
