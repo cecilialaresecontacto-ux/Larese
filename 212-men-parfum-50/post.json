@@ -1,0 +1,41 @@
+{
+ "formato": "post",
+ "etiqueta": "Perfume · Para él",
+ "titulo": "212 Men",
+ "subtitulo": "Carolina Herrera · Parfum 50 ml",
+ "precio": 500000,
+ "imagen": "producto.png",
+ "cta": "¡Pedí el tuyo!",
+ "acordes": [
+  [
+   "cálido especiado",
+   "#C8452E",
+   100
+  ],
+  [
+   "amaderado",
+   "#774414",
+   86
+  ],
+  [
+   "ámbar",
+   "#BC4D10",
+   76
+  ],
+  [
+   "aromático",
+   "#37A089",
+   64
+  ],
+  [
+   "cuero",
+   "#7E4A3C",
+   56
+  ],
+  [
+   "vainilla",
+   "#F5E7C4",
+   48
+  ]
+ ]
+}
