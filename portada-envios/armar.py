@@ -176,3 +176,49 @@ if __name__ == "__main__":
                                     detalle_txt="21 DE DICIEMBRE · ASÍ SALEN TUS PEDIDOS",
                                     zona_fin=1640, borde=14, cta=30, cta_y=1665, pie=24, pie_y=1775),
                    "envio-de-hoy-historia.png", DOS)
+
+
+def abanico_blanco(W, H, m, salida, fotos):
+    """Tres fotos grandes superpuestas (la primera adelante), sin recortarlas, con fondo blanco.
+    m["pos"]: por foto (x centro, y centro como fracción de la zona, alto como fracción de la zona, giro)."""
+    img = Image.new("RGBA", (W, H), cp.FONDO + (255,))
+    d = ImageDraw.Draw(img)
+    cx = W / 2
+    logo = cp.logo_mascara("texto", m["logo"])
+    y = m["top"]
+    img.alpha_composite(cp.capa_color(logo, cp.GRANATE), (int(cx - logo.width / 2), int(y)))
+    y += logo.height + m["cursiva"] * 0.35
+    fc = cp.fuente(m["cursiva"], "Cursiva")
+    cp.txt(d, cx, y, "Gracias por confiar en nosotros", fc, cp.COLOR_DEFECTO)
+    y += cp.alto_linea(fc, 1.12)
+    ft = cp.fuente(m["titulo"], "Bold")
+    cp.txt(d, cx, y, m["titulo_txt"], ft, cp.TEXTO)
+    y += cp.alto_linea(ft, 1.0)
+    fd = cp.fuente(m["detalle"], "Medium")
+    cp.txt(d, cx, y, m["detalle_txt"], fd, cp.COLOR_DEFECTO, esp=m["detalle"] * 0.12)
+    y += cp.alto_linea(fd) + m["gap"]
+    alto = m["zona_fin"] - y
+    for i in reversed(range(len(fotos))):  # la primera queda adelante
+        ruta = fotos[i]
+        px, fy, fh, giro = m["pos"][i]
+        im = Image.open(os.path.join(AQUI, ruta))
+        ah = int(alto * fh) - 2 * m["borde"]
+        aw = int(ah * im.width / im.height)
+        p = polaroid(ruta, aw, ah, m["borde"], giro)
+        img.alpha_composite(p, (int(px - p.width / 2), int(y + alto * fy - p.height / 2)))
+    cp.boton(img, cx, m["cta_y"], "¡Pedí el tuyo por WhatsApp!", m["cta"], cp.GRANATE)
+    cp.pie(img, m["pie_y"], m["pie"], cp.GRANATE)
+    img.convert("RGB").save(os.path.join(AQUI, salida), quality=95)
+
+
+def envio_22dic():
+    tres = ["foto-22dic-1.jpg", "foto-22dic-3.jpg", "foto-22dic-2.jpg"]
+    txt = dict(titulo_txt="ENVÍOS DE HOY", detalle_txt="22 DE DICIEMBRE · ASÍ SALEN TUS PEDIDOS")
+    abanico_blanco(1080, 1350, dict(top=34, logo=120, cursiva=40, titulo=62, detalle=18, gap=4, zona_fin=1180, borde=12,
+                                    pos=[(540, 0.5, 0.97, 0), (830, 0.53, 0.7, -4), (250, 0.53, 0.7, 4)],
+                                    cta=25, cta_y=1192, pie=20, pie_y=1282, **txt),
+                   "envios-22dic-post.png", tres)
+    abanico_blanco(1080, 1920, dict(top=140, logo=170, cursiva=54, titulo=84, detalle=23, gap=10, zona_fin=1660, borde=14,
+                                    pos=[(540, 0.5, 0.7, -2), (800, 0.75, 0.52, 5), (285, 0.26, 0.52, -5)],
+                                    cta=30, cta_y=1680, pie=24, pie_y=1790, **txt),
+                   "envios-22dic-historia.png", tres)
