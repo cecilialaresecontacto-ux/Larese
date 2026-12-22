@@ -1,0 +1,31 @@
+{
+  "titulo": "Goddess Amber Vanilla",
+  "marca": "Burberry",
+  "tipo": "Eau de Parfum Intense 100 ml",
+  "para": "Para ella",
+  "imagen": "../fotos/burberry-goddess-amber-vanilla.png",
+  "precio": 927100,
+  "notas": [
+    [
+      "Salida",
+      [
+        "Lavanda",
+        "Jarabe de arce"
+      ]
+    ],
+    [
+      "Corazón",
+      [
+        "Vainilla"
+      ]
+    ],
+    [
+      "Fondo",
+      [
+        "Ámbar"
+      ]
+    ]
+  ],
+  "color": "#5A1020",
+  "shopify_id": 15764190494933
+}

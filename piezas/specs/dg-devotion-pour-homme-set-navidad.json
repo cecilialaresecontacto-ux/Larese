@@ -1,0 +1,32 @@
+{
+  "titulo": "Devotion Pour Homme",
+  "marca": "Dolce & Gabbana",
+  "tipo": "Set 100 ml + 10 ml de viaje",
+  "para": "Para él",
+  "linea": "Set de regalo · Especial Navidad",
+  "etiqueta": "Especial Navidad",
+  "imagen": "../fotos/dg-devotion-pour-homme-set-navidad.png",
+  "precio": null,
+  "notas": [
+    [
+      "Salida",
+      [
+        "Limón"
+      ]
+    ],
+    [
+      "Corazón",
+      [
+        "Café"
+      ]
+    ],
+    [
+      "Fondo",
+      [
+        "Pachulí"
+      ]
+    ]
+  ],
+  "color": "#5A1020",
+  "shopify_id": 15710184931541
+}

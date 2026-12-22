@@ -1,0 +1,32 @@
+{
+  "titulo": "Born in Dubai",
+  "marca": "Rasasi Hawas",
+  "tipo": "Eau de Parfum 100 ml",
+  "para": "Unisex",
+  "imagen": "../fotos/rasasi-hawas-born-in-dubai.jpg",
+  "precio": 381000,
+  "notas": [
+    [
+      "Salida",
+      [
+        "Caléndula africana",
+        "Bergamota",
+        "Buchu"
+      ]
+    ],
+    [
+      "Corazón",
+      [
+        "Vetiver",
+        "Cedro"
+      ]
+    ],
+    [
+      "Fondo",
+      [
+        "Violeta",
+        "Ciclamen"
+      ]
+    ]
+  ]
+}

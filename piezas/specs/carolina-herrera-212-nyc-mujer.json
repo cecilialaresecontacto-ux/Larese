@@ -1,0 +1,15 @@
+{
+  "titulo": "212 NYC",
+  "marca": "Carolina Herrera",
+  "tipo": "Eau de Toilette 100 ml",
+  "para": "Para ella",
+  "imagen": "../fotos/carolina-herrera-212-nyc-mujer.png",
+  "precio": 445000,
+  "notas": [
+    ["Salida", ["Bergamota", "Mandarina", "Azahar"]],
+    ["Corazón", ["Gardenia", "Camelia", "Lirio"]],
+    ["Fondo", ["Sándalo", "Almizcle"]]
+  ],
+  "color": "#5A1020",
+  "shopify_id": 15713647657173
+}

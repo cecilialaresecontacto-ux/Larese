@@ -1,0 +1,15 @@
+{
+  "marca": "Anua",
+  "titulo": "PDRN 100+",
+  "subtitulo": "Sérum facial · 30 ml",
+  "frase": "PDRN + ácido hialurónico",
+  "imagen": "../fotos/anua-pdrn-hyaluronic-capsule-100-serum.png",
+  "beneficios": [
+    ["gota", "**Hidratación** profunda"],
+    ["brillo", "Piel más rellenita, con **efecto glow**"],
+    ["ondas", "Ayuda a **reparar** la barrera de la piel"],
+    ["masaje", "Skincare **coreano** para todo tipo de piel"]
+  ],
+  "precio": 120900,
+  "cta": "¡Pedí el tuyo!"
+}

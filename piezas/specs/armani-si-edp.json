@@ -1,0 +1,13 @@
+{
+  "titulo": "Sì",
+  "marca": "Giorgio Armani",
+  "tipo": "Eau de Parfum 100 ml",
+  "para": "Para ella",
+  "imagen": "../fotos/armani-si-edp.jpg",
+  "precio": 690000,
+  "notas": [
+    ["Salida", ["Cassis"]],
+    ["Corazón", ["Rosa de mayo", "Fresia"]],
+    ["Fondo", ["Vainilla", "Pachulí", "Ambroxan"]]
+  ]
+}

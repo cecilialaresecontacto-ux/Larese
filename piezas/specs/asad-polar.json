@@ -1,0 +1,13 @@
+{
+  "titulo": "Asad Polar",
+  "marca": "Lattafa",
+  "tipo": "Eau de Parfum 100 ml",
+  "para": "Para él",
+  "imagen": "../fotos/asad-polar.png",
+  "precio": 280000,
+  "notas": [
+    ["Salida", ["Grosella negra", "Mandarina", "Artemisa", "Hoja de violeta"]],
+    ["Corazón", ["Lavanda blanca", "Cashmeran", "Ananá helado"]],
+    ["Fondo", ["Bálsamo de abeto", "Ámbar seco", "Cedro"]]
+  ]
+}

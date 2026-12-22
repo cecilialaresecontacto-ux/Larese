@@ -1,0 +1,15 @@
+{
+  "titulo": "Odyssey Homme",
+  "marca": "Armaf",
+  "tipo": "Perfume Body Spray 200 ml",
+  "para": "Para él",
+  "linea": "Body Spray · Para él",
+  "imagen": "../fotos/armaf-odyssey-homme-body-spray.jpg",
+  "precio": 58000,
+  "notas": [
+    ["Salida", ["Mandarina", "Neroli", "Cardamomo"]],
+    ["Corazón", ["Azahar", "Rosa"]],
+    ["Fondo", ["Vainilla", "Sándalo", "Ámbar"]]
+  ],
+  "color": "#4A4A50"
+}

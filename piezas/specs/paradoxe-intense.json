@@ -1,0 +1,33 @@
+{
+  "titulo": "Paradoxe Intense",
+  "marca": "Prada",
+  "detalle": "EDP · Floral ambarado",
+  "imagen": "../fotos/paradoxe-intense.jpg",
+  "precio": 768000,
+  "notas": [
+    [
+      "Salida",
+      [
+        "Neroli"
+      ]
+    ],
+    [
+      "Corazón",
+      [
+        "Jazmín",
+        "Ámbar"
+      ]
+    ],
+    [
+      "Fondo",
+      [
+        "Musgo",
+        "Vainilla bourbon",
+        "Almizcle blanco"
+      ]
+    ]
+  ],
+  "blanquear_fondo": true,
+  "tipo": "Eau de Parfum",
+  "para": "Para ella"
+}

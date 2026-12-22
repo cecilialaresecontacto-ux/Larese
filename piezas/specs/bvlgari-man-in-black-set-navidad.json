@@ -1,0 +1,37 @@
+{
+  "titulo": "Man in Black",
+  "marca": "Bvlgari",
+  "tipo": "Set EDP 100 ml + 15 ml",
+  "para": "Para él",
+  "linea": "Set de regalo · Especial Navidad",
+  "etiqueta": "Especial Navidad",
+  "imagen": "../fotos/bvlgari-man-in-black-set-navidad.png",
+  "precio": null,
+  "notas": [
+    [
+      "Salida",
+      [
+        "Especias",
+        "Ron"
+      ]
+    ],
+    [
+      "Corazón",
+      [
+        "Tuberosa",
+        "Iris",
+        "Cuero"
+      ]
+    ],
+    [
+      "Fondo",
+      [
+        "Benjuí",
+        "Haba tonka",
+        "Guayaco"
+      ]
+    ]
+  ],
+  "color": "#5A1020",
+  "shopify_id": 15710185029845
+}

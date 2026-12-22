@@ -1,0 +1,14 @@
+{
+  "titulo": "Hawas La Mer",
+  "marca": "Rasasi",
+  "tipo": "Eau de Parfum 100 ml",
+  "para": "Para él",
+  "imagen": "../fotos/rasasi-hawas-la-mer.jpg",
+  "precio": 291800,
+  "notas": [
+    ["Salida", ["Menta", "Mandarina", "Bergamota"]],
+    ["Corazón", ["Grosella negra", "Zanahoria", "Jazmín"]],
+    ["Fondo", ["Higo", "Ámbar", "Maderas"]]
+  ],
+  "color": "#2F8C84"
+}

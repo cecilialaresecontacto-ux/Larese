@@ -1,0 +1,13 @@
+{
+  "titulo": "Born in Roma Yellow Dream",
+  "marca": "Valentino",
+  "tipo": "Uomo · Eau de Toilette 100 ml",
+  "para": "Para él",
+  "imagen": "../fotos/born-in-roma-yellow-dream.jpg",
+  "precio": 680000,
+  "notas": [
+    ["Salida", ["Mandarina", "Lima", "Ananá"]],
+    ["Corazón", ["Lavandín", "Geranio", "Pan de jengibre"]],
+    ["Fondo", ["Cedro de Virginia", "Vainilla"]]
+  ]
+}

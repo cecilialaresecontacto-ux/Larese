@@ -1,0 +1,14 @@
+{
+  "titulo": "Jasmine Wisp",
+  "marca": "Rasasi La Yuqawam",
+  "tipo": "Eau de Parfum 75 ml",
+  "para": "Para ella",
+  "imagen": "../fotos/rasasi-la-yuqawam-jasmine-wisp.png",
+  "precio": 220000,
+  "notas": [
+    ["Salida", ["Mandarina", "Pomelo", "Limón"]],
+    ["Corazón", ["Maracuyá", "Flores blancas", "Pera", "Durazno", "Coco"]],
+    ["Fondo", ["Vainilla", "Haba tonka", "Ámbar"]]
+  ],
+  "color": "#5E2E4A"
+}

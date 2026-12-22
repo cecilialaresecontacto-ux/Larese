@@ -1,0 +1,15 @@
+{
+  "marca": "Avatar",
+  "titulo": "Skin Therapy",
+  "subtitulo": "Body Cream 200 ml",
+  "frase": "Hidratación para todo el cuerpo",
+  "imagen": "../fotos/avatar-skin-therapy-body-cream.png",
+  "beneficios": [
+    ["gota", "**Hidrata** la piel de todo el cuerpo"],
+    ["brillo", "Piel más **suave** y luminosa"],
+    ["masaje", "Ideal para aplicar con **masajes** después de la ducha"],
+    ["gota", "Pote de **200 ml** con tapa dorada"]
+  ],
+  "precio": 298000,
+  "cta": "¡Pedí el tuyo!"
+}

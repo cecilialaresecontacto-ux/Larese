@@ -1,0 +1,7 @@
+{
+  "linea": "Si te gusta el importado, probá su dupe",
+  "importado": {"nombre": "Scandal Pour Homme", "marca": "Jean Paul Gaultier", "imagen": "../fotos/scandal-pour-homme.png"},
+  "dupe": {"nombre": "So Candid Pour Homme", "marca": "Maison Alhambra", "imagen": "../fotos/so-candid-pour-homme.jpg"},
+  "precio": 122400,
+  "cta": "¡Pedí el tuyo!"
+}

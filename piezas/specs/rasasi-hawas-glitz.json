@@ -1,0 +1,13 @@
+{
+  "titulo": "Hawas Glitz",
+  "marca": "Rasasi",
+  "tipo": "Eau de Parfum 100 ml",
+  "para": "Para ella",
+  "imagen": "../fotos/rasasi-hawas-glitz.jpg",
+  "precio": 244600,
+  "notas": [
+    ["Salida", ["Bergamota", "Pera", "Manzana"]],
+    ["Corazón", ["Peonía", "Jazmín", "Rosa", "Orquídea"]],
+    ["Fondo", ["Sándalo", "Almizcle", "Ámbar", "Vainilla"]]
+  ]
+}

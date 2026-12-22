@@ -1,0 +1,14 @@
+{
+  "titulo": "Hawas Kobra",
+  "marca": "Rasasi",
+  "tipo": "Eau de Parfum 100 ml",
+  "para": "Para él",
+  "imagen": "../fotos/rasasi-hawas-kobra.jpg",
+  "precio": 205000,
+  "notas": [
+    ["Salida", ["Jengibre", "Bergamota", "Mandarina"]],
+    ["Corazón", ["Té verde", "Neroli", "Canela"]],
+    ["Fondo", ["Almizcle", "Maderas", "Ámbar"]]
+  ],
+  "color": "#5E4B5C"
+}

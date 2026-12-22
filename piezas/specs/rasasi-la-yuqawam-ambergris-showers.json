@@ -1,0 +1,14 @@
+{
+  "titulo": "Ambergris Showers",
+  "marca": "Rasasi La Yuqawam",
+  "tipo": "Eau de Parfum 75 ml",
+  "para": "Para él",
+  "imagen": "../fotos/rasasi-la-yuqawam-ambergris-showers.jpg",
+  "precio": 219000,
+  "notas": [
+    ["Salida", ["Hoja de violeta", "Mandarina", "Gálbano"]],
+    ["Corazón", ["Mate", "Salvia"]],
+    ["Fondo", ["Cuero", "Iris", "Vetiver", "Estoraque"]]
+  ],
+  "color": "#4A4A4E"
+}

@@ -1,0 +1,13 @@
+{
+  "titulo": "Valentino Uomo",
+  "marca": "Valentino",
+  "tipo": "Eau de Toilette 100 ml",
+  "para": "Para él",
+  "imagen": "../fotos/valentino-uomo-edt.jpg",
+  "precio": 530000,
+  "notas": [
+    ["Salida", ["Bergamota", "Mirto"]],
+    ["Corazón", ["Avellana", "Chocolate", "Café tostado"]],
+    ["Fondo", ["Cuero", "Cedro"]]
+  ]
+}
