@@ -1,0 +1,43 @@
+{
+ "formato": "historia",
+ "etiqueta": "Tester original · Precio mayorista",
+ "titulo": "212 VIP Rosé",
+ "subtitulo": "Carolina Herrera · Eau de Parfum 80 ml",
+ "precio": 369500,
+ "descuento": "TESTER",
+ "imagen": "producto.png",
+ "cta": "¡Consultá por WhatsApp!",
+ "acordes": [
+  [
+   "afrutado",
+   "#F7603A",
+   100
+  ],
+  [
+   "floral",
+   "#FF6FA0",
+   82
+  ],
+  [
+   "almizclado",
+   "#E6E1F0",
+   70
+  ],
+  [
+   "dulce",
+   "#E8395E",
+   60
+  ],
+  [
+   "fresco",
+   "#9FE3EC",
+   52
+  ],
+  [
+   "amaderado",
+   "#774414",
+   44
+  ]
+ ],
+ "sello_lado": "izquierda"
+}

@@ -1,0 +1,55 @@
+{
+ "formato": "historia",
+ "slides": [
+  {
+   "linea": "Tester original · Para ella",
+   "titulo": [
+    "212 VIP Rosé"
+   ],
+   "tam_titulo": 0.95,
+   "bajada": "Eau de Parfum · 80 ml",
+   "acordes": [
+    [
+     "afrutado",
+     "#F7603A",
+     100
+    ],
+    [
+     "floral",
+     "#FF6FA0",
+     82
+    ],
+    [
+     "almizclado",
+     "#E6E1F0",
+     70
+    ],
+    [
+     "dulce",
+     "#E8395E",
+     60
+    ],
+    [
+     "fresco",
+     "#9FE3EC",
+     52
+    ],
+    [
+     "amaderado",
+     "#774414",
+     44
+    ]
+   ],
+   "productos": [
+    {
+     "foto": "producto.png",
+     "nombre": "Tester original",
+     "precio": 440000,
+     "escala": 1.16
+    }
+   ],
+   "pildoras": [],
+   "cta": "Pedí el tuyo por WhatsApp"
+  }
+ ]
+}
