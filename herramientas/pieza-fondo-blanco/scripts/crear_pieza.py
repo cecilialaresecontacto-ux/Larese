@@ -594,7 +594,10 @@ def armar(spec):
         sx = min(w - r - 44, pcaja[2] + r * 0.5)
         if spec.get("sello_lado") == "izquierda":  # cuando a la derecha tapa la tapa del frasco
             sx = max(r + 44, pcaja[0] - r * 0.75)
-        sello(img, sx, pcaja[1] + r * 1.15, spec["descuento"], r, BLANCO)
+        sy = pcaja[1] + r * 1.15
+        if spec.get("sello_arriba"):  # más alto, para no tapar el nombre de la caja ni las barras
+            sy = pcaja[1] - r * 0.3
+        sello(img, sx, sy, spec["descuento"], r, BLANCO)
 
     # --- textos de arriba ---
     d = ImageDraw.Draw(img)
