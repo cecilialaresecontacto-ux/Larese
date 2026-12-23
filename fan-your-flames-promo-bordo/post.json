@@ -1,0 +1,57 @@
+{
+ "formato": "post",
+ "slides": [
+  {
+   "linea": "Nishane · Unisex",
+   "titulo": [
+    "Fan Your Flames X"
+   ],
+   "tam_titulo": 0.9,
+   "bajada": "Extrait de Parfum",
+   "frase": "¡Promo imperdible, solo por hoy!",
+   "brillos": true,
+   "acordes": [
+    [
+     "goloso",
+     "#C98A4B",
+     100
+    ],
+    [
+     "cálido especiado",
+     "#C8452E",
+     86
+    ],
+    [
+     "amaderado",
+     "#774414",
+     74
+    ],
+    [
+     "dulce",
+     "#E8395E",
+     62
+    ],
+    [
+     "aromático",
+     "#37A089",
+     52
+    ],
+    [
+     "afrutado",
+     "#F7603A",
+     44
+    ]
+   ],
+   "productos": [
+    {
+     "foto": "producto.png",
+     "nombre": "Solo por hoy",
+     "precio": 930000,
+     "escala": 1.0
+    }
+   ],
+   "pildoras": [],
+   "cta": "Pedí el tuyo por WhatsApp"
+  }
+ ]
+}
