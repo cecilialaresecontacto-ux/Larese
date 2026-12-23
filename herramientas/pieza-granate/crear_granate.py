@@ -20,7 +20,7 @@ Spec (JSON):
       "bajada": "FRESCOS Y LUMINOSOS",     # línea chica debajo del título
       "productos": [
         {"foto": "recortes/x.png", "nombre": "Bright Crystal", "detalle": "Versace · 90 ml",
-         "precio": 416000, "escala": 1.0}
+         "precio": 416000, "escala": 1.0}   # "precio_antes": 500000 muestra "Antes Gs. ... · Hoy" sin tachar
       ],
       "pildoras": [{"texto": "DÍA A DÍA", "x": 0.2, "y": 0.5, "giro": 4}],   # opcionales, sueltas
       "notas": [["Salida", ["Limón"]], ["Corazón", ["Azahar"]], ["Fondo", ["Vainilla"]]],  # opcional
@@ -343,6 +343,10 @@ def slide(s, formato, base):
         if p.get("detalle"):
             espaciado(d, pcx, yy, p["detalle"].upper(), fn, ROSADO, m["detalle"] * 0.2)
             yy += cp.alto_linea(fn) * 1.3
+        if p.get("precio_antes"):  # precio anterior, sin tachar, más chico y en rosado
+            fa = cp.fuente(fp.size * 0.5, "Medium")
+            cp.txt(d, cx if con_acordes else pcx, yy, "Antes " + cp.guaranies(p["precio_antes"]) + " · Hoy", fa, ROSADO)
+            yy += cp.alto_linea(fa) * 1.05
         if p.get("precio"):
             cp.txt(d, cx if con_acordes else pcx, yy, cp.guaranies(p["precio"]), fp, CREMA)
             yy += cp.alto_linea(fp) * 1.1

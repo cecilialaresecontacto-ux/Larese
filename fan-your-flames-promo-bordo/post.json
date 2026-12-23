@@ -47,7 +47,8 @@
      "foto": "producto.png",
      "nombre": "Solo por hoy",
      "precio": 930000,
-     "escala": 1.0
+     "escala": 1.0,
+     "precio_antes": 1345000
     }
    ],
    "pildoras": [],
