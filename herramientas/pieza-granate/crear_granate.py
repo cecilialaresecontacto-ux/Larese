@@ -20,7 +20,7 @@ Spec (JSON):
       "bajada": "FRESCOS Y LUMINOSOS",     # línea chica debajo del título
       "productos": [
         {"foto": "recortes/x.png", "nombre": "Bright Crystal", "detalle": "Versace · 90 ml",
-         "precio": 416000, "escala": 1.0}   # "precio_antes": 500000 muestra "Antes Gs. ... · Hoy" sin tachar
+         "precio": 416000, "escala": 1.0}   # "sin_borde": true = sin borde blanco tipo sticker   # "precio_antes": 500000 muestra "Antes Gs. ... · Hoy" sin tachar
       ],
       "pildoras": [{"texto": "DÍA A DÍA", "x": 0.2, "y": 0.5, "giro": 4}],   # opcionales, sueltas
       "notas": [["Salida", ["Limón"]], ["Corazón", ["Azahar"]], ["Fondo", ["Vainilla"]]],  # opcional
@@ -76,6 +76,19 @@ def fondo_granate(w, h):
 
 def espaciado(d, cx, y, texto, f, color, esp):
     cp.txt(d, cx, y, texto, f, color, esp=esp)
+
+
+def sombra_suave(prod):
+    """Producto recortado sin borde blanco, solo con una sombra suave (para escenas con notas)."""
+    pad = 30
+    out = Image.new("RGBA", (prod.width + 2 * pad, prod.height + 2 * pad), (0, 0, 0, 0))
+    m = Image.new("L", out.size, 0)
+    m.paste(prod.split()[3], (pad, pad))
+    sombra = Image.new("RGBA", out.size, (0, 0, 0, 0))
+    sombra.putalpha(m.filter(ImageFilter.GaussianBlur(14)).point(lambda v: int(v * 0.45)))
+    out.alpha_composite(sombra, (0, 10))
+    out.alpha_composite(prod, (pad, pad))
+    return out
 
 
 def sticker(prod, borde):
@@ -321,7 +334,7 @@ def slide(s, formato, base):
         e = p.get("escala", 1.0)
         esc = min(alto_max * e / im.height, (col - 18) * min(e, 1.0) / im.width)
         im = im.resize((max(1, int(im.width * esc)), max(1, int(im.height * esc))), Image.LANCZOS)
-        stickers.append(sticker(im, m["borde"]))
+        stickers.append(sombra_suave(im) if p.get("sin_borde") else sticker(im, m["borde"]))
     # el bloque de frascos + textos queda centrado entre el título y el botón
     if stickers:
         pad = m["borde"] * 3

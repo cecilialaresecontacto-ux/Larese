@@ -42,10 +42,11 @@
    ],
    "productos": [
     {
-     "foto": "escena-notas.jpg",
+     "foto": "notas-recorte.png",
      "nombre": "Para ella",
      "precio": 549000,
-     "escala": 1.16
+     "escala": 1.16,
+     "sin_borde": true
     }
    ],
    "pildoras": [],
