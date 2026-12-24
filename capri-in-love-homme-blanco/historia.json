@@ -1,0 +1,37 @@
+{
+ "formato": "historia",
+ "etiqueta": "Precio mayorista",
+ "titulo": "Capri in Love",
+ "subtitulo": "D&G Light Blue Pour Homme · EDP 100 ml",
+ "precio": 454000,
+ "imagen": "notas-recorte.png",
+ "cta": "¡Consultá por WhatsApp!",
+ "acordes": [
+  [
+   "cálido especiado",
+   "#C8452E",
+   100
+  ],
+  [
+   "afrutado",
+   "#F7603A",
+   84
+  ],
+  [
+   "amaderado",
+   "#774414",
+   72
+  ],
+  [
+   "fresco",
+   "#9FE3EC",
+   62
+  ],
+  [
+   "aromático",
+   "#37A089",
+   50
+  ]
+ ],
+ "alto_acordes": 0.72
+}
