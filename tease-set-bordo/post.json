@@ -41,7 +41,8 @@
      "nombre": "Set de regalo",
      "precio": 678000,
      "escala": 1.0,
-     "sin_borde": true
+     "sin_borde": true,
+     "precio_antes": 1200000
     }
    ],
    "pildoras": [],

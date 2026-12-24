@@ -40,8 +40,9 @@
      "foto": "notas-recorte.png",
      "nombre": "Set de regalo",
      "precio": 678000,
-     "escala": 1.12,
-     "sin_borde": true
+     "escala": 1.04,
+     "sin_borde": true,
+     "precio_antes": 1200000
     }
    ],
    "pildoras": [],
