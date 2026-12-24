@@ -71,6 +71,7 @@ Cuando la dueña manda un perfume, además de las piezas de siempre (blanco / bo
 Cómo se hace:
 - Notas reales (Shopify primero, después búsqueda). Se eligen 3 a 5 ingredientes que se vean bien (frutas, flores, especias, maderas, vainilla, café…).
 - Se genera con Pletor (`generate_image`, 4:5 o 9:16) usando la foto del perfume como referencia, para que el frasco salga igual. Sin texto en la imagen. Cuesta unos 6 créditos.
-- El logo larese va encima, chico y en blanco o granate según el fondo.
+- Encima van el logo larese, el nombre del perfume y **su precio**, en blanco o granate según el fondo, en una zona libre de la escena.
+- Con dos precios se hacen dos escenas: una con el precio unitario (el más alto, "¡Pedí el tuyo!") y otra con "Precio mayorista" y el más bajo ("¡Consultá por WhatsApp!").
 - Esa escena se usa como la foto de las piezas (con `foto_entera` en la blanca, o de fondo completo) y también se entrega sola para el feed.
 - Avisar que es IA y pedir que revise que el frasco salió igual.
