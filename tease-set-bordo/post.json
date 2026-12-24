@@ -1,0 +1,52 @@
+{
+ "formato": "post",
+ "slides": [
+  {
+   "linea": "Victoria's Secret · Para ella",
+   "titulo": [
+    "Tease"
+   ],
+   "bajada": "Set de regalo · 5 piezas",
+   "acordes": [
+    [
+     "goloso",
+     "#C98A4B",
+     100
+    ],
+    [
+     "afrutado",
+     "#F7603A",
+     86
+    ],
+    [
+     "floral blanco",
+     "#E2E9F4",
+     74
+    ],
+    [
+     "vainilla",
+     "#F5E7C4",
+     70
+    ],
+    [
+     "dulce",
+     "#E8395E",
+     62
+    ]
+   ],
+   "acordes_abajo": true,
+   "productos": [
+    {
+     "foto": "notas-recorte.png",
+     "nombre": "Set de regalo",
+     "precio": 678000,
+     "escala": 1.0,
+     "sin_borde": true
+    }
+   ],
+   "pildoras": [],
+   "cta": "Pedí el tuyo por WhatsApp",
+   "tam_acordes": 0.7
+  }
+ ]
+}

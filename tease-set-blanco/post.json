@@ -1,0 +1,38 @@
+{
+ "formato": "post",
+ "etiqueta": "Precio mayorista",
+ "titulo": "Tease",
+ "subtitulo": "Victoria's Secret · Set de regalo 5 piezas",
+ "precio": 607600,
+ "imagen": "notas-recorte.png",
+ "cta": "¡Consultá por WhatsApp!",
+ "acordes": [
+  [
+   "goloso",
+   "#C98A4B",
+   100
+  ],
+  [
+   "afrutado",
+   "#F7603A",
+   86
+  ],
+  [
+   "floral blanco",
+   "#E2E9F4",
+   74
+  ],
+  [
+   "vainilla",
+   "#F5E7C4",
+   70
+  ],
+  [
+   "dulce",
+   "#E8395E",
+   62
+  ]
+ ],
+ "acordes_abajo": true,
+ "alto_acordes": 0.8
+}
