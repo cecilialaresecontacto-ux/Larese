@@ -1,0 +1,55 @@
+{
+ "formato": "post",
+ "slides": [
+  {
+   "linea": "Armaf · Para él",
+   "titulo": [
+    "Club de Nuit"
+   ],
+   "bajada": "Intense Man · EDT 105 ml",
+   "acordes": [
+    [
+     "cítrico",
+     "#F3F58A",
+     100
+    ],
+    [
+     "afrutado",
+     "#F7603A",
+     88
+    ],
+    [
+     "amaderado",
+     "#774414",
+     76
+    ],
+    [
+     "almizclado",
+     "#E6E1F0",
+     60
+    ],
+    [
+     "vainilla",
+     "#F5E7C4",
+     50
+    ],
+    [
+     "ámbar",
+     "#BC4D10",
+     44
+    ]
+   ],
+   "productos": [
+    {
+     "foto": "notas-recorte.png",
+     "nombre": "Intense Man",
+     "precio": 209000,
+     "escala": 1.12,
+     "sin_borde": true
+    }
+   ],
+   "pildoras": [],
+   "cta": "Pedí el tuyo por WhatsApp"
+  }
+ ]
+}
