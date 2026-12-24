@@ -5,7 +5,7 @@
  "subtitulo": "Carolina Herrera · Elixir · EDP 50 ml",
  "precio": 454600,
  "descuento": "TESTER",
- "imagen": "producto.png",
+ "imagen": "escena-notas.jpg",
  "cta": "¡Consultá por WhatsApp!",
  "acordes": [
   [
@@ -39,5 +39,6 @@
    44
   ]
  ],
- "sello_lado": "izquierda"
+ "sello_lado": "izquierda",
+ "foto_entera": true
 }
