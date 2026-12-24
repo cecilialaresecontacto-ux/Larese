@@ -1,0 +1,56 @@
+{
+ "formato": "historia",
+ "slides": [
+  {
+   "linea": "Prada · Para ella",
+   "titulo": [
+    "Paradoxe"
+   ],
+   "bajada": "Eau de Parfum · 90 ml",
+   "acordes": [
+    [
+     "floral blanco",
+     "#E2E9F4",
+     100
+    ],
+    [
+     "afrutado",
+     "#F7603A",
+     80
+    ],
+    [
+     "vainilla",
+     "#F5E7C4",
+     74
+    ],
+    [
+     "ámbar",
+     "#BC4D10",
+     64
+    ],
+    [
+     "cítrico",
+     "#F3F58A",
+     56
+    ],
+    [
+     "almizclado",
+     "#E6E1F0",
+     48
+    ]
+   ],
+   "productos": [
+    {
+     "foto": "notas-recorte.png",
+     "nombre": "Para ella",
+     "precio": 830000,
+     "escala": 1.16,
+     "sin_borde": true
+    }
+   ],
+   "pildoras": [],
+   "cta": "Pedí el tuyo por WhatsApp",
+   "tam_acordes": 0.72
+  }
+ ]
+}

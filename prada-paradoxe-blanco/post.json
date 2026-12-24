@@ -1,0 +1,42 @@
+{
+ "formato": "post",
+ "etiqueta": "Precio mayorista",
+ "titulo": "Paradoxe",
+ "subtitulo": "Prada · Eau de Parfum 90 ml",
+ "precio": 731600,
+ "imagen": "notas-recorte.png",
+ "cta": "¡Consultá por WhatsApp!",
+ "acordes": [
+  [
+   "floral blanco",
+   "#E2E9F4",
+   100
+  ],
+  [
+   "afrutado",
+   "#F7603A",
+   80
+  ],
+  [
+   "vainilla",
+   "#F5E7C4",
+   74
+  ],
+  [
+   "ámbar",
+   "#BC4D10",
+   64
+  ],
+  [
+   "cítrico",
+   "#F3F58A",
+   56
+  ],
+  [
+   "almizclado",
+   "#E6E1F0",
+   48
+  ]
+ ],
+ "ancho_producto": 0.6
+}
