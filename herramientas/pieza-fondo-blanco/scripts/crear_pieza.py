@@ -585,12 +585,12 @@ def armar(spec):
     # --- producto ---
     caja_acordes = None
     if acordes and (formato == "historia" or spec.get("acordes_abajo")):  # historia (o producto ancho): producto arriba y acordes debajo
-        alto_ac = min((caja[3] - caja[1]) * 0.42, M["sub"] * (2.05 * len(acordes) + 2.6))
+        alto_ac = min((caja[3] - caja[1]) * 0.42, M["sub"] * (2.05 * len(acordes) + 2.6)) * spec.get("alto_acordes", 1.0)
         corte = caja[3] - alto_ac
         caja_acordes = (w * 0.15, corte, w * 0.85, caja[3])
         caja = (caja[0], caja[1], caja[2], corte - h * 0.025)
     elif acordes:  # producto a la izquierda y acordes a la derecha, como en Fragrantica
-        corte = caja[0] + (caja[2] - caja[0]) * 0.5
+        corte = caja[0] + (caja[2] - caja[0]) * spec.get("ancho_producto", 0.5)  # parte del ancho para el producto
         caja_acordes = (corte + w * 0.02, caja[1], caja[2] - w * 0.015, caja[3])
         caja = (caja[0], caja[1], corte, caja[3])
     if prod is not None:
