@@ -202,6 +202,8 @@ def cargar_producto(ruta):
     if not ruta or not os.path.exists(ruta):
         return None, False
     im = ImageOps.exif_transpose(Image.open(ruta)).convert("RGBA")
+    if os.path.basename(ruta).startswith("escena"):   # escenas armadas (con notas): siempre enteras
+        return im, False
     a = np.array(im)
     if (a[..., 3] < 250).mean() > 0.02:              # ya viene con transparencia
         return im.crop(im.getbbox()), True

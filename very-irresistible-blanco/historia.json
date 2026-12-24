@@ -1,0 +1,42 @@
+{
+ "formato": "historia",
+ "etiqueta": "Precio mayorista",
+ "titulo": "Very Irrésistible",
+ "subtitulo": "Givenchy · Eau de Toilette 75 ml",
+ "precio": 435000,
+ "imagen": "escena-notas.jpg",
+ "foto_entera": true,
+ "cta": "¡Consultá por WhatsApp!",
+ "acordes": [
+  [
+   "floral",
+   "#FF6FA0",
+   100
+  ],
+  [
+   "aromático",
+   "#37A089",
+   74
+  ],
+  [
+   "floral blanco",
+   "#E2E9F4",
+   66
+  ],
+  [
+   "cálido especiado",
+   "#C8452E",
+   58
+  ],
+  [
+   "almizclado",
+   "#E6E1F0",
+   50
+  ],
+  [
+   "amaderado",
+   "#774414",
+   42
+  ]
+ ]
+}
