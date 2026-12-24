@@ -60,3 +60,17 @@ Cuando la dueña pasa dos precios para un producto, se hacen dos piezas (post e 
 - **Fondo blanco = el precio más bajo** (mayorista): `crear_pieza.py`, con "Precio mayorista" y el botón "¡Consultá por WhatsApp!".
 
 Si ella indica otra cosa para un producto, se hace como dice.
+
+## Escena con las notas (cada perfume nuevo)
+
+Cuando la dueña manda un perfume, además de las piezas de siempre (blanco / bordo con su precio), se arma **una escena con los ingredientes de sus notas**, como sus referencias de `herramientas/escena-notas/referencias/`:
+
+- `ref-flotando.jpg`: el frasco flotando en diagonal sobre fondo liso cálido (degradé del color del perfume), rodeado de sus notas (vainilla, flores, tabaco, madera, especias) que vuelan alrededor, con luz de estudio.
+- `ref-cenital.jpg`: vista desde arriba sobre fondo crema, el frasco apoyado sobre sus notas (rodaja de naranja, canela) con luz de sol y sombras largas en diagonal.
+
+Cómo se hace:
+- Notas reales (Shopify primero, después búsqueda). Se eligen 3 a 5 ingredientes que se vean bien (frutas, flores, especias, maderas, vainilla, café…).
+- Se genera con Pletor (`generate_image`, 4:5 o 9:16) usando la foto del perfume como referencia, para que el frasco salga igual. Sin texto en la imagen. Cuesta unos 6 créditos.
+- El logo larese va encima, chico y en blanco o granate según el fondo.
+- Esa escena se usa como la foto de las piezas (con `foto_entera` en la blanca, o de fondo completo) y también se entrega sola para el feed.
+- Avisar que es IA y pedir que revise que el frasco salió igual.
