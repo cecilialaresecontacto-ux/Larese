@@ -1061,6 +1061,219 @@
     }
    ],
    "cta": "Link en la bio para comprar"
+  },
+  {
+   "linea": "Top 2026 · Nº 26",
+   "titulo": [
+    "Black Opium"
+   ],
+   "tam_titulo": 0.95,
+   "bajada": "Goloso y frutal",
+   "notas": [
+    [
+     "Salida",
+     [
+      "Cereza",
+      "Mandarina",
+      "Casis"
+     ]
+    ],
+    [
+     "Corazón",
+     [
+      "Jazmín",
+      "Té negro",
+      "Azahar"
+     ]
+    ],
+    [
+     "Fondo",
+     [
+      "Café",
+      "Vainilla",
+      "Pachulí"
+     ]
+    ]
+   ],
+   "productos": [
+    {
+     "foto": "recortes/black-opium-red.png",
+     "nombre": "Over Red",
+     "detalle": "Yves Saint Laurent · Eau de Parfum Over Red",
+     "escala": 1.2
+    }
+   ],
+   "cta": "Link en la bio para comprar"
+  },
+  {
+   "linea": "Top 2026 · Nº 27",
+   "titulo": [
+    "Light Blue"
+   ],
+   "tam_titulo": 1.0,
+   "bajada": "Fresco y cítrico",
+   "notas": [
+    [
+     "Salida",
+     [
+      "Limón siciliano",
+      "Manzana",
+      "Campanilla"
+     ]
+    ],
+    [
+     "Corazón",
+     [
+      "Jazmín",
+      "Rosa blanca",
+      "Bambú"
+     ]
+    ],
+    [
+     "Fondo",
+     [
+      "Cedro",
+      "Ámbar",
+      "Almizcle"
+     ]
+    ]
+   ],
+   "productos": [
+    {
+     "foto": "recortes/light-blue.png",
+     "nombre": "Light Blue",
+     "detalle": "Dolce & Gabbana · Eau de Toilette",
+     "escala": 1.2
+    }
+   ],
+   "cta": "Link en la bio para comprar"
+  },
+  {
+   "linea": "Top 2026 · Nº 28",
+   "titulo": [
+    "Eden Plush Pear"
+   ],
+   "tam_titulo": 0.8,
+   "bajada": "Frutal y floral",
+   "notas": [
+    [
+     "Salida",
+     [
+      "Pera",
+      "Mandarina",
+      "Bergamota"
+     ]
+    ],
+    [
+     "Corazón",
+     [
+      "Gardenia",
+      "Azahar",
+      "Agua de coco"
+     ]
+    ],
+    [
+     "Fondo",
+     [
+      "Sándalo",
+      "Vainilla caviar",
+      "Madera de cachemira"
+     ]
+    ]
+   ],
+   "productos": [
+    {
+     "foto": "recortes/plush-pear.png",
+     "nombre": "Plush Pear",
+     "detalle": "Kayali · Eau de Parfum 23",
+     "escala": 1.2
+    }
+   ],
+   "cta": "Link en la bio para comprar"
+  },
+  {
+   "linea": "Top 2026 · Nº 29",
+   "titulo": [
+    "Love Hibiscus"
+   ],
+   "tam_titulo": 0.9,
+   "bajada": "Goloso y floral",
+   "notas": [
+    [
+     "Salida",
+     [
+      "Caramelo salado",
+      "Maracuyá",
+      "Bergamota"
+     ]
+    ],
+    [
+     "Corazón",
+     [
+      "Hibisco",
+      "Iris",
+      "Incienso"
+     ]
+    ],
+    [
+     "Fondo",
+     [
+      "Sándalo",
+      "Cypriol",
+      "Vainilla"
+     ]
+    ]
+   ],
+   "productos": [
+    {
+     "foto": "recortes/love-hibiscus.png",
+     "nombre": "Love Hibiscus",
+     "detalle": "Amouage · Eau de Parfum",
+     "escala": 1.2
+    }
+   ],
+   "cta": "Link en la bio para comprar"
+  },
+  {
+   "linea": "Top 2026 · Nº 30",
+   "titulo": [
+    "L'Interdit"
+   ],
+   "tam_titulo": 1.0,
+   "bajada": "Floral blanco",
+   "notas": [
+    [
+     "Salida",
+     [
+      "Bergamota",
+      "Jengibre"
+     ]
+    ],
+    [
+     "Corazón",
+     [
+      "Azahar",
+      "Jazmín sambac",
+      "Tuberosa"
+     ]
+    ],
+    [
+     "Fondo",
+     [
+      "Pachulí",
+      "Vetiver"
+     ]
+    ]
+   ],
+   "productos": [
+    {
+     "foto": "recortes/linterdit.png",
+     "nombre": "L'Interdit",
+     "detalle": "Givenchy · Eau de Parfum",
+     "escala": 1.2
+    }
+   ],
+   "cta": "Link en la bio para comprar"
   }
  ]
 }
