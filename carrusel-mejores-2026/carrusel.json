@@ -2,7 +2,7 @@
  "formato": "post",
  "slides": [
   {
-   "linea": "Top 5 de Larese Store",
+   "linea": "Top 10 de Larese Store",
    "titulo": [
     "Las mejores",
     "fragancias 2026"
@@ -23,6 +23,21 @@
     },
     {
      "foto": "recortes/eladaria.png"
+    },
+    {
+     "foto": "recortes/cedrus-blanc.png"
+    },
+    {
+     "foto": "recortes/purple-glow.png"
+    },
+    {
+     "foto": "recortes/tropikalys-karma.png"
+    },
+    {
+     "foto": "recortes/starry-nights.png"
+    },
+    {
+     "foto": "recortes/la-belle.png"
     }
    ],
    "cta": "Link en la bio para comprar"
@@ -236,6 +251,207 @@
    ],
    "cta": "Link en la bio para comprar",
    "tam_titulo": 1.0
+  },
+  {
+   "linea": "Top 2026 · Nº 6",
+   "titulo": [
+    "Cedrus Blanc"
+   ],
+   "tam_titulo": 1.0,
+   "bajada": "Amaderado y cremoso",
+   "notas": [
+    [
+     "Salida",
+     [
+      "Aldehídos",
+      "Bergamota"
+     ]
+    ],
+    [
+     "Corazón",
+     [
+      "Azahar"
+     ]
+    ],
+    [
+     "Fondo",
+     [
+      "Cedro",
+      "Almizcle blanco",
+      "Vainilla"
+     ]
+    ]
+   ],
+   "productos": [
+    {
+     "foto": "recortes/cedrus-blanc.png",
+     "nombre": "Cedrus Blanc",
+     "detalle": "Rayhaan · Eau de Parfum",
+     "escala": 1.2
+    }
+   ],
+   "cta": "Link en la bio para comprar"
+  },
+  {
+   "linea": "Top 2026 · Nº 7",
+   "titulo": [
+    "Purple Glow"
+   ],
+   "tam_titulo": 1.0,
+   "bajada": "Dulce y empolvado",
+   "notas": [
+    [
+     "Salida",
+     [
+      "Flores confitadas",
+      "Frambuesa",
+      "Azúcar glas"
+     ]
+    ],
+    [
+     "Corazón",
+     [
+      "Iris de Toscana"
+     ]
+    ],
+    [
+     "Fondo",
+     [
+      "Vainilla"
+     ]
+    ]
+   ],
+   "productos": [
+    {
+     "foto": "recortes/purple-glow.png",
+     "nombre": "Purple Glow",
+     "detalle": "Dior Addict · Eau de Parfum",
+     "escala": 1.2
+    }
+   ],
+   "cta": "Link en la bio para comprar"
+  },
+  {
+   "linea": "Top 2026 · Nº 8",
+   "titulo": [
+    "Tropikalys Karma"
+   ],
+   "tam_titulo": 0.8,
+   "bajada": "Tropical y goloso",
+   "notas": [
+    [
+     "Salida",
+     [
+      "Coco",
+      "Carambola",
+      "Ananá"
+     ]
+    ],
+    [
+     "Corazón",
+     [
+      "Banana",
+      "Mango",
+      "Durazno"
+     ]
+    ],
+    [
+     "Fondo",
+     [
+      "Vainilla",
+      "Almizcle",
+      "Ámbar"
+     ]
+    ]
+   ],
+   "productos": [
+    {
+     "foto": "recortes/tropikalys-karma.png",
+     "nombre": "Tropikalys Karma",
+     "detalle": "Lorenzo Pazzaglia · Extrait de Parfum",
+     "escala": 1.2
+    }
+   ],
+   "cta": "Link en la bio para comprar"
+  },
+  {
+   "linea": "Top 2026 · Nº 9",
+   "titulo": [
+    "Starry Nights"
+   ],
+   "tam_titulo": 0.9,
+   "bajada": "Floral y envolvente",
+   "notas": [
+    [
+     "Salida",
+     [
+      "Bergamota",
+      "Limón"
+     ]
+    ],
+    [
+     "Corazón",
+     [
+      "Rosa",
+      "Jazmín",
+      "Pachulí"
+     ]
+    ],
+    [
+     "Fondo",
+     [
+      "Ámbar",
+      "Vainilla",
+      "Almizcle blanco"
+     ]
+    ]
+   ],
+   "productos": [
+    {
+     "foto": "recortes/starry-nights.png",
+     "nombre": "Starry Nights",
+     "detalle": "Montale · Intense Extrait de Parfum",
+     "escala": 1.2
+    }
+   ],
+   "cta": "Link en la bio para comprar"
+  },
+  {
+   "linea": "Top 2026 · Nº 10",
+   "titulo": [
+    "La Belle"
+   ],
+   "tam_titulo": 1.0,
+   "bajada": "Ámbar y goloso",
+   "notas": [
+    [
+     "Salida",
+     [
+      "Pera"
+     ]
+    ],
+    [
+     "Corazón",
+     [
+      "Vainilla"
+     ]
+    ],
+    [
+     "Fondo",
+     [
+      "Haba tonka"
+     ]
+    ]
+   ],
+   "productos": [
+    {
+     "foto": "recortes/la-belle.png",
+     "nombre": "La Belle",
+     "detalle": "Jean Paul Gaultier · Le Parfum",
+     "escala": 1.2
+    }
+   ],
+   "cta": "Link en la bio para comprar"
   }
  ]
 }
