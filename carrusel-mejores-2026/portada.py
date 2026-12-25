@@ -22,7 +22,7 @@ FILAS = [  # atrás, medio, adelante: (frascos, alto, base_y)
 ]
 
 
-def main(salida):
+def main(salida, filas=FILAS, linea="TOP 15 DE LARESE STORE", boton="Deslizá y descubrí las 15"):
     img = g.fondo_granate(W, H)
     # resplandor cálido detrás de los frascos
     luz = Image.new("L", (W, H), 0)
@@ -37,7 +37,7 @@ def main(salida):
     m = cp.logo_mascara("texto", 190)
     img.alpha_composite(cp.capa_color(m, (255, 255, 255), 1.0), (int(cx - m.width / 2), 48))
     f = cp.fuente(24, "Medium")
-    g.espaciado(d, cx, 140, "TOP 15 DE LARESE STORE", f, g.ROSADO, 8)
+    g.espaciado(d, cx, 140, linea, f, g.ROSADO, 8)
     y = 185
     for linea in ["LAS MEJORES", "FRAGANCIAS"]:
         ft = g.cinzel(98)
@@ -45,9 +45,11 @@ def main(salida):
         y += cp.alto_linea(ft) * 0.98
     cp.txt(d, cx, y - 10, "del 2026", cp.fuente(92, "Cursiva"), g.ROSADO)
 
-    for nombres, alto, base in FILAS:
+    for fila in filas:
+        nombres, alto, base = fila[:3]
+        margen = fila[3] if len(fila) > 3 else 40
         n = len(nombres)
-        margen, ancho = 40, W - 80
+        ancho = W - 2 * margen
         col = ancho / n
         for i, nom in enumerate(nombres):
             im = Image.open(os.path.join(AQUI, "recortes", nom + ".png")).convert("RGBA")
@@ -65,10 +67,18 @@ def main(salida):
             dr.point((margen + k, base + 6), fill=g.ROSADO + (int(150 * (1 - t ** 2)),))
         img.alpha_composite(rep)
 
-    g.boton_blanco(img, cx, 1218, "Deslizá y descubrí las 15", 34)
+    g.boton_blanco(img, cx, 1218, boton, 34)
     g.pie(img, 1292, 26)
     img.convert("RGB").save(salida)
 
 
+LOTE3 = [
+    (["million-gold", "q-intense", "angham"], 330, 860, 150),
+    (["million-red", "extradose"], 350, 1170, 250),
+]
+
 if __name__ == "__main__":
-    main(sys.argv[1])
+    if len(sys.argv) > 2 and sys.argv[2] == "lote3":
+        main(sys.argv[1], LOTE3, "TOP 2026 DE LARESE STORE", "Deslizá y descubrí cada uno")
+    else:
+        main(sys.argv[1])
