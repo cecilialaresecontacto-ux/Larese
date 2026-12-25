@@ -851,6 +851,216 @@
     }
    ],
    "cta": "Link en la bio para comprar"
+  },
+  {
+   "linea": "Top 2026 · Nº 21",
+   "titulo": [
+    "Yara"
+   ],
+   "tam_titulo": 1.0,
+   "bajada": "Dulce y cremoso",
+   "notas": [
+    [
+     "Salida",
+     [
+      "Orquídea",
+      "Heliotropo",
+      "Mandarina"
+     ]
+    ],
+    [
+     "Corazón",
+     [
+      "Acorde goloso",
+      "Frutas tropicales"
+     ]
+    ],
+    [
+     "Fondo",
+     [
+      "Vainilla",
+      "Almizcle",
+      "Sándalo"
+     ]
+    ]
+   ],
+   "productos": [
+    {
+     "foto": "recortes/yara.png",
+     "nombre": "Yara",
+     "detalle": "Lattafa · Eau de Parfum",
+     "escala": 1.2
+    }
+   ],
+   "cta": "Link en la bio para comprar"
+  },
+  {
+   "linea": "Top 2026 · Nº 22",
+   "titulo": [
+    "Crystal Emerald"
+   ],
+   "tam_titulo": 0.85,
+   "bajada": "Floral y luminoso",
+   "notas": [
+    [
+     "Salida",
+     [
+      "Bergamota",
+      "Durazno",
+      "Pimienta rosa"
+     ]
+    ],
+    [
+     "Corazón",
+     [
+      "Rosa",
+      "Jazmín",
+      "Frambuesa"
+     ]
+    ],
+    [
+     "Fondo",
+     [
+      "Haba tonka",
+      "Almizcle blanco",
+      "Incienso"
+     ]
+    ]
+   ],
+   "productos": [
+    {
+     "foto": "recortes/crystal-emerald.png",
+     "nombre": "Crystal Emerald",
+     "detalle": "Versace · Eau de Parfum",
+     "escala": 1.2
+    }
+   ],
+   "cta": "Link en la bio para comprar"
+  },
+  {
+   "linea": "Top 2026 · Nº 23",
+   "titulo": [
+    "Sì Passione"
+   ],
+   "tam_titulo": 1.0,
+   "bajada": "Frutal y apasionado",
+   "notas": [
+    [
+     "Salida",
+     [
+      "Pera",
+      "Casis",
+      "Pimienta rosa"
+     ]
+    ],
+    [
+     "Corazón",
+     [
+      "Rosa",
+      "Jazmín",
+      "Heliotropo"
+     ]
+    ],
+    [
+     "Fondo",
+     [
+      "Vainilla",
+      "Cedro",
+      "Pachulí"
+     ]
+    ]
+   ],
+   "productos": [
+    {
+     "foto": "recortes/si-passione.png",
+     "nombre": "Sì Passione",
+     "detalle": "Giorgio Armani · Eau de Parfum",
+     "escala": 1.2
+    }
+   ],
+   "cta": "Link en la bio para comprar"
+  },
+  {
+   "linea": "Top 2026 · Nº 24",
+   "titulo": [
+    "For Her Intense"
+   ],
+   "tam_titulo": 0.85,
+   "bajada": "Floral almizclado",
+   "notas": [
+    [
+     "Salida",
+     [
+      "Durazno",
+      "Rosa"
+     ]
+    ],
+    [
+     "Corazón",
+     [
+      "Almizcle"
+     ]
+    ],
+    [
+     "Fondo",
+     [
+      "Pachulí",
+      "Ámbar"
+     ]
+    ]
+   ],
+   "productos": [
+    {
+     "foto": "recortes/for-her-intense.png",
+     "nombre": "For Her Intense",
+     "detalle": "Narciso Rodriguez · Eau de Parfum Intense",
+     "escala": 1.2
+    }
+   ],
+   "cta": "Link en la bio para comprar"
+  },
+  {
+   "linea": "Top 2026 · Nº 25",
+   "titulo": [
+    "Fame Intense"
+   ],
+   "tam_titulo": 1.0,
+   "bajada": "Amaderado y solar",
+   "notas": [
+    [
+     "Salida",
+     [
+      "Agua de coco",
+      "Bergamota",
+      "Pimienta rosa"
+     ]
+    ],
+    [
+     "Corazón",
+     [
+      "Incienso",
+      "Ylang-ylang",
+      "Jazmín"
+     ]
+    ],
+    [
+     "Fondo",
+     [
+      "Sándalo",
+      "Almizcle mineral",
+      "Cedro"
+     ]
+    ]
+   ],
+   "productos": [
+    {
+     "foto": "recortes/fame-intense.png",
+     "nombre": "Fame Intense",
+     "detalle": "Rabanne · Eau de Parfum Intense",
+     "escala": 1.2
+    }
+   ],
+   "cta": "Link en la bio para comprar"
   }
  ]
 }
