@@ -16,9 +16,9 @@ import crear_granate as g  # noqa: E402
 
 W, H = 1080, 1350
 FILAS = [  # atrás, medio, adelante: (frascos, alto, base_y)
-    (["eau-essentielle", "starry-nights", "purple-glow", "q-intense", "tropikalys-karma"], 200, 722),
-    (["shiyaaka-snow", "million-gold", "eladaria", "angham", "cedrus-blanc"], 205, 945),
-    (["hawas-diva", "club-de-nuit-woman", "la-belle", "million-red", "extradose"], 212, 1170),
+    (["eau-essentielle", "starry-nights", "purple-glow", "q-intense", "tropikalys-karma"], 178, 712),
+    (["shiyaaka-snow", "million-gold", "eladaria", "angham", "cedrus-blanc"], 180, 903),
+    (["hawas-diva", "club-de-nuit-woman", "la-belle", "million-red", "extradose"], 185, 1097),
 ]
 
 
@@ -67,14 +67,14 @@ def main(salida, filas=FILAS, linea="TOP 15 DE LARESE STORE", boton="Deslizá y 
             dr.point((margen + k, base + 6), fill=g.ROSADO + (int(150 * (1 - t ** 2)),))
         img.alpha_composite(rep)
 
-    g.boton_blanco(img, cx, 1218, boton, 34)
-    g.pie(img, 1292, 26)
+    g.boton_blanco(img, cx, 1162, boton, 32)
+    g.pie(img, 1270, 26)
     img.convert("RGB").save(salida)
 
 
 LOTE3 = [
-    (["million-gold", "q-intense", "angham"], 330, 860, 150),
-    (["million-red", "extradose"], 350, 1170, 250),
+    (["million-gold", "q-intense", "angham"], 285, 838, 150),
+    (["million-red", "extradose"], 305, 1095, 250),
 ]
 
 if __name__ == "__main__":
