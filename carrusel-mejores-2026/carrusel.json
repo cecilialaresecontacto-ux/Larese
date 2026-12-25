@@ -647,6 +647,210 @@
     }
    ],
    "cta": "Link en la bio para comprar"
+  },
+  {
+   "linea": "Top 2026 · Nº 16",
+   "titulo": [
+    "Atheeri"
+   ],
+   "tam_titulo": 1.0,
+   "bajada": "Floral y meloso",
+   "notas": [
+    [
+     "Salida",
+     [
+      "Pasionaria",
+      "Gota de rocío"
+     ]
+    ],
+    [
+     "Corazón",
+     [
+      "Orquídea",
+      "Jazmín"
+     ]
+    ],
+    [
+     "Fondo",
+     [
+      "Vainilla",
+      "Madera ambarada"
+     ]
+    ]
+   ],
+   "productos": [
+    {
+     "foto": "recortes/atheeri.png",
+     "nombre": "Atheeri",
+     "detalle": "Lattafa · Eau de Parfum",
+     "escala": 1.2
+    }
+   ],
+   "cta": "Link en la bio para comprar"
+  },
+  {
+   "linea": "Top 2026 · Nº 17",
+   "titulo": [
+    "Euphoria"
+   ],
+   "tam_titulo": 1.0,
+   "bajada": "Oriental y misterioso",
+   "notas": [
+    [
+     "Salida",
+     [
+      "Granada",
+      "Caqui",
+      "Notas verdes"
+     ]
+    ],
+    [
+     "Corazón",
+     [
+      "Orquídea negra",
+      "Flor de loto",
+      "Champaca"
+     ]
+    ],
+    [
+     "Fondo",
+     [
+      "Ámbar",
+      "Violeta negra",
+      "Caoba"
+     ]
+    ]
+   ],
+   "productos": [
+    {
+     "foto": "recortes/euphoria.png",
+     "nombre": "Euphoria",
+     "detalle": "Calvin Klein · Eau de Parfum",
+     "escala": 1.2
+    }
+   ],
+   "cta": "Link en la bio para comprar"
+  },
+  {
+   "linea": "Top 2026 · Nº 18",
+   "titulo": [
+    "Angel"
+   ],
+   "tam_titulo": 1.0,
+   "bajada": "Goloso y ambarado",
+   "notas": [
+    [
+     "Salida",
+     [
+      "Bergamota"
+     ]
+    ],
+    [
+     "Corazón",
+     [
+      "Praliné",
+      "Rosa",
+      "Almizcle"
+     ]
+    ],
+    [
+     "Fondo",
+     [
+      "Pachulí",
+      "Vainilla",
+      "Sándalo"
+     ]
+    ]
+   ],
+   "productos": [
+    {
+     "foto": "recortes/angel.png",
+     "nombre": "Angel",
+     "detalle": "Mugler · Eau de Parfum",
+     "escala": 1.2
+    }
+   ],
+   "cta": "Link en la bio para comprar"
+  },
+  {
+   "linea": "Top 2026 · Nº 19",
+   "titulo": [
+    "Khamrah Mira"
+   ],
+   "tam_titulo": 1.0,
+   "bajada": "Goloso y frutal",
+   "notas": [
+    [
+     "Salida",
+     [
+      "Grosella roja",
+      "Mandarina",
+      "Canela"
+     ]
+    ],
+    [
+     "Corazón",
+     [
+      "Jazmín sambac",
+      "Azahar",
+      "Castaña"
+     ]
+    ],
+    [
+     "Fondo",
+     [
+      "Vainilla",
+      "Cacao",
+      "Haba tonka"
+     ]
+    ]
+   ],
+   "productos": [
+    {
+     "foto": "recortes/khamrah-mira.png",
+     "nombre": "Khamrah Mira",
+     "detalle": "Lattafa · Eau de Parfum",
+     "escala": 1.2
+    }
+   ],
+   "cta": "Link en la bio para comprar"
+  },
+  {
+   "linea": "Top 2026 · Nº 20",
+   "titulo": [
+    "Scandal Absolu"
+   ],
+   "tam_titulo": 0.95,
+   "bajada": "Chipre ambarado",
+   "notas": [
+    [
+     "Salida",
+     [
+      "Higo negro"
+     ]
+    ],
+    [
+     "Corazón",
+     [
+      "Tuberosa"
+     ]
+    ],
+    [
+     "Fondo",
+     [
+      "Sándalo"
+     ]
+    ]
+   ],
+   "productos": [
+    {
+     "foto": "recortes/scandal-absolu.png",
+     "nombre": "Scandal Absolu",
+     "detalle": "Jean Paul Gaultier · Parfum Concentré",
+     "escala": 1.2
+    }
+   ],
+   "cta": "Link en la bio para comprar"
   }
  ]
 }

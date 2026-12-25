@@ -77,7 +77,15 @@ LOTE3 = [
     (["million-red", "extradose"], 305, 1095, 250),
 ]
 
+LOTE4 = [
+    (["angel", "atheeri", "khamrah-mira"], 285, 838, 150),
+    (["euphoria", "scandal-absolu"], 305, 1095, 220),
+]
+
 if __name__ == "__main__":
+    if len(sys.argv) > 2 and sys.argv[2] == "lote4":
+        main(sys.argv[1], LOTE4, "TOP 2026 DE LARESE STORE", "Deslizá y descubrí cada uno")
+        sys.exit()
     if len(sys.argv) > 2 and sys.argv[2] == "lote3":
         main(sys.argv[1], LOTE3, "TOP 2026 DE LARESE STORE", "Deslizá y descubrí cada uno")
     else:
