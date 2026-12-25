@@ -1,0 +1,74 @@
+"""Portada del Top 15: título grande y los 15 frascos en tres filas, como una foto de grupo.
+
+python3 carrusel-mejores-2026/portada.py salida.png
+"""
+import os
+import sys
+
+from PIL import Image, ImageDraw, ImageFilter
+
+AQUI = os.path.dirname(os.path.abspath(__file__))
+RAIZ = os.path.dirname(AQUI)
+sys.path.insert(0, os.path.join(RAIZ, "herramientas/pieza-fondo-blanco/scripts"))
+sys.path.insert(0, os.path.join(RAIZ, "herramientas/pieza-granate"))
+import crear_pieza as cp  # noqa: E402
+import crear_granate as g  # noqa: E402
+
+W, H = 1080, 1350
+FILAS = [  # atrás, medio, adelante: (frascos, alto, base_y)
+    (["eau-essentielle", "starry-nights", "purple-glow", "q-intense", "tropikalys-karma"], 200, 722),
+    (["shiyaaka-snow", "million-gold", "eladaria", "angham", "cedrus-blanc"], 205, 945),
+    (["hawas-diva", "club-de-nuit-woman", "la-belle", "million-red", "extradose"], 212, 1170),
+]
+
+
+def main(salida):
+    img = g.fondo_granate(W, H)
+    # resplandor cálido detrás de los frascos
+    luz = Image.new("L", (W, H), 0)
+    ImageDraw.Draw(luz).ellipse((90, 560, 990, 1200), fill=120)
+    luz = luz.filter(ImageFilter.GaussianBlur(120))
+    capa = Image.new("RGBA", (W, H), (190, 70, 70, 0))
+    capa.putalpha(luz)
+    img.alpha_composite(capa)
+
+    d = ImageDraw.Draw(img)
+    cx = W / 2
+    m = cp.logo_mascara("texto", 190)
+    img.alpha_composite(cp.capa_color(m, (255, 255, 255), 1.0), (int(cx - m.width / 2), 48))
+    f = cp.fuente(24, "Medium")
+    g.espaciado(d, cx, 140, "TOP 15 DE LARESE STORE", f, g.ROSADO, 8)
+    y = 185
+    for linea in ["LAS MEJORES", "FRAGANCIAS"]:
+        ft = g.cinzel(98)
+        cp.txt(d, cx, y, linea, ft, g.CREMA, esp=2)
+        y += cp.alto_linea(ft) * 0.98
+    cp.txt(d, cx, y - 10, "del 2026", cp.fuente(92, "Cursiva"), g.ROSADO)
+
+    for nombres, alto, base in FILAS:
+        n = len(nombres)
+        margen, ancho = 40, W - 80
+        col = ancho / n
+        for i, nom in enumerate(nombres):
+            im = Image.open(os.path.join(AQUI, "recortes", nom + ".png")).convert("RGBA")
+            esc = min(alto / im.height, (col * 1.05) / im.width)
+            im = im.resize((max(1, int(im.width * esc)), max(1, int(im.height * esc))), Image.LANCZOS)
+            st = g.sticker(im, 6)
+            pad = 18
+            x = margen + col * (i + 0.5) - st.width / 2
+            img.alpha_composite(st, (int(x), int(base - st.height + pad)))
+        # repisa fina debajo de cada fila
+        rep = Image.new("RGBA", (W, H), (0, 0, 0, 0))
+        dr = ImageDraw.Draw(rep)
+        for k in range(int(ancho)):
+            t = abs(k / ancho - 0.5) * 2
+            dr.point((margen + k, base + 6), fill=g.ROSADO + (int(150 * (1 - t ** 2)),))
+        img.alpha_composite(rep)
+
+    g.boton_blanco(img, cx, 1218, "Deslizá y descubrí las 15", 34)
+    g.pie(img, 1292, 26)
+    img.convert("RGB").save(salida)
+
+
+if __name__ == "__main__":
+    main(sys.argv[1])
