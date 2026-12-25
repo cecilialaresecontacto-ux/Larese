@@ -1274,6 +1274,208 @@
     }
    ],
    "cta": "Link en la bio para comprar"
+  },
+  {
+   "linea": "Top 2026 · Nº 31",
+   "titulo": [
+    "Irresistible"
+   ],
+   "tam_titulo": 0.95,
+   "bajada": "Floral y radiante",
+   "notas": [
+    [
+     "Salida",
+     [
+      "Pera",
+      "Ambreta"
+     ]
+    ],
+    [
+     "Corazón",
+     [
+      "Rosa",
+      "Lirio"
+     ]
+    ],
+    [
+     "Fondo",
+     [
+      "Cedro",
+      "Almizcle blanco"
+     ]
+    ]
+   ],
+   "productos": [
+    {
+     "foto": "recortes/irresistible.png",
+     "nombre": "Irresistible",
+     "detalle": "Givenchy · Eau de Parfum",
+     "escala": 1.2
+    }
+   ],
+   "cta": "Link en la bio para comprar"
+  },
+  {
+   "linea": "Top 2026 · Nº 32",
+   "titulo": [
+    "Club de Nuit Maleka"
+   ],
+   "tam_titulo": 0.75,
+   "bajada": "Frutal y empolvado",
+   "notas": [
+    [
+     "Salida",
+     [
+      "Lichi",
+      "Bergamota",
+      "Pimienta rosa"
+     ]
+    ],
+    [
+     "Corazón",
+     [
+      "Iris"
+     ]
+    ],
+    [
+     "Fondo",
+     [
+      "Praliné",
+      "Sándalo",
+      "Ambroxan"
+     ]
+    ]
+   ],
+   "productos": [
+    {
+     "foto": "recortes/maleka.png",
+     "nombre": "Maleka",
+     "detalle": "Armaf · Eau de Parfum",
+     "escala": 1.2
+    }
+   ],
+   "cta": "Link en la bio para comprar"
+  },
+  {
+   "linea": "Top 2026 · Nº 33",
+   "titulo": [
+    "Purple Melancholia"
+   ],
+   "tam_titulo": 0.8,
+   "bajada": "Floral cálido",
+   "notas": [
+    [
+     "Salida",
+     [
+      "Ciruela"
+     ]
+    ],
+    [
+     "Corazón",
+     [
+      "Osmanto",
+      "Jazmín"
+     ]
+    ],
+    [
+     "Fondo",
+     [
+      "Vainilla",
+      "Cashmeran",
+      "Guayaco"
+     ]
+    ]
+   ],
+   "productos": [
+    {
+     "foto": "recortes/purple-melancholia.png",
+     "nombre": "Purple Melancholia",
+     "detalle": "Valentino · Donna Born in Roma EDP",
+     "escala": 1.2
+    }
+   ],
+   "cta": "Link en la bio para comprar"
+  },
+  {
+   "linea": "Top 2026 · Nº 34",
+   "titulo": [
+    "Libre Santal Couture"
+   ],
+   "tam_titulo": 0.72,
+   "bajada": "Floral amaderado",
+   "notas": [
+    [
+     "Salida",
+     [
+      "Mandarina",
+      "Limón",
+      "Cardamomo"
+     ]
+    ],
+    [
+     "Corazón",
+     [
+      "Lavanda",
+      "Azahar"
+     ]
+    ],
+    [
+     "Fondo",
+     [
+      "Sándalo",
+      "Vainilla",
+      "Cedro"
+     ]
+    ]
+   ],
+   "productos": [
+    {
+     "foto": "recortes/libre-santal.png",
+     "nombre": "Santal Couture",
+     "detalle": "Yves Saint Laurent · Eau de Parfum",
+     "escala": 1.2
+    }
+   ],
+   "cta": "Link en la bio para comprar"
+  },
+  {
+   "linea": "Top 2026 · Nº 35",
+   "titulo": [
+    "Sì Intense"
+   ],
+   "tam_titulo": 1.0,
+   "bajada": "Chipre ambarado",
+   "notas": [
+    [
+     "Salida",
+     [
+      "Néctar de casis"
+     ]
+    ],
+    [
+     "Corazón",
+     [
+      "Rosa damascena",
+      "Davana"
+     ]
+    ],
+    [
+     "Fondo",
+     [
+      "Vainilla bourbon",
+      "Té negro"
+     ]
+    ]
+   ],
+   "productos": [
+    {
+     "foto": "recortes/si-intense.png",
+     "nombre": "Sì Intense",
+     "detalle": "Giorgio Armani · Eau de Parfum Intense",
+     "escala": 1.2
+    }
+   ],
+   "cta": "Link en la bio para comprar"
   }
  ]
 }
