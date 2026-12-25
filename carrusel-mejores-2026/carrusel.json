@@ -1476,6 +1476,205 @@
     }
    ],
    "cta": "Link en la bio para comprar"
+  },
+  {
+   "linea": "Top 2026 · Nº 36",
+   "titulo": [
+    "Divine Couture"
+   ],
+   "tam_titulo": 0.9,
+   "bajada": "Frutal y goloso",
+   "notas": [
+    [
+     "Salida",
+     [
+      "Frambuesa"
+     ]
+    ],
+    [
+     "Corazón",
+     [
+      "Merengue"
+     ]
+    ],
+    [
+     "Fondo",
+     [
+      "Benjuí"
+     ]
+    ]
+   ],
+   "productos": [
+    {
+     "foto": "recortes/divine-couture.png",
+     "nombre": "Divine Couture",
+     "detalle": "Jean Paul Gaultier · Eau de Parfum",
+     "escala": 1.2
+    }
+   ],
+   "cta": "Link en la bio para comprar"
+  },
+  {
+   "linea": "Top 2026 · Nº 37",
+   "titulo": [
+    "Flora Gorgeous Orchid"
+   ],
+   "tam_titulo": 0.7,
+   "bajada": "Floral goloso",
+   "notas": [
+    [
+     "Salida",
+     [
+      "Acorde salino"
+     ]
+    ],
+    [
+     "Corazón",
+     [
+      "Orquídea de vainilla"
+     ]
+    ],
+    [
+     "Fondo",
+     [
+      "Cacao oscuro"
+     ]
+    ]
+   ],
+   "productos": [
+    {
+     "foto": "recortes/flora-orchid.png",
+     "nombre": "Gorgeous Orchid",
+     "detalle": "Gucci · Eau de Parfum Intense",
+     "escala": 1.2
+    }
+   ],
+   "cta": "Link en la bio para comprar"
+  },
+  {
+   "linea": "Top 2026 · Nº 38",
+   "titulo": [
+    "Paradoxe Intense"
+   ],
+   "tam_titulo": 0.85,
+   "bajada": "Floral ambarado",
+   "notas": [
+    [
+     "Salida",
+     [
+      "Bergamota",
+      "Neroli",
+      "Pera"
+     ]
+    ],
+    [
+     "Corazón",
+     [
+      "Jazmín",
+      "Acorde de musgo"
+     ]
+    ],
+    [
+     "Fondo",
+     [
+      "Vainilla",
+      "Ámbar",
+      "Almizcle blanco"
+     ]
+    ]
+   ],
+   "productos": [
+    {
+     "foto": "recortes/paradoxe-intense.png",
+     "nombre": "Paradoxe Intense",
+     "detalle": "Prada · Eau de Parfum Intense",
+     "escala": 1.2
+    }
+   ],
+   "cta": "Link en la bio para comprar"
+  },
+  {
+   "linea": "Top 2026 · Nº 39",
+   "titulo": [
+    "Chance Eau Splendide"
+   ],
+   "tam_titulo": 0.75,
+   "bajada": "Floral luminoso",
+   "notas": [
+    [
+     "Salida",
+     [
+      "Frambuesa"
+     ]
+    ],
+    [
+     "Corazón",
+     [
+      "Geranio rosa",
+      "Rosa",
+      "Violeta"
+     ]
+    ],
+    [
+     "Fondo",
+     [
+      "Iris",
+      "Cedro",
+      "Almizcle blanco"
+     ]
+    ]
+   ],
+   "productos": [
+    {
+     "foto": "recortes/chance-splendide.png",
+     "nombre": "Eau Splendide",
+     "detalle": "Chanel · Eau de Parfum",
+     "escala": 1.2
+    }
+   ],
+   "cta": "Link en la bio para comprar"
+  },
+  {
+   "linea": "Top 2026 · Nº 40",
+   "titulo": [
+    "La Vie Est Belle"
+   ],
+   "tam_titulo": 0.85,
+   "bajada": "Floral goloso",
+   "notas": [
+    [
+     "Salida",
+     [
+      "Grosella negra",
+      "Pera"
+     ]
+    ],
+    [
+     "Corazón",
+     [
+      "Iris",
+      "Jazmín",
+      "Azahar"
+     ]
+    ],
+    [
+     "Fondo",
+     [
+      "Praliné",
+      "Vainilla",
+      "Pachulí"
+     ]
+    ]
+   ],
+   "productos": [
+    {
+     "foto": "recortes/vie-est-belle.png",
+     "nombre": "La Vie Est Belle",
+     "detalle": "Lancôme · Eau de Parfum",
+     "escala": 1.2
+    }
+   ],
+   "cta": "Link en la bio para comprar"
   }
  ]
 }
