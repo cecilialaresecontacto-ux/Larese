@@ -1,0 +1,241 @@
+{
+ "formato": "post",
+ "slides": [
+  {
+   "linea": "Top 5 de Larese Store",
+   "titulo": [
+    "Las mejores",
+    "fragancias 2026"
+   ],
+   "bajada": "Deslizá y descubrí nuestras favoritas",
+   "productos": [
+    {
+     "foto": "recortes/club-de-nuit-woman.png"
+    },
+    {
+     "foto": "recortes/hawas-diva.png"
+    },
+    {
+     "foto": "recortes/shiyaaka-snow.png"
+    },
+    {
+     "foto": "recortes/eau-essentielle.png"
+    },
+    {
+     "foto": "recortes/eladaria.png"
+    }
+   ],
+   "cta": "Link en la bio para comprar"
+  },
+  {
+   "linea": "Top 2026 · Nº 1",
+   "titulo": [
+    "Club de Nuit Woman"
+   ],
+   "bajada": "Frutal y floral",
+   "notas": [
+    [
+     "Salida",
+     [
+      "Naranja",
+      "Pomelo",
+      "Durazno"
+     ]
+    ],
+    [
+     "Corazón",
+     [
+      "Rosa",
+      "Geranio",
+      "Lichi"
+     ]
+    ],
+    [
+     "Fondo",
+     [
+      "Pachulí",
+      "Vainilla",
+      "Almizcle"
+     ]
+    ]
+   ],
+   "productos": [
+    {
+     "foto": "recortes/club-de-nuit-woman.png",
+     "nombre": "Club de Nuit Woman",
+     "detalle": "Armaf · Extrait de Parfum",
+     "escala": 1.15
+    }
+   ],
+   "cta": "Link en la bio para comprar",
+   "tam_titulo": 0.72
+  },
+  {
+   "linea": "Top 2026 · Nº 2",
+   "titulo": [
+    "Hawas Diva"
+   ],
+   "bajada": "Dulce y seductor",
+   "notas": [
+    [
+     "Salida",
+     [
+      "Frutos rojos",
+      "Ruibarbo",
+      "Lichi"
+     ]
+    ],
+    [
+     "Corazón",
+     [
+      "Rosa",
+      "Incienso",
+      "Cedro"
+     ]
+    ],
+    [
+     "Fondo",
+     [
+      "Vainilla",
+      "Ámbar gris",
+      "Almizcle"
+     ]
+    ]
+   ],
+   "productos": [
+    {
+     "foto": "recortes/hawas-diva.png",
+     "nombre": "Hawas Diva",
+     "detalle": "Rasasi · Eau de Parfum",
+     "escala": 1.2
+    }
+   ],
+   "cta": "Link en la bio para comprar",
+   "tam_titulo": 1.0
+  },
+  {
+   "linea": "Top 2026 · Nº 3",
+   "titulo": [
+    "Shiyaaka Snow"
+   ],
+   "bajada": "Fresco y especiado",
+   "notas": [
+    [
+     "Salida",
+     [
+      "Bergamota",
+      "Mandarina"
+     ]
+    ],
+    [
+     "Corazón",
+     [
+      "Neroli",
+      "Nuez moscada",
+      "Pimienta rosa"
+     ]
+    ],
+    [
+     "Fondo",
+     [
+      "Cardamomo",
+      "Vetiver"
+     ]
+    ]
+   ],
+   "productos": [
+    {
+     "foto": "recortes/shiyaaka-snow.png",
+     "nombre": "Shiyaaka Snow",
+     "detalle": "Khadlaj · Eau de Parfum",
+     "escala": 1.15
+    }
+   ],
+   "cta": "Link en la bio para comprar",
+   "tam_titulo": 0.85
+  },
+  {
+   "linea": "Top 2026 · Nº 4",
+   "titulo": [
+    "Eau Essentielle"
+   ],
+   "bajada": "Fresco y floral",
+   "notas": [
+    [
+     "Salida",
+     [
+      "Pera",
+      "Bergamota"
+     ]
+    ],
+    [
+     "Corazón",
+     [
+      "Jazmín",
+      "Azahar"
+     ]
+    ],
+    [
+     "Fondo",
+     [
+      "Cedro",
+      "Almizcle"
+     ]
+    ]
+   ],
+   "productos": [
+    {
+     "foto": "recortes/eau-essentielle.png",
+     "nombre": "Eau Essentielle",
+     "detalle": "Issey Miyake · Eau de Parfum",
+     "escala": 1.2
+    }
+   ],
+   "cta": "Link en la bio para comprar",
+   "tam_titulo": 0.8
+  },
+  {
+   "linea": "Top 2026 · Nº 5",
+   "titulo": [
+    "Eladaria"
+   ],
+   "bajada": "Floral y empolvado",
+   "notas": [
+    [
+     "Salida",
+     [
+      "Mandarina",
+      "Bergamota",
+      "Pimienta rosa"
+     ]
+    ],
+    [
+     "Corazón",
+     [
+      "Rosa",
+      "Peonía",
+      "Lirio del valle"
+     ]
+    ],
+    [
+     "Fondo",
+     [
+      "Almizcle",
+      "Vainilla",
+      "Madera de cachemira"
+     ]
+    ]
+   ],
+   "productos": [
+    {
+     "foto": "recortes/eladaria.png",
+     "nombre": "Eladaria",
+     "detalle": "Creed · Eau de Parfum",
+     "escala": 1.22
+    }
+   ],
+   "cta": "Link en la bio para comprar",
+   "tam_titulo": 1.0
+  }
+ ]
+}

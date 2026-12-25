@@ -349,8 +349,9 @@ def slide(s, formato, base):
     giros = [-4, 3, -2, 4]
     for i, p in enumerate(prods):
         pcx = margen + col * (i + 0.5) + p.get("dx", 0)
-        pildora(img, pcx, base_y + m["nombre"] * 0.4, p["nombre"].upper(), m["nombre"], giros[i % 4],
-                ancho_max=col + 10)
+        if p.get("nombre"):
+            pildora(img, pcx, base_y + m["nombre"] * 0.4, p["nombre"].upper(), m["nombre"], giros[i % 4],
+                    ancho_max=col + 10)
         yy = base_y + m["nombre"] * 2.0
         d = ImageDraw.Draw(img)
         if p.get("detalle"):
