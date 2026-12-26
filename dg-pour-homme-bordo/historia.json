@@ -1,0 +1,57 @@
+{
+ "formato": "historia",
+ "slides": [
+  {
+   "linea": "Dolce & Gabbana · Para él",
+   "titulo": [
+    "Pour Homme"
+   ],
+   "bajada": "Eau de Toilette · Sellado",
+   "acordes": [
+    [
+     "aromático",
+     "#37A089",
+     100
+    ],
+    [
+     "cítrico",
+     "#F3F58A",
+     86
+    ],
+    [
+     "lavanda",
+     "#9B7FD4",
+     72
+    ],
+    [
+     "cálido especiado",
+     "#C8452E",
+     62
+    ],
+    [
+     "amaderado",
+     "#774414",
+     54
+    ],
+    [
+     "tabaco",
+     "#8A5A2B",
+     44
+    ]
+   ],
+   "productos": [
+    {
+     "foto": "notas-recorte.png",
+     "nombre": "Sellado",
+     "precio": 310000,
+     "escala": 1.16,
+     "sin_borde": true
+    }
+   ],
+   "pildoras": [],
+   "cta": "Pedí el tuyo por WhatsApp",
+   "tam_acordes": 0.72,
+   "tam_titulo": 0.95
+  }
+ ]
+}

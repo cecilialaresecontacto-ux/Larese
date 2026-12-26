@@ -1,0 +1,44 @@
+{
+ "formato": "post",
+ "etiqueta": "Tester original · Para él",
+ "titulo": "Pour Homme",
+ "subtitulo": "Dolce & Gabbana · Eau de Toilette",
+ "precio": 269200,
+ "imagen": "notas-recorte.png",
+ "cta": "¡Pedí el tuyo!",
+ "acordes": [
+  [
+   "aromático",
+   "#37A089",
+   100
+  ],
+  [
+   "cítrico",
+   "#F3F58A",
+   86
+  ],
+  [
+   "lavanda",
+   "#9B7FD4",
+   72
+  ],
+  [
+   "cálido especiado",
+   "#C8452E",
+   62
+  ],
+  [
+   "amaderado",
+   "#774414",
+   54
+  ],
+  [
+   "tabaco",
+   "#8A5A2B",
+   44
+  ]
+ ],
+ "ancho_producto": 0.6,
+ "descuento": "TESTER",
+ "sello_lado": "izquierda"
+}
