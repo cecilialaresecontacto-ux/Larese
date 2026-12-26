@@ -22,11 +22,15 @@ FILAS = [  # atrás, medio, adelante: (frascos, alto, base_y)
 ]
 
 
-def main(salida, filas=FILAS, linea="TOP 15 DE LARESE STORE", boton="Deslizá y descubrí las 15"):
+def main(salida, filas=FILAS, linea="TOP 15 DE LARESE STORE", boton="Deslizá y descubrí las 15", formato="post"):
+    H = 1920 if formato == "historia" else 1350
+    dy = 170 if formato == "historia" else 0  # zona segura de historias
+    if formato == "historia":
+        filas = [(f[0], f[1] * 1.35, f[2] * 1.47 - 95) + tuple(f[3:]) for f in filas]
     img = g.fondo_granate(W, H)
     # resplandor cálido detrás de los frascos
     luz = Image.new("L", (W, H), 0)
-    ImageDraw.Draw(luz).ellipse((90, 560, 990, 1200), fill=120)
+    ImageDraw.Draw(luz).ellipse((90, 560 + dy, 990, 1200 + dy * 2.6), fill=120)
     luz = luz.filter(ImageFilter.GaussianBlur(120))
     capa = Image.new("RGBA", (W, H), (190, 70, 70, 0))
     capa.putalpha(luz)
@@ -35,10 +39,10 @@ def main(salida, filas=FILAS, linea="TOP 15 DE LARESE STORE", boton="Deslizá y 
     d = ImageDraw.Draw(img)
     cx = W / 2
     m = cp.logo_mascara("texto", 190)
-    img.alpha_composite(cp.capa_color(m, (255, 255, 255), 1.0), (int(cx - m.width / 2), 48))
+    img.alpha_composite(cp.capa_color(m, (255, 255, 255), 1.0), (int(cx - m.width / 2), 48 + dy))
     f = cp.fuente(24, "Medium")
-    g.espaciado(d, cx, 140, linea, f, g.ROSADO, 8)
-    y = 185
+    g.espaciado(d, cx, 140 + dy, linea, f, g.ROSADO, 8)
+    y = 185 + dy
     for linea in ["LAS MEJORES", "FRAGANCIAS"]:
         ft = g.cinzel(98)
         cp.txt(d, cx, y, linea, ft, g.CREMA, esp=2)
@@ -67,8 +71,12 @@ def main(salida, filas=FILAS, linea="TOP 15 DE LARESE STORE", boton="Deslizá y 
             dr.point((margen + k, base + 6), fill=g.ROSADO + (int(150 * (1 - t ** 2)),))
         img.alpha_composite(rep)
 
-    g.boton_blanco(img, cx, 1162, boton, 32)
-    g.pie(img, 1270, 26)
+    if formato == "historia":
+        g.boton_blanco(img, cx, 1590, boton, 34)
+        g.pie(img, 1705, 28)
+    else:
+        g.boton_blanco(img, cx, 1162, boton, 32)
+        g.pie(img, 1270, 26)
     img.convert("RGB").save(salida)
 
 
