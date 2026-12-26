@@ -1878,6 +1878,208 @@
     }
    ],
    "cta": "Link en la bio para comprar"
+  },
+  {
+   "linea": "Top 2026 · Nº 46",
+   "titulo": [
+    "Vendetta Donna"
+   ],
+   "tam_titulo": 0.85,
+   "bajada": "Floral solar",
+   "notas": [
+    [
+     "Salida",
+     [
+      "Naranja roja",
+      "Notas salinas"
+     ]
+    ],
+    [
+     "Corazón",
+     [
+      "Tuberosa"
+     ]
+    ],
+    [
+     "Fondo",
+     [
+      "Sándalo"
+     ]
+    ]
+   ],
+   "productos": [
+    {
+     "foto": "recortes/vendetta-donna.png",
+     "nombre": "Vendetta Donna",
+     "detalle": "Valentino · Eau de Parfum",
+     "escala": 1.2
+    }
+   ],
+   "cta": "Link en la bio para comprar"
+  },
+  {
+   "linea": "Top 2026 · Nº 47",
+   "titulo": [
+    "Libre Le Parfum"
+   ],
+   "tam_titulo": 0.8,
+   "bajada": "Floral ambarado",
+   "notas": [
+    [
+     "Salida",
+     [
+      "Bergamota",
+      "Jengibre",
+      "Azafrán"
+     ]
+    ],
+    [
+     "Corazón",
+     [
+      "Azahar",
+      "Lavanda"
+     ]
+    ],
+    [
+     "Fondo",
+     [
+      "Vainilla",
+      "Miel",
+      "Vetiver"
+     ]
+    ]
+   ],
+   "productos": [
+    {
+     "foto": "recortes/libre-rojo.png",
+     "nombre": "Le Parfum",
+     "detalle": "Yves Saint Laurent · Le Parfum",
+     "escala": 1.2
+    }
+   ],
+   "cta": "Link en la bio para comprar"
+  },
+  {
+   "linea": "Top 2026 · Nº 48",
+   "titulo": [
+    "Bal d'Afrique Absolu"
+   ],
+   "tam_titulo": 0.75,
+   "bajada": "Cítrico y almizclado",
+   "notas": [
+    [
+     "Salida",
+     [
+      "Bergamota",
+      "Limón",
+      "Casis"
+     ]
+    ],
+    [
+     "Corazón",
+     [
+      "Almizcle",
+      "Praliné",
+      "Violeta"
+     ]
+    ],
+    [
+     "Fondo",
+     [
+      "Cedro",
+      "Vetiver",
+      "Ámbar negro"
+     ]
+    ]
+   ],
+   "productos": [
+    {
+     "foto": "recortes/bal-dafrique.png",
+     "nombre": "Bal d'Afrique",
+     "detalle": "Byredo · Absolu de Parfum",
+     "escala": 1.2
+    }
+   ],
+   "cta": "Link en la bio para comprar"
+  },
+  {
+   "linea": "Top 2026 · Nº 49",
+   "titulo": [
+    "Devotion"
+   ],
+   "tam_titulo": 1.0,
+   "bajada": "Floral goloso",
+   "notas": [
+    [
+     "Salida",
+     [
+      "Limón confitado"
+     ]
+    ],
+    [
+     "Corazón",
+     [
+      "Azahar"
+     ]
+    ],
+    [
+     "Fondo",
+     [
+      "Vainilla",
+      "Notas cremosas"
+     ]
+    ]
+   ],
+   "productos": [
+    {
+     "foto": "recortes/devotion.png",
+     "nombre": "Devotion",
+     "detalle": "Dolce & Gabbana · Eau de Parfum",
+     "escala": 1.2
+    }
+   ],
+   "cta": "Link en la bio para comprar"
+  },
+  {
+   "linea": "Top 2026 · Nº 50",
+   "titulo": [
+    "La Vie Est Belle L'Elixir"
+   ],
+   "tam_titulo": 0.65,
+   "bajada": "Frutal y goloso",
+   "notas": [
+    [
+     "Salida",
+     [
+      "Frambuesa",
+      "Bergamota"
+     ]
+    ],
+    [
+     "Corazón",
+     [
+      "Hoja de violeta",
+      "Rosa"
+     ]
+    ],
+    [
+     "Fondo",
+     [
+      "Manteca de cacao",
+      "Cuero",
+      "Cedro"
+     ]
+    ]
+   ],
+   "productos": [
+    {
+     "foto": "recortes/vie-elixir.png",
+     "nombre": "L'Elixir",
+     "detalle": "Lancôme · Eau de Parfum",
+     "escala": 1.2
+    }
+   ],
+   "cta": "Link en la bio para comprar"
   }
  ]
 }

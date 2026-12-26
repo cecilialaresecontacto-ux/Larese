@@ -107,7 +107,15 @@ LOTE9 = [
     (["miss-dior", "her-parfum"], 290, 1095, 220),
 ]
 
+LOTE10 = [
+    (["devotion", "libre-rojo", "vie-elixir"], 280, 838, 150),
+    (["vendetta-donna", "bal-dafrique"], 280, 1095, 220),
+]
+
 if __name__ == "__main__":
+    if len(sys.argv) > 2 and sys.argv[2] == "lote10":
+        main(sys.argv[1], LOTE10, "TOP 2026 DE LARESE STORE", "Deslizá y descubrí cada uno")
+        sys.exit()
     if len(sys.argv) > 2 and sys.argv[2] == "lote9":
         main(sys.argv[1], LOTE9, "TOP 2026 DE LARESE STORE", "Deslizá y descubrí cada uno")
         sys.exit()
