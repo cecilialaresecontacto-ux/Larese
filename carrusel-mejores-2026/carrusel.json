@@ -1675,6 +1675,209 @@
     }
    ],
    "cta": "Link en la bio para comprar"
+  },
+  {
+   "linea": "Top 2026 · Nº 41",
+   "titulo": [
+    "Libre Le Parfum"
+   ],
+   "tam_titulo": 0.8,
+   "bajada": "Floral ambarado",
+   "notas": [
+    [
+     "Salida",
+     [
+      "Azafrán",
+      "Jengibre",
+      "Mandarina"
+     ]
+    ],
+    [
+     "Corazón",
+     [
+      "Azahar",
+      "Lavanda"
+     ]
+    ],
+    [
+     "Fondo",
+     [
+      "Vainilla",
+      "Miel",
+      "Haba tonka"
+     ]
+    ]
+   ],
+   "productos": [
+    {
+     "foto": "recortes/libre-le-parfum.png",
+     "nombre": "Le Parfum",
+     "detalle": "Yves Saint Laurent · Le Parfum",
+     "escala": 1.2
+    }
+   ],
+   "cta": "Link en la bio para comprar"
+  },
+  {
+   "linea": "Top 2026 · Nº 42",
+   "titulo": [
+    "Her Parfum"
+   ],
+   "tam_titulo": 1.0,
+   "bajada": "Frutal y goloso",
+   "notas": [
+    [
+     "Salida",
+     [
+      "Cereza",
+      "Pera"
+     ]
+    ],
+    [
+     "Corazón",
+     [
+      "Ámbar",
+      "Fresia",
+      "Crema batida"
+     ]
+    ],
+    [
+     "Fondo",
+     [
+      "Vainilla",
+      "Musgo",
+      "Almizcle"
+     ]
+    ]
+   ],
+   "productos": [
+    {
+     "foto": "recortes/her-parfum.png",
+     "nombre": "Her Parfum",
+     "detalle": "Burberry · Parfum",
+     "escala": 1.2
+    }
+   ],
+   "cta": "Link en la bio para comprar"
+  },
+  {
+   "linea": "Top 2026 · Nº 43",
+   "titulo": [
+    "Miss Dior"
+   ],
+   "tam_titulo": 1.0,
+   "bajada": "Chipre floral",
+   "notas": [
+    [
+     "Salida",
+     [
+      "Palo de rosa"
+     ]
+    ],
+    [
+     "Corazón",
+     [
+      "Rosa centifolia",
+      "Pachulí"
+     ]
+    ],
+    [
+     "Fondo",
+     [
+      "Sándalo",
+      "Vainilla",
+      "Haba tonka"
+     ]
+    ]
+   ],
+   "productos": [
+    {
+     "foto": "recortes/miss-dior.png",
+     "nombre": "Miss Dior",
+     "detalle": "Dior · Eau de Parfum",
+     "escala": 1.2
+    }
+   ],
+   "cta": "Link en la bio para comprar"
+  },
+  {
+   "linea": "Top 2026 · Nº 44",
+   "titulo": [
+    "La Bomba Intensa"
+   ],
+   "tam_titulo": 0.85,
+   "bajada": "Frutal y floral",
+   "notas": [
+    [
+     "Salida",
+     [
+      "Bayas silvestres",
+      "Frambuesa",
+      "Bergamota"
+     ]
+    ],
+    [
+     "Corazón",
+     [
+      "Orquídea",
+      "Azahar"
+     ]
+    ],
+    [
+     "Fondo",
+     [
+      "Ámbar rojo",
+      "Pachulí"
+     ]
+    ]
+   ],
+   "productos": [
+    {
+     "foto": "recortes/bomba-intensa.png",
+     "nombre": "La Bomba Intensa",
+     "detalle": "Carolina Herrera · Eau de Parfum",
+     "escala": 1.2
+    }
+   ],
+   "cta": "Link en la bio para comprar"
+  },
+  {
+   "linea": "Top 2026 · Nº 45",
+   "titulo": [
+    "Goddess Amber Vanilla"
+   ],
+   "tam_titulo": 0.7,
+   "bajada": "Ambarado y goloso",
+   "notas": [
+    [
+     "Salida",
+     [
+      "Lavanda",
+      "Jarabe de arce"
+     ]
+    ],
+    [
+     "Corazón",
+     [
+      "Cuatro vainillas"
+     ]
+    ],
+    [
+     "Fondo",
+     [
+      "Ámbar"
+     ]
+    ]
+   ],
+   "productos": [
+    {
+     "foto": "recortes/goddess-amber.png",
+     "nombre": "Amber Vanilla",
+     "detalle": "Burberry · Eau de Parfum Intense",
+     "escala": 1.2
+    }
+   ],
+   "cta": "Link en la bio para comprar"
   }
  ]
 }
