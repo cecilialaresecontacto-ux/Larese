@@ -1,0 +1,57 @@
+{
+ "formato": "historia",
+ "slides": [
+  {
+   "linea": "Calvin Klein · Para ella",
+   "titulo": [
+    "Eternity"
+   ],
+   "bajada": "Eau de Parfum · Sellado",
+   "acordes": [
+    [
+     "floral blanco",
+     "#F2EFE6",
+     100
+    ],
+    [
+     "floral",
+     "#FF6FA0",
+     84
+    ],
+    [
+     "fresco",
+     "#9AD8E0",
+     70
+    ],
+    [
+     "cítrico",
+     "#F3F58A",
+     60
+    ],
+    [
+     "amaderado",
+     "#774414",
+     50
+    ],
+    [
+     "almizclado",
+     "#E6E1F0",
+     42
+    ]
+   ],
+   "productos": [
+    {
+     "foto": "notas-recorte.png",
+     "nombre": "Sellado",
+     "precio": 242000,
+     "escala": 1.16,
+     "sin_borde": true
+    }
+   ],
+   "pildoras": [],
+   "cta": "Pedí el tuyo por WhatsApp",
+   "tam_acordes": 0.72,
+   "tam_titulo": 1.0
+  }
+ ]
+}

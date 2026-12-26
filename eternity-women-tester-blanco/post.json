@@ -1,0 +1,44 @@
+{
+ "formato": "post",
+ "etiqueta": "Tester original · Para ella",
+ "titulo": "Eternity",
+ "subtitulo": "Calvin Klein · Eau de Parfum",
+ "precio": 192000,
+ "imagen": "notas-recorte.png",
+ "cta": "¡Pedí el tuyo!",
+ "acordes": [
+  [
+   "floral blanco",
+   "#F2EFE6",
+   100
+  ],
+  [
+   "floral",
+   "#FF6FA0",
+   84
+  ],
+  [
+   "fresco",
+   "#9AD8E0",
+   70
+  ],
+  [
+   "cítrico",
+   "#F3F58A",
+   60
+  ],
+  [
+   "amaderado",
+   "#774414",
+   50
+  ],
+  [
+   "almizclado",
+   "#E6E1F0",
+   42
+  ]
+ ],
+ "ancho_producto": 0.6,
+ "descuento": "TESTER",
+ "sello_lado": "izquierda"
+}
