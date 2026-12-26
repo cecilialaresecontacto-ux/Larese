@@ -1,0 +1,43 @@
+{
+ "formato": "historia",
+ "etiqueta": "Tester original · Para ella",
+ "titulo": "Coco Mademoiselle",
+ "subtitulo": "Chanel · Eau de Parfum",
+ "precio": 832000,
+ "imagen": "notas-recorte.png",
+ "cta": "¡Pedí el tuyo!",
+ "acordes": [
+  [
+   "floral",
+   "#FF6FA0",
+   100
+  ],
+  [
+   "ámbar",
+   "#BC4D10",
+   84
+  ],
+  [
+   "terroso",
+   "#6B5B3E",
+   72
+  ],
+  [
+   "cítrico",
+   "#F3F58A",
+   62
+  ],
+  [
+   "vainilla",
+   "#F5E7C4",
+   54
+  ],
+  [
+   "amaderado",
+   "#774414",
+   44
+  ]
+ ],
+ "alto_acordes": 0.72,
+ "descuento": "TESTER"
+}
