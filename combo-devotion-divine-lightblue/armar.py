@@ -36,8 +36,8 @@ def gs(v):
 def armar(fmt):
     h = 1920 if fmt == "historia" else 1350
     w = 1080
-    k = 1.0
-    dy = 205 if fmt == "historia" else 0
+    tienda = fmt == "tienda"  # para la web: sin botón ni pie, frascos grandes y poco margen
+    dy = 205 if fmt == "historia" else (-20 if tienda else 0)
     img = Image.new("RGBA", (w, h), (255, 255, 255, 255))
     cx = w / 2
     d = ImageDraw.Draw(img)
@@ -53,7 +53,7 @@ def armar(fmt):
     y += cp.alto_linea(ft, 1.0) + 20
 
     # frascos uno al lado del otro, misma altura, con sombra
-    alto = 540 if fmt == "historia" else 385
+    alto = 540 if fmt == "historia" else (565 if tienda else 385)
     prods = []
     for foto, _ in PRODUCTOS:
         p = Image.open(os.path.join(AQUI, foto)).convert("RGBA")
@@ -61,8 +61,9 @@ def armar(fmt):
         prods.append(p)
     gap = 18
     total = sum(p.width for p in prods) + gap * (len(prods) - 1)
-    if total > w * 0.84:
-        f = w * 0.84 / total
+    lim = 0.96 if tienda else 0.84
+    if total > w * lim:
+        f = w * lim / total
         prods = [p.resize((int(p.width * f), int(p.height * f)), Image.LANCZOS) for p in prods]
         total = sum(p.width for p in prods) + gap * (len(prods) - 1)
     base = y + max(p.height for p in prods)
@@ -80,8 +81,8 @@ def armar(fmt):
     d = ImageDraw.Draw(img)
 
     # tabla: nombre a la izquierda, 5 ML a la derecha, líneas finas
-    x0, x1 = 90, w - 90
-    y = base + 50
+    x0, x1 = (50, w - 50) if tienda else (90, w - 90)
+    y = base + (35 if tienda else 50)
     fr = cp.fuente(28, "Light")
     fm = cp.fuente(24, "Medium")
     fila = 62
@@ -111,6 +112,11 @@ def armar(fmt):
     cp.txt(d, x1 - bw / 2, yc - cp.alto_linea(fb, 1.0) / 2 + 2, ahorro, fb, NEGRO, esp=esp)
     y = yc + 70
 
+    if tienda:
+        salida = os.path.join(AQUI, f"{NOMBRE}-{fmt}.png")
+        img.convert("RGB").save(salida)
+        print(salida, "fin en", int(y))
+        return
     # botón negro de ancho completo
     fbt = cp.fuente(24, "Medium")
     d.rectangle((x0, y, x1, y + 80), fill=NEGRO)
@@ -125,5 +131,5 @@ def armar(fmt):
 
 
 if __name__ == "__main__":
-    for f in ("post", "historia"):
+    for f in ("post", "historia", "tienda"):
         armar(f)
