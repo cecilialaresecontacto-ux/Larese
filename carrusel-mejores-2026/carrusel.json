@@ -2080,6 +2080,326 @@
     }
    ],
    "cta": "Link en la bio para comprar"
+  },
+  {
+   "linea": "Top 2026 · Nº 51",
+   "titulo": [
+    "Coco Mademoiselle Crush Absolu"
+   ],
+   "tam_titulo": 0.55,
+   "bajada": "Ambarado e intenso",
+   "notas": [
+    [
+     "Salida",
+     [
+      "Pomelo"
+     ]
+    ],
+    [
+     "Corazón",
+     [
+      "Rosa",
+      "Jazmín"
+     ]
+    ],
+    [
+     "Fondo",
+     [
+      "Pachulí",
+      "Ámbar",
+      "Vainilla",
+      "Vetiver"
+     ]
+    ]
+   ],
+   "productos": [
+    {
+     "foto": "recortes/coco-crush.png",
+     "nombre": "Crush Absolu",
+     "detalle": "Chanel · Eau de Parfum",
+     "escala": 1.2
+    }
+   ],
+   "cta": "Link en la bio para comprar"
+  },
+  {
+   "linea": "Top 2026 · Nº 52",
+   "titulo": [
+    "Valaya Exclusif"
+   ],
+   "tam_titulo": 0.85,
+   "bajada": "Floral cremoso",
+   "notas": [
+    [
+     "Salida",
+     [
+      "Almendra",
+      "Bergamota",
+      "Mandarina"
+     ]
+    ],
+    [
+     "Corazón",
+     [
+      "Azahar",
+      "Flores blancas"
+     ]
+    ],
+    [
+     "Fondo",
+     [
+      "Almizcle blanco",
+      "Sándalo",
+      "Vainilla"
+     ]
+    ]
+   ],
+   "productos": [
+    {
+     "foto": "recortes/valaya.png",
+     "nombre": "Valaya Exclusif",
+     "detalle": "Parfums de Marly · Parfum",
+     "escala": 1.2
+    }
+   ],
+   "cta": "Link en la bio para comprar"
+  },
+  {
+   "linea": "Top 2026 · Nº 53",
+   "titulo": [
+    "Miss Dior Essence"
+   ],
+   "tam_titulo": 0.85,
+   "bajada": "Frutal y amaderado",
+   "notas": [
+    [
+     "Salida",
+     [
+      "Mora",
+      "Flor de saúco"
+     ]
+    ],
+    [
+     "Corazón",
+     [
+      "Jazmín sambac"
+     ]
+    ],
+    [
+     "Fondo",
+     [
+      "Roble"
+     ]
+    ]
+   ],
+   "productos": [
+    {
+     "foto": "recortes/miss-dior-essence.png",
+     "nombre": "Essence",
+     "detalle": "Dior · Essence de Parfum",
+     "escala": 1.2
+    }
+   ],
+   "cta": "Link en la bio para comprar"
+  },
+  {
+   "linea": "Top 2026 · Nº 54",
+   "titulo": [
+    "Born in Roma Pink PP"
+   ],
+   "tam_titulo": 0.75,
+   "bajada": "Floral ambarado",
+   "notas": [
+    [
+     "Salida",
+     [
+      "Mandarina verde"
+     ]
+    ],
+    [
+     "Corazón",
+     [
+      "Azahar"
+     ]
+    ],
+    [
+     "Fondo",
+     [
+      "Vainilla bourbon"
+     ]
+    ]
+   ],
+   "productos": [
+    {
+     "foto": "recortes/pink-pp.png",
+     "nombre": "Pink PP",
+     "detalle": "Valentino · Eau de Parfum",
+     "escala": 1.2
+    }
+   ],
+   "cta": "Link en la bio para comprar"
+  },
+  {
+   "linea": "Top 2026 · Nº 55",
+   "titulo": [
+    "Good Girl Jasmine Absolute"
+   ],
+   "tam_titulo": 0.6,
+   "bajada": "Ambarado goloso",
+   "notas": [
+    [
+     "Salida",
+     [
+      "Mandarina",
+      "Grosella negra"
+     ]
+    ],
+    [
+     "Corazón",
+     [
+      "Jazmín"
+     ]
+    ],
+    [
+     "Fondo",
+     [
+      "Toffee caramelizado",
+      "Haba tonka"
+     ]
+    ]
+   ],
+   "productos": [
+    {
+     "foto": "recortes/gg-jasmine.png",
+     "nombre": "Jasmine Absolute",
+     "detalle": "Carolina Herrera · Eau de Parfum",
+     "escala": 1.2
+    }
+   ],
+   "cta": "Link en la bio para comprar"
+  },
+  {
+   "linea": "Top 2026 · Nº 56",
+   "titulo": [
+    "L'Interdit Elixir"
+   ],
+   "tam_titulo": 0.85,
+   "bajada": "Floral amaderado goloso",
+   "notas": [
+    [
+     "Salida",
+     [
+      "Cereza negra",
+      "Almendra amarga"
+     ]
+    ],
+    [
+     "Corazón",
+     [
+      "Azahar",
+      "Jazmín",
+      "Tuberosa"
+     ]
+    ],
+    [
+     "Fondo",
+     [
+      "Ron",
+      "Davana",
+      "Vainilla"
+     ]
+    ]
+   ],
+   "productos": [
+    {
+     "foto": "recortes/interdit-elixir.png",
+     "nombre": "L'Interdit Elixir",
+     "detalle": "Givenchy · Eau de Parfum",
+     "escala": 1.2
+    }
+   ],
+   "cta": "Link en la bio para comprar"
+  },
+  {
+   "linea": "Top 2026 · Nº 57",
+   "titulo": [
+    "Pure Musc Blanc"
+   ],
+   "tam_titulo": 0.85,
+   "bajada": "Almizclado y limpio",
+   "notas": [
+    [
+     "Salida",
+     [
+      "Jazmín",
+      "Acorde limpio"
+     ]
+    ],
+    [
+     "Corazón",
+     [
+      "Almizcle"
+     ]
+    ],
+    [
+     "Fondo",
+     [
+      "Cedro",
+      "Vainilla"
+     ]
+    ]
+   ],
+   "productos": [
+    {
+     "foto": "recortes/pure-musc-blanc.png",
+     "nombre": "Pure Musc Blanc",
+     "detalle": "Narciso Rodriguez · EDP Intense",
+     "escala": 1.2
+    }
+   ],
+   "cta": "Link en la bio para comprar"
+  },
+  {
+   "linea": "Top 2026 · Nº 58",
+   "titulo": [
+    "Power of You"
+   ],
+   "tam_titulo": 0.9,
+   "bajada": "Frutal y solar",
+   "notas": [
+    [
+     "Salida",
+     [
+      "Maracuyá",
+      "Naranja amarga",
+      "Limón"
+     ]
+    ],
+    [
+     "Corazón",
+     [
+      "Frangipani",
+      "Notas solares"
+     ]
+    ],
+    [
+     "Fondo",
+     [
+      "Vainilla",
+      "Benjuí",
+      "Ládano"
+     ]
+    ]
+   ],
+   "productos": [
+    {
+     "foto": "recortes/power-of-you.png",
+     "nombre": "Power of You",
+     "detalle": "Emporio Armani · Eau de Parfum",
+     "escala": 1.2
+    }
+   ],
+   "cta": "Link en la bio para comprar"
   }
  ]
 }
