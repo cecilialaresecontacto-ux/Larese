@@ -1,0 +1,44 @@
+{
+ "formato": "post",
+ "etiqueta": "Tester original · Para él",
+ "titulo": "Bleu de Chanel",
+ "subtitulo": "Chanel · L'Exclusif",
+ "precio": 1158000,
+ "imagen": "notas-recorte.png",
+ "cta": "¡Pedí el tuyo!",
+ "acordes": [
+  [
+   "amaderado",
+   "#774414",
+   100
+  ],
+  [
+   "ámbar",
+   "#BC4D10",
+   86
+  ],
+  [
+   "cuero",
+   "#5B3A29",
+   72
+  ],
+  [
+   "resinoso",
+   "#9C5B2A",
+   62
+  ],
+  [
+   "aromático",
+   "#37A089",
+   52
+  ],
+  [
+   "cítrico",
+   "#F3F58A",
+   42
+  ]
+ ],
+ "ancho_producto": 0.6,
+ "descuento": "TESTER",
+ "sello_lado": "izquierda"
+}

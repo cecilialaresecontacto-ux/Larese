@@ -1,0 +1,56 @@
+{
+ "formato": "post",
+ "slides": [
+  {
+   "linea": "Chanel · Para él",
+   "titulo": [
+    "Bleu de Chanel"
+   ],
+   "bajada": "L'Exclusif · Sellado",
+   "acordes": [
+    [
+     "amaderado",
+     "#774414",
+     100
+    ],
+    [
+     "ámbar",
+     "#BC4D10",
+     86
+    ],
+    [
+     "cuero",
+     "#5B3A29",
+     72
+    ],
+    [
+     "resinoso",
+     "#9C5B2A",
+     62
+    ],
+    [
+     "aromático",
+     "#37A089",
+     52
+    ],
+    [
+     "cítrico",
+     "#F3F58A",
+     42
+    ]
+   ],
+   "productos": [
+    {
+     "foto": "notas-recorte.png",
+     "nombre": "Sellado",
+     "precio": 1300000,
+     "escala": 1.12,
+     "sin_borde": true
+    }
+   ],
+   "pildoras": [],
+   "cta": "Pedí el tuyo por WhatsApp",
+   "tam_titulo": 0.9
+  }
+ ]
+}
