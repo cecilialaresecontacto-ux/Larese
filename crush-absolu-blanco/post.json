@@ -1,0 +1,42 @@
+{
+ "formato": "post",
+ "etiqueta": "Perfume · Para ella",
+ "titulo": "Coco Mademoiselle",
+ "subtitulo": "Chanel · Crush Absolu · Eau de Parfum",
+ "precio": 1345000,
+ "imagen": "notas-recorte.png",
+ "cta": "¡Pedí el tuyo!",
+ "acordes": [
+  [
+   "floral",
+   "#FF6FA0",
+   100
+  ],
+  [
+   "cítrico",
+   "#F3F58A",
+   82
+  ],
+  [
+   "terroso",
+   "#6B5B3E",
+   70
+  ],
+  [
+   "amaderado",
+   "#774414",
+   58
+  ],
+  [
+   "vainilla",
+   "#F5E7C4",
+   50
+  ],
+  [
+   "almizclado",
+   "#E6E1F0",
+   42
+  ]
+ ],
+ "ancho_producto": 0.6
+}
