@@ -531,7 +531,8 @@ def armar(spec):
     # fondo SIEMPRE blanco (se ignora el color de la foto o de la categoría)
     oscuro = ACENTO
 
-    img = fondo(w, h, FONDO)
+    _fc = spec.get("fondo_color")  # opcional, solo cuando la dueña pide otro color de fondo
+    img = fondo(w, h, tuple(int(_fc.lstrip("#")[i:i + 2], 16) for i in (0, 2, 4)) if _fc else FONDO)
     d = ImageDraw.Draw(img)
     cx = w / 2
 

@@ -1,0 +1,43 @@
+{
+ "formato": "post",
+ "etiqueta": "Perfume · Para ella",
+ "titulo": "Libre",
+ "subtitulo": "YSL · Flowers & Flames · EDP Florale 90 ml",
+ "precio": 945000,
+ "imagen": "notas-recorte.png",
+ "cta": "¡Pedí el tuyo!",
+ "acordes": [
+  [
+   "floral blanco",
+   "#F4F1E6",
+   100
+  ],
+  [
+   "coco",
+   "#FFF8E8",
+   84
+  ],
+  [
+   "aromático",
+   "#9C8AC8",
+   70
+  ],
+  [
+   "vainilla",
+   "#F5E7C4",
+   62
+  ],
+  [
+   "cálido",
+   "#D9A066",
+   54
+  ],
+  [
+   "solar",
+   "#F7D46B",
+   46
+  ]
+ ],
+ "ancho_producto": 0.6,
+ "fondo_color": "#E4B895"
+}

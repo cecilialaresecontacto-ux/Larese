@@ -1,0 +1,57 @@
+{
+ "formato": "historia",
+ "slides": [
+  {
+   "linea": "Yves Saint Laurent · Para ella",
+   "titulo": [
+    "Libre"
+   ],
+   "bajada": "Flowers & Flames · EDP Florale 90 ml",
+   "acordes": [
+    [
+     "floral blanco",
+     "#F4F1E6",
+     100
+    ],
+    [
+     "coco",
+     "#FFF8E8",
+     84
+    ],
+    [
+     "aromático",
+     "#9C8AC8",
+     70
+    ],
+    [
+     "vainilla",
+     "#F5E7C4",
+     62
+    ],
+    [
+     "cálido",
+     "#D9A066",
+     54
+    ],
+    [
+     "solar",
+     "#F7D46B",
+     46
+    ]
+   ],
+   "productos": [
+    {
+     "foto": "notas-recorte.png",
+     "nombre": "Flowers & Flames",
+     "precio": 945000,
+     "escala": 1.16,
+     "sin_borde": true
+    }
+   ],
+   "pildoras": [],
+   "cta": "Pedí el tuyo por WhatsApp",
+   "tam_acordes": 0.72,
+   "tam_titulo": 0.8
+  }
+ ]
+}
