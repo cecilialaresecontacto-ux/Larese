@@ -1,0 +1,144 @@
+{
+ "formato": "post",
+ "slides": [
+  {
+   "linea": "Colección para ella",
+   "titulo": [
+    "Perfumes para",
+    "tus eventos"
+   ],
+   "bajada": "Deslizá y encontrá el ideal",
+   "productos": [
+    {
+     "foto": "recortes/miss-dior.png",
+     "nombre": "Casamientos"
+    },
+    {
+     "foto": "recortes/gg-jasmine.png",
+     "nombre": "Cumpleaños"
+    },
+    {
+     "foto": "recortes/linterdit.png",
+     "nombre": "Noche"
+    }
+   ],
+   "cta": "Link en la bio para comprar"
+  },
+  {
+   "linea": "Evento 01",
+   "titulo": [
+    "Casamientos"
+   ],
+   "bajada": "Florales y elegantes",
+   "productos": [
+    {
+     "foto": "recortes/miss-dior.png",
+     "nombre": "Miss Dior",
+     "detalle": "Dior · 100 ml",
+     "precio": 925000
+    },
+    {
+     "foto": "recortes/irresistible.png",
+     "nombre": "Irresistible",
+     "detalle": "Givenchy · 80 ml",
+     "precio": 674000
+    },
+    {
+     "foto": "recortes/vie-est-belle.png",
+     "nombre": "La Vie Est Belle",
+     "detalle": "Lancôme · 100 ml",
+     "precio": 570000
+    }
+   ],
+   "cta": "Link en la bio para comprar"
+  },
+  {
+   "linea": "Evento 02",
+   "titulo": [
+    "Cumpleaños",
+    "y fiestas"
+   ],
+   "bajada": "Dulces y alegres",
+   "productos": [
+    {
+     "foto": "recortes/gg-jasmine.png",
+     "nombre": "Good Girl Jasmine",
+     "detalle": "Carolina Herrera · 80 ml",
+     "precio": 699000
+    },
+    {
+     "foto": "recortes/million-gold.png",
+     "nombre": "Million Gold",
+     "detalle": "Rabanne · 90 ml",
+     "precio": 599000
+    },
+    {
+     "foto": "recortes/la-belle.png",
+     "nombre": "La Belle",
+     "detalle": "Jean Paul Gaultier · 100 ml",
+     "precio": 589000
+    }
+   ],
+   "cta": "Link en la bio para comprar"
+  },
+  {
+   "linea": "Evento 03",
+   "titulo": [
+    "Cenas",
+    "y noches"
+   ],
+   "bajada": "Intensos y seductores",
+   "productos": [
+    {
+     "foto": "recortes/linterdit.png",
+     "nombre": "L'Interdit",
+     "detalle": "Givenchy · 80 ml",
+     "precio": 621000
+    },
+    {
+     "foto": "recortes/vie-elixir.png",
+     "nombre": "La Vie L'Elixir",
+     "detalle": "Lancôme · 100 ml",
+     "precio": 799000
+    },
+    {
+     "foto": "recortes/power-of-you.png",
+     "nombre": "Power of You",
+     "detalle": "Emporio Armani · 90 ml",
+     "precio": 890000
+    }
+   ],
+   "cta": "Link en la bio para comprar"
+  },
+  {
+   "linea": "Evento 04",
+   "titulo": [
+    "Eventos",
+    "de día"
+   ],
+   "bajada": "Frescos y luminosos",
+   "productos": [
+    {
+     "foto": "recortes/light-blue.png",
+     "nombre": "Light Blue",
+     "detalle": "Dolce&Gabbana · 100 ml",
+     "precio": 420000
+    },
+    {
+     "foto": "recortes/bright-crystal.png",
+     "nombre": "Bright Crystal",
+     "detalle": "Versace · 90 ml",
+     "precio": 416000
+    },
+    {
+     "foto": "recortes/omnia.png",
+     "nombre": "Omnia Crystalline",
+     "detalle": "Bvlgari · 100 ml",
+     "precio": 633000,
+     "escala": 1.45
+    }
+   ],
+   "cta": "Link en la bio para comprar"
+  }
+ ]
+}
