@@ -1679,23 +1679,24 @@
   {
    "linea": "Top 2026 · Nº 41",
    "titulo": [
-    "Libre Le Parfum"
+    "Libre Vanille Couture"
    ],
-   "tam_titulo": 0.8,
-   "bajada": "Floral ambarado",
+   "tam_titulo": 0.72,
+   "bajada": "Floral vainilla",
    "notas": [
     [
      "Salida",
      [
-      "Azafrán",
-      "Jengibre",
-      "Mandarina"
+      "Mandarina",
+      "Neroli",
+      "Lavandín"
      ]
     ],
     [
      "Corazón",
      [
       "Azahar",
+      "Jazmín sambac",
       "Lavanda"
      ]
     ],
@@ -1703,16 +1704,16 @@
      "Fondo",
      [
       "Vainilla",
-      "Miel",
-      "Haba tonka"
+      "Pachulí",
+      "Ron"
      ]
     ]
    ],
    "productos": [
     {
      "foto": "recortes/libre-le-parfum.png",
-     "nombre": "Le Parfum",
-     "detalle": "Yves Saint Laurent · Le Parfum",
+     "nombre": "Vanille Couture",
+     "detalle": "Yves Saint Laurent · Eau de Parfum",
      "escala": 1.2
     }
    ],
