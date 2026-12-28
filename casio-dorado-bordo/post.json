@@ -1,0 +1,23 @@
+{
+ "formato": "post",
+ "slides": [
+  {
+   "linea": "Casio · Para él",
+   "titulo": [
+    "Reloj Casio"
+   ],
+   "bajada": "Acero dorado · Esfera negra · Día y fecha",
+   "productos": [
+    {
+     "foto": "reloj.png",
+     "nombre": "Dorado",
+     "precio": 630000,
+     "escala": 1.12
+    }
+   ],
+   "pildoras": [],
+   "cta": "Pedí el tuyo por WhatsApp",
+   "tam_titulo": 0.8
+  }
+ ]
+}
