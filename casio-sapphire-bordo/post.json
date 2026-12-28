@@ -1,0 +1,23 @@
+{
+ "formato": "post",
+ "slides": [
+  {
+   "linea": "Casio · Para él",
+   "titulo": [
+    "Reloj Casio"
+   ],
+   "bajada": "Sapphire · Esfera celeste · WR 50M",
+   "productos": [
+    {
+     "foto": "reloj.png",
+     "nombre": "Esfera celeste",
+     "precio": 640000,
+     "escala": 1.12
+    }
+   ],
+   "pildoras": [],
+   "cta": "Pedí el tuyo por WhatsApp",
+   "tam_titulo": 0.8
+  }
+ ]
+}
