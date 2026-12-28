@@ -180,14 +180,14 @@ def pegar(img, capa, x, y, alfa=1.0):
 
 # ---------- escenas ----------
 
-LOGO = logo_blanco(250)
+LOGO = logo_blanco(430)
 GRUPO = grupo(600)
 FONDO_GRIS = degrade((70, 70, 72), (12, 12, 13), cx=540, cy=820, r=1250)
 
 
 def escena_intro(t):
     img = fondo_con_filas(FONDO_GRIS, "LIBRE", t)
-    pegar(img, LOGO, (W - LOGO.width) / 2, 80)
+    pegar(img, LOGO, (W - LOGO.width) / 2, 70)
     a = ease(t / 0.5)
     pegar(img, INTRO_TXT, 0, 600 + 30 * (1 - a), a)
     b = ease((t - 0.9) / 0.9)
@@ -197,7 +197,7 @@ def escena_intro(t):
 
 def escena_cartel(t):
     img = fondo_con_filas(FONDO_GRIS, "PARA ELLA", t + T_INTRO)
-    pegar(img, LOGO, (W - LOGO.width) / 2, 80)
+    pegar(img, LOGO, (W - LOGO.width) / 2, 70)
     a = ease(t / 0.4)
     pegar(img, CARTEL_TXT, 0, 820 + 30 * (1 - a), a)
     return img
@@ -219,7 +219,7 @@ def preparar_perfume(p):
         p["c_precio"] = capa_texto([(l, "Light", 28, 225, 1.4) for l in det] + [(p["precio"], "SemiBold", 62, 255, 1.2)])
     else:
         p["c_precio"] = None
-    p["y_nombre"] = 280
+    p["y_nombre"] = 320
     p["y_huele"] = p["y_nombre"] + p["c_nombre"].height + 18
     p["y_usalo"] = p["y_huele"] + p["c_huele"].height + 22
     p["y_precio"] = p["y_usalo"] + p["c_usalo"].height + 22
@@ -227,7 +227,7 @@ def preparar_perfume(p):
 
 def escena_perfume(p, t, t_abs):
     img = fondo_con_filas(p["base"], p["fondo"], t_abs)
-    pegar(img, LOGO, (W - LOGO.width) / 2, 80)
+    pegar(img, LOGO, (W - LOGO.width) / 2, 70)
     # frasco: entra desde la derecha y se acerca apenas
     a = ease(t / 0.75)
     esc = 1 + 0.035 * (t / T_PERF)
