@@ -1,0 +1,42 @@
+{
+ "formato": "post",
+ "etiqueta": "Precio mayorista",
+ "titulo": "Miss Dior",
+ "subtitulo": "Dior · Eau de Parfum 100 ml",
+ "precio": 784000,
+ "imagen": "notas-recorte.png",
+ "cta": "¡Consultá por WhatsApp!",
+ "acordes": [
+  [
+   "floral",
+   "#FF6FA0",
+   100
+  ],
+  [
+   "rosa",
+   "#F4A6B8",
+   88
+  ],
+  [
+   "cítrico",
+   "#F3F58A",
+   66
+  ],
+  [
+   "verde",
+   "#7CB342",
+   54
+  ],
+  [
+   "almizclado",
+   "#E6E1F0",
+   48
+  ],
+  [
+   "amaderado",
+   "#774414",
+   40
+  ]
+ ],
+ "ancho_producto": 0.6
+}

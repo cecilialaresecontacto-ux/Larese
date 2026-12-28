@@ -1,0 +1,56 @@
+{
+ "formato": "post",
+ "slides": [
+  {
+   "linea": "Dior · Para ella",
+   "titulo": [
+    "Miss Dior"
+   ],
+   "bajada": "Eau de Parfum · 100 ml",
+   "acordes": [
+    [
+     "floral",
+     "#FF6FA0",
+     100
+    ],
+    [
+     "rosa",
+     "#F4A6B8",
+     88
+    ],
+    [
+     "cítrico",
+     "#F3F58A",
+     66
+    ],
+    [
+     "verde",
+     "#7CB342",
+     54
+    ],
+    [
+     "almizclado",
+     "#E6E1F0",
+     48
+    ],
+    [
+     "amaderado",
+     "#774414",
+     40
+    ]
+   ],
+   "productos": [
+    {
+     "foto": "notas-recorte.png",
+     "nombre": "Miss Dior",
+     "precio": 910000,
+     "escala": 1.12,
+     "sin_borde": true
+    }
+   ],
+   "pildoras": [],
+   "cta": "Pedí el tuyo por WhatsApp",
+   "tam_titulo": 0.8
+  }
+ ]
+}
