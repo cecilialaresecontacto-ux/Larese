@@ -1,0 +1,42 @@
+{
+ "formato": "historia",
+ "etiqueta": "Perfume · Unisex",
+ "titulo": "Vibrato",
+ "subtitulo": "Sospiro · Eau de Parfum 100 ml",
+ "precio": 1216000,
+ "imagen": "notas-recorte.png",
+ "cta": "¡Pedí el tuyo!",
+ "acordes": [
+  [
+   "cítrico",
+   "#F3F58A",
+   100
+  ],
+  [
+   "aromático",
+   "#37A089",
+   84
+  ],
+  [
+   "floral",
+   "#FF8FB0",
+   70
+  ],
+  [
+   "amaderado",
+   "#774414",
+   62
+  ],
+  [
+   "almizclado",
+   "#E6E1F0",
+   52
+  ],
+  [
+   "ámbar",
+   "#BC4D10",
+   44
+  ]
+ ],
+ "alto_acordes": 0.72
+}
