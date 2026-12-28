@@ -1,0 +1,56 @@
+{
+ "formato": "post",
+ "slides": [
+  {
+   "linea": "Sospiro · Unisex",
+   "titulo": [
+    "Vibrato"
+   ],
+   "bajada": "Eau de Parfum · 100 ml",
+   "acordes": [
+    [
+     "cítrico",
+     "#F3F58A",
+     100
+    ],
+    [
+     "aromático",
+     "#37A089",
+     84
+    ],
+    [
+     "floral",
+     "#FF8FB0",
+     70
+    ],
+    [
+     "amaderado",
+     "#774414",
+     62
+    ],
+    [
+     "almizclado",
+     "#E6E1F0",
+     52
+    ],
+    [
+     "ámbar",
+     "#BC4D10",
+     44
+    ]
+   ],
+   "productos": [
+    {
+     "foto": "notas-recorte.png",
+     "nombre": "Vibrato",
+     "precio": 1398000,
+     "escala": 1.12,
+     "sin_borde": true
+    }
+   ],
+   "pildoras": [],
+   "cta": "Pedí el tuyo por WhatsApp",
+   "tam_titulo": 0.8
+  }
+ ]
+}
