@@ -14,30 +14,38 @@ W, H, FPS = 1080, 1920, 30
 AUDIO = os.environ.get("REEL_AUDIO", "")  # pista de audio opcional (la del reel de referencia)
 
 PERFUMES = [
-    dict(foto="edp", fondo="EAU DE PARFUM", titulo=["Eau de", "Parfum"],
+    dict(foto="edp", fondo="EAU DE PARFUM", titulo=["Eau de", "Parfum"], dur=7.1, t_huele=1.7, t_usalo=5.3,
          centro=(150, 118, 58), borde=(26, 19, 8),
          huele="Lavanda, mandarina y azahar, con fondo de vainilla",
          usalo="Todos los días y en la oficina",
          detalle="", precio=""),
-    dict(foto="intense", fondo="INTENSE", titulo=["Intense"],
+    dict(foto="intense", fondo="INTENSE", titulo=["Intense"], dur=7.3, t_huele=1.6, t_usalo=4.4,
          centro=(182, 88, 24), borde=(34, 13, 3),
          huele="Lavanda, orquídea y azahar, con fondo de vainilla y ámbar",
          usalo="De noche, en otoño e invierno",
          detalle="", precio=""),
-    dict(foto="le-parfum", fondo="LE PARFUM", titulo=["Le Parfum"],
+    dict(foto="le-parfum", fondo="LE PARFUM", titulo=["Le Parfum"], dur=7.2, t_huele=1.7, t_usalo=4.4,
          centro=(140, 38, 26), borde=(30, 7, 5),
          huele="Azafrán, jengibre y azahar, con fondo de miel y vainilla",
          usalo="Noches especiales y eventos",
          detalle="", precio=""),
-    dict(foto="flowers-flames", fondo="FLOWERS & FLAMES", titulo=["Flowers", "& Flames"],
+    dict(foto="flowers-flames", fondo="FLOWERS & FLAMES", titulo=["Flowers", "& Flames"], dur=7.1, t_huele=2.2, t_usalo=5.1,
          centro=(168, 122, 100), borde=(36, 24, 19),
          huele="Lirio, flor de coco y azahar, con fondo de vainilla",
          usalo="De día y con calor",
          detalle="", precio=""),
 ]
 
-T_INTRO, T_CARTEL, T_PERF, T_FIN = 4.6, 1.2, 6.0, 5.2
-TOTAL = T_INTRO + T_CARTEL + T_PERF * len(PERFUMES) + T_FIN
+T_INTRO, T_CARTEL, T_FIN = 4.6, 1.2, 4.7
+INICIOS = []
+_t = T_INTRO + T_CARTEL
+for _p in PERFUMES:
+    INICIOS.append(_t)
+    _t += _p["dur"]
+T_CIERRE = _t
+TOTAL = T_CIERRE + T_FIN
+# voz: (archivo, segundo en que empieza)
+VOCES = [("v0", 0.35), ("v1", T_INTRO + 0.05)] + [(f"v{k + 2}", INICIOS[k + 1] + 0.1) for k in range(len(PERFUMES) - 1)] + [("v5", T_CIERRE + 0.3)]
 
 
 def ease(x):
@@ -230,15 +238,15 @@ def escena_perfume(p, t, t_abs):
     pegar(img, LOGO, (W - LOGO.width) / 2, 70)
     # frasco: entra desde la derecha y se acerca apenas
     a = ease(t / 0.75)
-    esc = 1 + 0.035 * (t / T_PERF)
+    esc = 1 + 0.035 * (t / p["dur"])
     fr = p["frasco"]
     if esc != 1:
         fr = fr.resize((int(fr.width * esc), int(fr.height * esc)), Image.BILINEAR)
     x = p["x_frasco"] - p["pad"] + (W * 0.9) * (1 - a) - (fr.width - p["frasco"].width) / 2
     y = 640 - p["pad"] - (fr.height - p["frasco"].height) / 2
     pegar(img, fr, x, y)
-    for capa, y0, t0 in [(p["c_nombre"], p["y_nombre"], 0.15), (p["c_huele"], p["y_huele"], 1.15),
-                         (p["c_usalo"], p["y_usalo"], 2.5), (p["c_precio"], p["y_precio"], 3.7)]:
+    for capa, y0, t0 in [(p["c_nombre"], p["y_nombre"], 0.15), (p["c_huele"], p["y_huele"], p["t_huele"]),
+                         (p["c_usalo"], p["y_usalo"], p["t_usalo"]), (p["c_precio"], p["y_precio"], 3.7)]:
         if capa is None:
             continue
         k = ease((t - t0) / 0.4)
@@ -274,14 +282,13 @@ def cuadro(t):
         t2 = t - T_INTRO
         if t2 < T_CARTEL:
             return escena_cartel(t2)
-        t3 = t2 - T_CARTEL
-        i = int(t3 // T_PERF)
-        if i < len(PERFUMES):
-            return escena_perfume(PERFUMES[i], t3 - i * T_PERF, t)
-        return escena_fin(t3 - len(PERFUMES) * T_PERF, t)
+        for i in range(len(PERFUMES) - 1, -1, -1):
+            if t >= INICIOS[i] and t < T_CIERRE:
+                return escena_perfume(PERFUMES[i], t - INICIOS[i], t)
+        return escena_fin(t - T_CIERRE, t)
     img = base(t)
     # fundido de 0.25 s al empezar cada escena
-    cortes = [T_INTRO, T_INTRO + T_CARTEL] + [T_INTRO + T_CARTEL + T_PERF * (k + 1) for k in range(len(PERFUMES))]
+    cortes = [T_INTRO] + INICIOS + [T_CIERRE]
     for c in cortes:
         if c <= t < c + 0.25:
             prev = base(c - 0.001)
@@ -295,7 +302,18 @@ def main():
     salida = os.path.join(AQUI, "reel-libre-versiones.mp4")
     n = int(round(TOTAL * FPS))
     cmd = ["ffmpeg", "-v", "error", "-y", "-f", "rawvideo", "-pix_fmt", "rgb24", "-s", f"{W}x{H}", "-r", str(FPS), "-i", "-"]
-    if AUDIO:
+    aud = os.path.join(AQUI, "audio")
+    if os.path.exists(os.path.join(aud, "musica.wav")):
+        cmd += ["-i", os.path.join(aud, "musica.wav")]
+        for nombre, _ in VOCES:
+            cmd += ["-i", os.path.join(aud, f"{nombre}.mp3")]
+        filtros = [f"[1:a]volume=0.32,afade=t=out:st={TOTAL - 1.5:.2f}:d=1.5[m]"]
+        for k, (_, t0) in enumerate(VOCES):
+            ms = int(t0 * 1000)
+            filtros.append(f"[{k + 2}:a]aresample=48000,adelay={ms}|{ms},volume=1.15[v{k}]")
+        filtros.append("[m]" + "".join(f"[v{k}]" for k in range(len(VOCES))) + f"amix=inputs={len(VOCES) + 1}:normalize=0:duration=first,atrim=0:{TOTAL:.2f}[a]")
+        cmd += ["-filter_complex", ";".join(filtros), "-map", "0:v", "-map", "[a]", "-c:a", "aac", "-b:a", "192k"]
+    elif AUDIO:
         cmd += ["-i", AUDIO, "-map", "0:v", "-map", "1:a", "-af", f"afade=t=out:st={TOTAL - 1.6:.2f}:d=1.6", "-c:a", "aac", "-b:a", "192k", "-shortest"]
     cmd += ["-c:v", "libx264", "-preset", "medium", "-crf", "19", "-pix_fmt", "yuv420p", "-movflags", "+faststart", salida]
     pr = subprocess.Popen(cmd, stdin=subprocess.PIPE)
