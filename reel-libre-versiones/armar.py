@@ -18,12 +18,12 @@ PERFUMES = [
          centro=(150, 118, 58), borde=(26, 19, 8),
          huele="Lavanda, mandarina y azahar, con fondo de vainilla",
          usalo="Todos los días y en la oficina",
-         detalle="EAU DE PARFUM · 90 ML", precio="Gs. 810.000"),
+         detalle="", precio=""),
     dict(foto="intense", fondo="INTENSE", titulo=["Intense"],
          centro=(182, 88, 24), borde=(34, 13, 3),
          huele="Lavanda, orquídea y azahar, con fondo de vainilla y ámbar",
          usalo="De noche, en otoño e invierno",
-         detalle="EAU DE PARFUM INTENSE · 100 ML", precio="Gs. 848.000"),
+         detalle="", precio=""),
     dict(foto="le-parfum", fondo="LE PARFUM", titulo=["Le Parfum"],
          centro=(140, 38, 26), borde=(30, 7, 5),
          huele="Azafrán, jengibre y azahar, con fondo de miel y vainilla",
@@ -33,7 +33,7 @@ PERFUMES = [
          centro=(168, 122, 100), borde=(36, 24, 19),
          huele="Lirio, flor de coco y azahar, con fondo de vainilla",
          usalo="De día y con calor",
-         detalle="EAU DE PARFUM FLORALE · 90 ML", precio="Gs. 945.000"),
+         detalle="", precio=""),
 ]
 
 T_INTRO, T_CARTEL, T_PERF, T_FIN = 4.6, 1.2, 6.0, 5.2
