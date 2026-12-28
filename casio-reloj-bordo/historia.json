@@ -1,0 +1,24 @@
+{
+ "formato": "historia",
+ "slides": [
+  {
+   "linea": "Casio · Para él",
+   "titulo": [
+    "Reloj Casio"
+   ],
+   "bajada": "Acero bicolor · Esfera negra · WR 50M",
+   "productos": [
+    {
+     "foto": "reloj.png",
+     "nombre": "Dorado y plateado",
+     "precio": 620000,
+     "escala": 0.99
+    }
+   ],
+   "pildoras": [],
+   "cta": "Pedí el tuyo por WhatsApp",
+   "tam_acordes": 0.72,
+   "tam_titulo": 0.8
+  }
+ ]
+}
