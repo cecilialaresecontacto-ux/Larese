@@ -350,10 +350,9 @@ def una_arriba_dos_abajo(W, H, m, salida, fotos):
     ims = [Image.open(os.path.join(AQUI, r)) for r in fotos]
     r0, r1, r2 = (i.width / i.height for i in ims)
     ancho = W - 2 * mg
-    h0 = (ancho - 2 * b) / r0
     hb = (ancho - sep - 4 * b) / (r1 + r2)
-    k = min(1, (zona - sep - 4 * b) / (h0 + hb))
-    h0, hb = h0 * k, hb * k
+    # la de arriba ocupa todo el alto que sobra (sin pasarse del ancho)
+    h0 = min((ancho - 2 * b) / r0, zona - sep - 4 * b - hb)
     yy = y + (zona - (h0 + hb + 4 * b + sep)) / 2
     w0, w1, w2 = h0 * r0, hb * r1, hb * r2
     xb = (W - (w1 + w2 + 4 * b + sep)) / 2
@@ -376,4 +375,4 @@ def envio_28dic():
     una_arriba_dos_abajo(1080, 1920, dict(top=120, logo=160, cursiva=52, titulo=82, detalle=22, gap=16, zona_fin=1660,
                                           borde=12, sep=24, margen=40, cta=30, cta_y=1685, pie=24, pie_y=1792, **txt),
                          "envios-28dic-historia.png",
-                         ["foto-28dic-boleta.jpg", "foto-28dic-paquete.jpg", "foto-28dic-tickets.jpg"])
+                         ["foto-28dic-paquete.jpg", "foto-28dic-boleta.jpg", "foto-28dic-tickets.jpg"])
