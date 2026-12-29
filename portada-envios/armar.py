@@ -325,3 +325,55 @@ def dos_y_una_blanco(W, H, m, salida, fotos):
     cp.boton(img, cx, m["cta_y"], "¡Pedí el tuyo por WhatsApp!", m["cta"], cp.GRANATE)
     cp.pie(img, m["pie_y"], m["pie"], cp.GRANATE)
     img.convert("RGB").save(os.path.join(AQUI, salida), quality=95)
+
+
+def una_arriba_dos_abajo(W, H, m, salida, fotos):
+    """Historia: una foto horizontal arriba a todo el ancho; abajo una vertical y una horizontal."""
+    img = Image.new("RGBA", (W, H), cp.FONDO + (255,))
+    d = ImageDraw.Draw(img)
+    cx = W / 2
+    logo = cp.logo_mascara("texto", m["logo"])
+    y = m["top"]
+    img.alpha_composite(cp.capa_color(logo, cp.GRANATE), (int(cx - logo.width / 2), int(y)))
+    y += logo.height + m["cursiva"] * 0.35
+    fc = cp.fuente(m["cursiva"], "Cursiva")
+    cp.txt(d, cx, y, "Gracias por confiar en nosotros", fc, cp.COLOR_DEFECTO)
+    y += cp.alto_linea(fc, 1.12)
+    ft = cp.fuente(m["titulo"], "Bold")
+    cp.txt(d, cx, y, m["titulo_txt"], ft, cp.TEXTO)
+    y += cp.alto_linea(ft, 1.0)
+    fd = cp.fuente(m["detalle"], "Medium")
+    cp.txt(d, cx, y, m["detalle_txt"], fd, cp.COLOR_DEFECTO, esp=m["detalle"] * 0.12)
+    y += cp.alto_linea(fd) + m["gap"]
+    zona = m["zona_fin"] - y
+    b, sep, mg = m["borde"], m["sep"], m["margen"]
+    ims = [Image.open(os.path.join(AQUI, r)) for r in fotos]
+    r0, r1, r2 = (i.width / i.height for i in ims)
+    ancho = W - 2 * mg
+    h0 = (ancho - 2 * b) / r0
+    hb = (ancho - sep - 4 * b) / (r1 + r2)
+    k = min(1, (zona - sep - 4 * b) / (h0 + hb))
+    h0, hb = h0 * k, hb * k
+    yy = y + (zona - (h0 + hb + 4 * b + sep)) / 2
+    w0, w1, w2 = h0 * r0, hb * r1, hb * r2
+    xb = (W - (w1 + w2 + 4 * b + sep)) / 2
+    for ruta, aw, ah, px, py in [(fotos[0], w0, h0, (W - w0 - 2 * b) / 2, yy),
+                                 (fotos[1], w1, hb, xb, yy + h0 + 2 * b + sep),
+                                 (fotos[2], w2, hb, xb + w1 + 2 * b + sep, yy + h0 + 2 * b + sep)]:
+        p = polaroid(ruta, int(aw), int(ah), b, 0)
+        img.alpha_composite(p, (int(px - 30), int(py - 30)))
+    cp.boton(img, cx, m["cta_y"], "¡Pedí el tuyo por WhatsApp!", m["cta"], cp.GRANATE)
+    cp.pie(img, m["pie_y"], m["pie"], cp.GRANATE)
+    img.convert("RGB").save(os.path.join(AQUI, salida), quality=95)
+
+
+def envio_28dic():
+    txt = dict(titulo_txt="ENVÍOS DE HOY", detalle_txt="ASÍ VIAJAN TUS PEDIDOS · A TODO PARAGUAY")
+    mosaico_blanco(1080, 1350, dict(top=34, logo=120, cursiva=40, titulo=62, detalle=18, gap=6, zona_fin=1172, borde=10,
+                                    sep=22, margen=30, cta=25, cta_y=1192, pie=20, pie_y=1282, **txt),
+                   "envios-28dic-post.png",
+                   ["foto-28dic-paquete.jpg", "foto-28dic-boleta.jpg", "foto-28dic-tickets.jpg"])
+    una_arriba_dos_abajo(1080, 1920, dict(top=120, logo=160, cursiva=52, titulo=82, detalle=22, gap=16, zona_fin=1660,
+                                          borde=12, sep=24, margen=40, cta=30, cta_y=1685, pie=24, pie_y=1792, **txt),
+                         "envios-28dic-historia.png",
+                         ["foto-28dic-boleta.jpg", "foto-28dic-paquete.jpg", "foto-28dic-tickets.jpg"])
