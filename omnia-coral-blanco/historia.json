@@ -1,0 +1,42 @@
+{
+ "formato": "historia",
+ "etiqueta": "Perfume · Para ella",
+ "titulo": "Omnia Coral",
+ "subtitulo": "Bvlgari · Eau de Toilette 100 ml",
+ "precio": 630000,
+ "imagen": "producto.png",
+ "cta": "¡Pedí el tuyo!",
+ "acordes": [
+  [
+   "frutal",
+   "#FC4B2A",
+   100
+  ],
+  [
+   "floral",
+   "#FF8FB0",
+   80
+  ],
+  [
+   "cítrico",
+   "#F3F58A",
+   66
+  ],
+  [
+   "acuático",
+   "#4FB3E8",
+   56
+  ],
+  [
+   "amaderado",
+   "#774414",
+   46
+  ],
+  [
+   "fresco",
+   "#9BE5AA",
+   40
+  ]
+ ],
+ "alto_acordes": 0.72
+}
