@@ -38,10 +38,21 @@ def velo(img, hasta):
     capa.paste(Image.new("RGBA", (W, hasta), (247, 238, 226, 255)), (0, 0), a)
     img.alpha_composite(capa)
 
+BLANCO = (255, 255, 255)
+
+def txt_blanco(img, cx, y, t, f, esp=0):
+    """Texto blanco con una sombra suave para que se lea sobre la foto."""
+    capa = Image.new("RGBA", img.size, (0, 0, 0, 0))
+    cp.txt(ImageDraw.Draw(capa), cx, y + 2, t, f, (40, 20, 15), esp=esp)
+    capa = capa.filter(ImageFilter.GaussianBlur(5))
+    capa.putalpha(capa.split()[3].point(lambda v: min(255, int(v * 1.6))))
+    img.alpha_composite(capa)
+    cp.txt(ImageDraw.Draw(img), cx, y, t, f, BLANCO, esp=esp)
+
 def armar(fmt):
     img = lienzo(fmt).convert("RGBA")
     h = fmt == "historia"
-    velo(img, 1000 if h else 520)
+    velo(img, 640 if h else 330)
     W = img.width
     d = ImageDraw.Draw(img)
     cx = W / 2
@@ -58,18 +69,18 @@ def armar(fmt):
     if h:
         fl = cp.fuente(30, "SemiBold"); fh = cp.fuente(46, "Medium")
         for etiqueta, hora in (("PEDIDOS MAYORISTAS", "hasta las 14:00"), ("DECANTS", "hasta las 18:00")):
-            cp.txt(d, cx, y, etiqueta, fl, GRANATE, esp=4)
+            txt_blanco(img, cx, y, etiqueta, fl, esp=4)
             y += cp.alto_linea(fl, 1.05)
-            cp.txt(d, cx, y, hora, fh, OSCURO)
+            txt_blanco(img, cx, y, hora, fh)
             y += cp.alto_linea(fh, 1.0) + 18
         y += 14
         cp.boton(img, cx, y, "Escribinos al 0972 736 002", 40, GRANATE)
     else:
         fh = cp.fuente(28, "Medium")
-        cp.txt(d, cx, y, "Mayoristas hasta las 14:00  ·  Decants hasta las 18:00", fh, OSCURO)
+        txt_blanco(img, cx, y, "Mayoristas hasta las 14:00  ·  Decants hasta las 18:00", fh)
         y += cp.alto_linea(fh, 1.0) + 6
         fl = cp.fuente(24, "SemiBold")
-        cp.txt(d, cx, y, "WHATSAPP 0972 736 002", fl, GRANATE, esp=4)
+        txt_blanco(img, cx, y, "WHATSAPP 0972 736 002", fl, esp=4)
     img.convert("RGB").save(os.path.join(AQUI, f"buenos-dias-{fmt}.png"))
 
 for f in ("post", "historia"):
