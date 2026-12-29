@@ -29,10 +29,10 @@ def armar(fmt):
         img = Image.fromarray(np.concatenate([relleno, arr], 0).clip(0, 255).astype("uint8"))
     d = ImageDraw.Draw(img)
     cx = W / 2
-    y = 70 if fmt == "post" else 170
+    y = 44 if fmt == "post" else 170
     logo = cp.logo_mascara("texto", 300 if fmt == "post" else 340)
     img.paste(Image.new("RGB", logo.size, cp.hex_a_rgb("#420A10")), (int(cx - logo.width / 2), y), logo)
-    y += logo.height + (34 if fmt == "post" else 44)
+    y += logo.height + (26 if fmt == "post" else 44)
     fc = cp.fuente(54 if fmt == "post" else 62, "Cursiva")
     cp.txt(d, cx, y, "Perfume · Para ella", fc, GRIS)
     y += cp.alto_linea(fc, 1.05)
