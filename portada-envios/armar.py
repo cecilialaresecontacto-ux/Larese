@@ -376,3 +376,17 @@ def envio_28dic():
                                           borde=12, sep=24, margen=40, cta=30, cta_y=1685, pie=24, pie_y=1792, **txt),
                          "envios-28dic-historia.png",
                          ["foto-28dic-paquete.jpg", "foto-28dic-boleta.jpg", "foto-28dic-tickets.jpg"])
+
+
+def ventas_exitosas():
+    """Portada "Ventas exitosas de los últimos días": 9 fotos de pedidos y clientas en grilla 3x3."""
+    nueve = ["foto-22dic-1-tachada.jpg", "foto-28dic-paquete.jpg", "foto-cliente-hawas.jpg",
+             "foto-cliente-norma.jpg", "foto-22dic-3-tachada.jpg", "foto-cliente-yaguaron.jpg",
+             "foto-caja-ladrillo.jpg", "foto-28dic-boleta.jpg", "foto-22dic-2-tachada.jpg"]
+    txt = dict(titulo_txt="VENTAS EXITOSAS", detalle_txt="DE LOS ÚLTIMOS DÍAS · GRACIAS POR ELEGIRNOS")
+    collage_blanco(1080, 1350, dict(top=40, logo=140, cursiva=46, titulo=70, detalle=19, gap=14, grilla=(3, 3),
+                                    zona_fin=1150, borde=8, cta=25, cta_y=1165, pie=20, pie_y=1268, **txt),
+                   "ventas-exitosas-post.png", nueve)
+    collage_blanco(1080, 1920, dict(top=170, logo=180, cursiva=56, titulo=86, detalle=23, gap=20, grilla=(3, 3),
+                                    zona_fin=1640, borde=10, cta=30, cta_y=1665, pie=24, pie_y=1775, **txt),
+                   "ventas-exitosas-historia.png", nueve)
