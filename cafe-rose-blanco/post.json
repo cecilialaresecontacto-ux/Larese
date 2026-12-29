@@ -1,0 +1,42 @@
+{
+ "formato": "post",
+ "etiqueta": "Perfume · Para ella",
+ "titulo": "Café Rose",
+ "subtitulo": "Tom Ford · Eau de Parfum 30 ml",
+ "precio": 1380000,
+ "imagen": "producto.png",
+ "cta": "¡Pedí el tuyo!",
+ "acordes": [
+  [
+   "rosa",
+   "#E8467C",
+   100
+  ],
+  [
+   "cálido especiado",
+   "#C8452E",
+   82
+  ],
+  [
+   "café",
+   "#6B3E26",
+   72
+  ],
+  [
+   "amaderado",
+   "#774414",
+   62
+  ],
+  [
+   "balsámico",
+   "#BC4D10",
+   50
+  ],
+  [
+   "aromático",
+   "#37A089",
+   40
+  ]
+ ],
+ "ancho_producto": 0.6
+}
