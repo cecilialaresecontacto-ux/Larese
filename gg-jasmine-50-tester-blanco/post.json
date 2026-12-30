@@ -1,0 +1,44 @@
+{
+ "formato": "post",
+ "etiqueta": "Tester original · Para ella",
+ "titulo": "Good Girl Jasmine",
+ "subtitulo": "Carolina Herrera · Absolute · EDP 50 ml",
+ "precio": 610000,
+ "descuento": "TESTER",
+ "imagen": "producto.png",
+ "cta": "¡Pedí el tuyo!",
+ "acordes": [
+  [
+   "goloso",
+   "#C98A4B",
+   100
+  ],
+  [
+   "floral blanco",
+   "#E2E9F4",
+   88
+  ],
+  [
+   "dulce",
+   "#E8395E",
+   76
+  ],
+  [
+   "ámbar",
+   "#BC4D10",
+   64
+  ],
+  [
+   "afrutado",
+   "#F7603A",
+   54
+  ],
+  [
+   "cítrico",
+   "#F3F58A",
+   44
+  ]
+ ],
+ "acordes_abajo": true,
+ "sello_lado": "izquierda"
+}
