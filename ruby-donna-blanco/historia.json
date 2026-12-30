@@ -1,0 +1,42 @@
+{
+ "formato": "historia",
+ "etiqueta": "Precio mayorista · Única pieza",
+ "titulo": "Born in Roma Ruby",
+ "subtitulo": "Valentino · Donna · Eau de Parfum",
+ "precio": 678400,
+ "imagen": "producto.png",
+ "cta": "¡Consultá por WhatsApp!",
+ "acordes": [
+  [
+   "afrutado",
+   "#E8384F",
+   100
+  ],
+  [
+   "dulce",
+   "#F07AA0",
+   84
+  ],
+  [
+   "floral",
+   "#FF8FB0",
+   72
+  ],
+  [
+   "vainilla",
+   "#F2E2C4",
+   62
+  ],
+  [
+   "ámbar",
+   "#BC4D10",
+   50
+  ],
+  [
+   "almizclado",
+   "#E6E1F0",
+   40
+  ]
+ ],
+ "alto_acordes": 0.72
+}

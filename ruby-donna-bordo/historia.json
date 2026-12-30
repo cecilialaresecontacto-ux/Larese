@@ -1,0 +1,59 @@
+{
+ "formato": "historia",
+ "slides": [
+  {
+   "linea": "Valentino · Para ella",
+   "titulo": [
+    "Born in Roma",
+    "Ruby Donna"
+   ],
+   "tam_titulo": 0.8,
+   "bajada": "Eau de Parfum · Edición limitada",
+   "frase": "¡Última unidad!",
+   "brillos": true,
+   "acordes": [
+    [
+     "afrutado",
+     "#E8384F",
+     100
+    ],
+    [
+     "dulce",
+     "#F07AA0",
+     84
+    ],
+    [
+     "floral",
+     "#FF8FB0",
+     72
+    ],
+    [
+     "vainilla",
+     "#F2E2C4",
+     62
+    ],
+    [
+     "ámbar",
+     "#BC4D10",
+     50
+    ],
+    [
+     "almizclado",
+     "#E6E1F0",
+     40
+    ]
+   ],
+   "productos": [
+    {
+     "foto": "producto.png",
+     "nombre": "Única pieza",
+     "precio": 860000,
+     "escala": 1.22
+    }
+   ],
+   "pildoras": [],
+   "cta": "Pedí el tuyo por WhatsApp",
+   "tam_acordes": 0.72
+  }
+ ]
+}
