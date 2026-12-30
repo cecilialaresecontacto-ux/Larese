@@ -1,0 +1,42 @@
+{
+ "formato": "historia",
+ "etiqueta": "Perfume · Para él",
+ "titulo": "Light Blue",
+ "subtitulo": "Dolce & Gabbana · Pour Homme EDT 125 ml",
+ "precio": 440000,
+ "imagen": "producto.png",
+ "cta": "¡Pedí el tuyo!",
+ "acordes": [
+  [
+   "cítrico",
+   "#F3F58A",
+   100
+  ],
+  [
+   "aromático",
+   "#37A089",
+   86
+  ],
+  [
+   "amaderado",
+   "#774414",
+   70
+  ],
+  [
+   "fresco especiado",
+   "#8FD3C1",
+   60
+  ],
+  [
+   "acuático",
+   "#4FB3E8",
+   52
+  ],
+  [
+   "almizclado",
+   "#E6E1F0",
+   42
+  ]
+ ],
+ "alto_acordes": 0.72
+}
