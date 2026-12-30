@@ -1,4 +1,4 @@
-"""Combo de 3 decants (Coco Mademoiselle Intense 5 ml, Devotion EDP 10 ml y Divine Le Parfum 5 ml) con el diseño de "El trío de lujo".
+"""Combo de 3 decants (Dior Addict Peachy Glow 5 ml, Devotion EDP 10 ml y Divine Le Parfum 5 ml) con el diseño de "El trío de lujo".
 
 Uso: python3 combo-coco-devotion-divinelp/armar.py   (desde la raíz del repo)
 Sale en post (1080x1350) e historia (1080x1920).
@@ -16,14 +16,14 @@ AQUI = os.path.join(RAIZ, "combo-coco-devotion-divinelp")
 NOMBRE = "combo-coco-devotion-divinelp"
 
 PRODUCTOS = [  # foto, renglón de la tabla
-    ("coco.png", "Chanel Coco Mademoiselle Intense", "5 ML"),
+    ("peachy.png", "Dior Addict Peachy Glow", "5 ML"),
     ("devotion.png", "Dolce & Gabbana Devotion Eau de Parfum", "10 ML"),
     ("divine-lp.png", "Jean Paul Gaultier Divine Le Parfum", "5 ML"),
 ]
 LINEA = "COMBO · 3 DECANTS"
 TITULO = "El trío divino"
 PRECIO = 180000
-ANTES = 270000  # suma en la tienda: Coco Intense 5 ml 95.000 + Devotion 10 ml 110.000 + Divine Le Parfum 5 ml 65.000
+ANTES = 240000  # suma en la tienda: Peachy Glow 5 ml 65.000 + Devotion 10 ml 110.000 + Divine Le Parfum 5 ml 65.000
 BOTON = "PEDILO EN LARESEPARFUMS.COM.PY"
 PIE = "100% ORIGINAL  ·  ENVÍOS A TODO PARAGUAY  ·  WHATSAPP 0972 736 002"
 NEGRO = (26, 20, 20)
