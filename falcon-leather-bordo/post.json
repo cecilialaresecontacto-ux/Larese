@@ -1,0 +1,57 @@
+{
+ "formato": "post",
+ "slides": [
+  {
+   "linea": "Matière Première · Unisex",
+   "titulo": [
+    "Falcon Leather"
+   ],
+   "tam_titulo": 0.85,
+   "bajada": "Eau de Parfum · 100 ml",
+   "frase": "¡Promo imperdible!",
+   "brillos": true,
+   "acordes": [
+    [
+     "cuero",
+     "#5A3A29",
+     100
+    ],
+    [
+     "ahumado",
+     "#7A7470",
+     84
+    ],
+    [
+     "balsámico",
+     "#BC4D10",
+     70
+    ],
+    [
+     "especiado",
+     "#C8452E",
+     60
+    ],
+    [
+     "ámbar",
+     "#D8892B",
+     50
+    ],
+    [
+     "amaderado",
+     "#774414",
+     42
+    ]
+   ],
+   "productos": [
+    {
+     "foto": "producto.png",
+     "nombre": "Promo",
+     "precio": 1643000,
+     "escala": 1.0
+    }
+   ],
+   "pildoras": [],
+   "cta": "Pedí el tuyo por WhatsApp"
+  }
+ ]
+}

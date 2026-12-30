@@ -1,0 +1,42 @@
+{
+ "formato": "historia",
+ "etiqueta": "Precio mayorista · Promo",
+ "titulo": "Falcon Leather",
+ "subtitulo": "Matière Première · Eau de Parfum 100 ml",
+ "precio": 1092000,
+ "imagen": "producto.png",
+ "cta": "¡Consultá por WhatsApp!",
+ "acordes": [
+  [
+   "cuero",
+   "#5A3A29",
+   100
+  ],
+  [
+   "ahumado",
+   "#7A7470",
+   84
+  ],
+  [
+   "balsámico",
+   "#BC4D10",
+   70
+  ],
+  [
+   "especiado",
+   "#C8452E",
+   60
+  ],
+  [
+   "ámbar",
+   "#D8892B",
+   50
+  ],
+  [
+   "amaderado",
+   "#774414",
+   42
+  ]
+ ],
+ "alto_acordes": 0.72
+}
