@@ -89,7 +89,7 @@ MENSAJE = ("Gracias por elegirnos y confiar en nosotros.", "Que este año venga 
 
 
 def pieza(W, H, salida, bordo=False, cursiva="Larese Store te desea un", mensaje=MENSAJE,
-          firma="CON CARIÑO, EL EQUIPO DE LARESE STORE", compacto=False):
+          firma="CON CARIÑO, EL EQUIPO DE LARESE STORE", compacto=False, ig=False):
     h = H > 1500
     img = g.fondo_granate(W, H).convert("RGBA") if bordo else cp.fondo(W, H, cp.FONDO).convert("RGBA")
     tx, sub, lg = (g.CREMA, g.ROSADO, g.CREMA) if bordo else (cp.TEXTO, ROSADO, cp.GRANATE)
@@ -101,32 +101,34 @@ def pieza(W, H, salida, bordo=False, cursiva="Larese Store te desea un", mensaje
         fuegos(img, 100, 1120, 60, 16, ORO_CLARO, 4)
     d = ImageDraw.Draw(img)
     logo = cp.logo_mascara("texto", 260 if h else 210)
-    y = (150 if compacto else 200) if h else (55 if compacto else 70)
+    y = 245 if ig else ((150 if compacto else 200) if h else (55 if compacto else 70))
     img.alpha_composite(cp.capa_color(logo, lg), (int(cx - logo.width / 2), y))
-    y += logo.height + ((90 if compacto else 120) if h else (40 if compacto else 55))
-    fc = cp.fuente((84 if compacto else 92) if h else (66 if compacto else 74), "Cursiva")
+    y += logo.height + (60 if ig else ((90 if compacto else 120) if h else (40 if compacto else 55)))
+    fc = cp.fuente(76 if ig else ((84 if compacto else 92) if h else (66 if compacto else 74)), "Cursiva")
     cp.txt(d, cx, y, cursiva, fc, sub)
     y += cp.alto_linea(fc, 1.05) + (40 if h else 18)
-    ft = cp.fuente((104 if compacto else 118) if h else (80 if compacto else 92), "Bold")
+    ft = cp.fuente(94 if ig else ((104 if compacto else 118) if h else (80 if compacto else 92)), "Bold")
     for linea in ("FELIZ Y", "PRÓSPERO", "AÑO NUEVO"):
         cp.txt(d, cx, y, linea, ft, tx, esp=ft.size * 0.02)
         y += cp.alto_linea(ft, 1.02)
-    fy = cp.fuente((240 if compacto else 290) if h else (150 if compacto else 205), "Serif")
+    fy = cp.fuente(195 if ig else ((240 if compacto else 290) if h else (150 if compacto else 205)), "Serif")
     y -= int(fy.size * 0.22)
     y = texto_oro(img, cx, y, "2027", fy, esp=fy.size * 0.04) + (50 if h else 38)
     d = ImageDraw.Draw(img)
     d.line((cx - 130, y, cx + 130, y), fill=ORO_OSCURO, width=3)
     destello(d, cx, y, 14, ORO_OSCURO)
     y += 55 if h else 32
-    fm = cp.fuente(38 if h else 32, "Light")
+    fm = cp.fuente(36 if ig else (38 if h else 32), "Light")
     for r in mensaje:
         cp.txt(d, cx, y, r, fm, tx)
-        y += cp.alto_linea(fm, 1.22 if compacto else 1.3)
+        y += cp.alto_linea(fm, 1.12 if ig else (1.22 if compacto else 1.3))
     y += 40 if h else 22
     fd = cp.fuente(30 if h else 26, "Medium")
     cp.txt(d, cx, y, firma, fd, sub, esp=fd.size * 0.18)
     y += cp.alto_linea(fd) + (60 if h else 40)
-    if bordo:
+    if ig:
+        print("fin del texto:", y)
+    elif bordo:
         g.pie(img, y, 30 if h else 26)
     else:
         cp.pie(img, y, 30 if h else 26, cp.GRANATE)
@@ -147,3 +149,4 @@ if __name__ == "__main__":
                      firma="CON TODO MI CARIÑO, CECI · LARESE STORE")
     pieza(1080, 1350, "feliz-2027-comunidad-post.png", **COMUNIDAD)
     pieza(1080, 1920, "feliz-2027-comunidad-historia.png", **COMUNIDAD)
+    pieza(1080, 1920, "feliz-2027-comunidad-ig-historia.png", ig=True, **COMUNIDAD)
