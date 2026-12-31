@@ -1,0 +1,661 @@
+{
+ "formato": "post",
+ "slides": [
+  {
+   "linea": "Top 2027 · Nº 1",
+   "titulo": [
+    "Turathi Blue"
+   ],
+   "tam_titulo": 1.0,
+   "bajada": "Fresco y ambarado",
+   "notas": [
+    [
+     "Salida",
+     [
+      "Bergamota",
+      "Mandarina"
+     ]
+    ],
+    [
+     "Corazón",
+     [
+      "Ámbar",
+      "Maderas"
+     ]
+    ],
+    [
+     "Fondo",
+     [
+      "Almizcle",
+      "Pachulí",
+      "Especias"
+     ]
+    ]
+   ],
+   "productos": [
+    {
+     "foto": "recortes/turathi-blue.png",
+     "nombre": "Turathi Blue",
+     "detalle": "Afnan · Eau de Parfum",
+     "escala": 1.1
+    }
+   ],
+   "cta": "Link en la bio para comprar"
+  },
+  {
+   "linea": "Top 2027 · Nº 2",
+   "titulo": [
+    "Vibrato"
+   ],
+   "tam_titulo": 1.0,
+   "bajada": "Fresco y amaderado",
+   "notas": [
+    [
+     "Salida",
+     [
+      "Pomelo",
+      "Bergamota",
+      "Jengibre"
+     ]
+    ],
+    [
+     "Corazón",
+     [
+      "Magnolia",
+      "Rosa de Damasco"
+     ]
+    ],
+    [
+     "Fondo",
+     [
+      "Sándalo",
+      "Vetiver",
+      "Ámbar"
+     ]
+    ]
+   ],
+   "productos": [
+    {
+     "foto": "recortes/vibrato.png",
+     "nombre": "Vibrato",
+     "detalle": "Sospiro · Eau de Parfum",
+     "escala": 1.15
+    }
+   ],
+   "cta": "Link en la bio para comprar"
+  },
+  {
+   "linea": "Top 2027 · Nº 3",
+   "titulo": [
+    "Devotion"
+   ],
+   "tam_titulo": 1.0,
+   "bajada": "Floral goloso",
+   "notas": [
+    [
+     "Salida",
+     [
+      "Limón confitado"
+     ]
+    ],
+    [
+     "Corazón",
+     [
+      "Azahar"
+     ]
+    ],
+    [
+     "Fondo",
+     [
+      "Vainilla",
+      "Notas cremosas"
+     ]
+    ]
+   ],
+   "productos": [
+    {
+     "foto": "recortes/devotion.png",
+     "nombre": "Devotion",
+     "detalle": "Dolce & Gabbana · Eau de Parfum",
+     "escala": 1.2
+    }
+   ],
+   "cta": "Link en la bio para comprar"
+  },
+  {
+   "linea": "Top 2027 · Nº 4",
+   "titulo": [
+    "Light Blue"
+   ],
+   "tam_titulo": 1.0,
+   "bajada": "Fresco y cítrico",
+   "notas": [
+    [
+     "Salida",
+     [
+      "Limón siciliano",
+      "Manzana",
+      "Campanilla"
+     ]
+    ],
+    [
+     "Corazón",
+     [
+      "Jazmín",
+      "Rosa blanca",
+      "Bambú"
+     ]
+    ],
+    [
+     "Fondo",
+     [
+      "Cedro",
+      "Ámbar",
+      "Almizcle"
+     ]
+    ]
+   ],
+   "productos": [
+    {
+     "foto": "recortes/light-blue.png",
+     "nombre": "Light Blue",
+     "detalle": "Dolce & Gabbana · Eau de Toilette",
+     "escala": 1.2
+    }
+   ],
+   "cta": "Link en la bio para comprar"
+  },
+  {
+   "linea": "Top 2027 · Nº 5",
+   "titulo": [
+    "Paradigme"
+   ],
+   "tam_titulo": 1.0,
+   "bajada": "Amaderado ambarado",
+   "notas": [
+    [
+     "Salida",
+     [
+      "Bergamota",
+      "Almizcle"
+     ]
+    ],
+    [
+     "Corazón",
+     [
+      "Geranio Bourbon"
+     ]
+    ],
+    [
+     "Fondo",
+     [
+      "Guayaco",
+      "Bálsamo de Perú",
+      "Benjuí"
+     ]
+    ]
+   ],
+   "productos": [
+    {
+     "foto": "recortes/paradigme.png",
+     "nombre": "Paradigme",
+     "detalle": "Prada · Eau de Parfum",
+     "escala": 1.15
+    }
+   ],
+   "cta": "Link en la bio para comprar"
+  },
+  {
+   "linea": "Top 2027 · Nº 6",
+   "titulo": [
+    "1 Million Black"
+   ],
+   "tam_titulo": 0.85,
+   "bajada": "Goloso y tropical",
+   "notas": [
+    [
+     "Salida",
+     [
+      "Ananá tostado",
+      "Naranja sanguina",
+      "Cardamomo"
+     ]
+    ],
+    [
+     "Corazón",
+     [
+      "Vainilla",
+      "Coco",
+      "Salvia"
+     ]
+    ],
+    [
+     "Fondo",
+     [
+      "Ébano",
+      "Pachulí",
+      "Haba tonka"
+     ]
+    ]
+   ],
+   "productos": [
+    {
+     "foto": "recortes/million-black.png",
+     "nombre": "1 Million Black",
+     "detalle": "Rabanne · Eau de Parfum",
+     "escala": 1.1
+    }
+   ],
+   "cta": "Link en la bio para comprar"
+  },
+  {
+   "linea": "Top 2027 · Nº 7",
+   "titulo": [
+    "Nitro Gold"
+   ],
+   "tam_titulo": 1.0,
+   "bajada": "Especiado y ambarado",
+   "notas": [
+    [
+     "Salida",
+     [
+      "Pomelo",
+      "Mandarina",
+      "Pimienta negra"
+     ]
+    ],
+    [
+     "Corazón",
+     [
+      "Canela",
+      "Cardamomo",
+      "Lavanda"
+     ]
+    ],
+    [
+     "Fondo",
+     [
+      "Ámbar",
+      "Sándalo",
+      "Vainilla"
+     ]
+    ]
+   ],
+   "productos": [
+    {
+     "foto": "recortes/nitro-gold.png",
+     "nombre": "Nitro Gold",
+     "detalle": "Dumont · Extrait de Parfum",
+     "escala": 1.1
+    }
+   ],
+   "cta": "Link en la bio para comprar"
+  },
+  {
+   "linea": "Top 2027 · Nº 8",
+   "titulo": [
+    "Gentleman",
+    "Society Sport"
+   ],
+   "tam_titulo": 0.75,
+   "bajada": "Cítrico y amaderado",
+   "notas": [
+    [
+     "Salida",
+     [
+      "Limón",
+      "Lavanda",
+      "Salvia"
+     ]
+    ],
+    [
+     "Corazón",
+     [
+      "Narciso",
+      "Vetiver",
+      "Iris"
+     ]
+    ],
+    [
+     "Fondo",
+     [
+      "Cedro",
+      "Pachulí",
+      "Vainilla"
+     ]
+    ]
+   ],
+   "productos": [
+    {
+     "foto": "recortes/gentleman-sport.png",
+     "nombre": "Society Sport",
+     "detalle": "Givenchy · Eau de Parfum",
+     "escala": 1.15
+    }
+   ],
+   "cta": "Link en la bio para comprar"
+  },
+  {
+   "linea": "Top 2027 · Nº 9",
+   "titulo": [
+    "Pure Musc Blanc"
+   ],
+   "tam_titulo": 0.85,
+   "bajada": "Almizclado y limpio",
+   "notas": [
+    [
+     "Salida",
+     [
+      "Jazmín",
+      "Acorde limpio"
+     ]
+    ],
+    [
+     "Corazón",
+     [
+      "Almizcle"
+     ]
+    ],
+    [
+     "Fondo",
+     [
+      "Cedro",
+      "Vainilla"
+     ]
+    ]
+   ],
+   "productos": [
+    {
+     "foto": "recortes/pure-musc-blanc.png",
+     "nombre": "Pure Musc Blanc",
+     "detalle": "Narciso Rodriguez · EDP Intense",
+     "escala": 1.2
+    }
+   ],
+   "cta": "Link en la bio para comprar"
+  },
+  {
+   "linea": "Top 2027 · Nº 10",
+   "titulo": [
+    "L'Interdit Elixir"
+   ],
+   "tam_titulo": 0.85,
+   "bajada": "Floral amaderado goloso",
+   "notas": [
+    [
+     "Salida",
+     [
+      "Cereza negra",
+      "Almendra amarga"
+     ]
+    ],
+    [
+     "Corazón",
+     [
+      "Azahar",
+      "Jazmín",
+      "Tuberosa"
+     ]
+    ],
+    [
+     "Fondo",
+     [
+      "Ron",
+      "Davana",
+      "Vainilla"
+     ]
+    ]
+   ],
+   "productos": [
+    {
+     "foto": "recortes/interdit-elixir.png",
+     "nombre": "L'Interdit Elixir",
+     "detalle": "Givenchy · Eau de Parfum",
+     "escala": 1.2
+    }
+   ],
+   "cta": "Link en la bio para comprar"
+  },
+  {
+   "linea": "Top 2027 · Nº 11",
+   "titulo": [
+    "Cedar Chic"
+   ],
+   "tam_titulo": 1.0,
+   "bajada": "Limpio y amaderado",
+   "notas": [
+    [
+     "Salida",
+     [
+      "Bergamota",
+      "Aldehídos"
+     ]
+    ],
+    [
+     "Corazón",
+     [
+      "Azahar"
+     ]
+    ],
+    [
+     "Fondo",
+     [
+      "Cedro",
+      "Almizcle blanco"
+     ]
+    ]
+   ],
+   "productos": [
+    {
+     "foto": "recortes/cedar-chic.png",
+     "nombre": "Cedar Chic",
+     "detalle": "Carolina Herrera · Eau de Parfum",
+     "escala": 1.15
+    }
+   ],
+   "cta": "Link en la bio para comprar"
+  },
+  {
+   "linea": "Top 2027 · Nº 12",
+   "titulo": [
+    "Dior Homme Intense"
+   ],
+   "tam_titulo": 0.85,
+   "bajada": "Atalcado y amaderado",
+   "notas": [
+    [
+     "Salida",
+     [
+      "Lavanda"
+     ]
+    ],
+    [
+     "Corazón",
+     [
+      "Iris",
+      "Ambreta",
+      "Pera"
+     ]
+    ],
+    [
+     "Fondo",
+     [
+      "Cedro",
+      "Vetiver"
+     ]
+    ]
+   ],
+   "productos": [
+    {
+     "foto": "recortes/dior-homme-intense.png",
+     "nombre": "Homme Intense",
+     "detalle": "Dior · Eau de Parfum",
+     "escala": 1.15
+    }
+   ],
+   "cta": "Link en la bio para comprar"
+  },
+  {
+   "linea": "Top 2027 · Nº 13",
+   "titulo": [
+    "Stronger With",
+    "You Powerfully"
+   ],
+   "tam_titulo": 0.75,
+   "bajada": "Goloso y ahumado",
+   "notas": [
+    [
+     "Salida",
+     [
+      "Cereza",
+      "Mandarina"
+     ]
+    ],
+    [
+     "Corazón",
+     [
+      "Lavanda",
+      "Especias"
+     ]
+    ],
+    [
+     "Fondo",
+     [
+      "Vainilla",
+      "Castaña confitada",
+      "Maderas ambaradas"
+     ]
+    ]
+   ],
+   "productos": [
+    {
+     "foto": "recortes/swy-powerfully.png",
+     "nombre": "Powerfully",
+     "detalle": "Emporio Armani · Eau de Parfum",
+     "escala": 1.15
+    }
+   ],
+   "cta": "Link en la bio para comprar"
+  },
+  {
+   "linea": "Top 2027 · Nº 14",
+   "titulo": [
+    "Bleu de",
+    "Chanel L'Exclusif"
+   ],
+   "tam_titulo": 0.75,
+   "bajada": "Amaderado aromático",
+   "notas": [
+    [
+     "Salida",
+     [
+      "Bergamota",
+      "Enebro"
+     ]
+    ],
+    [
+     "Corazón",
+     [
+      "Lavanda",
+      "Sándalo"
+     ]
+    ],
+    [
+     "Fondo",
+     [
+      "Láudano",
+      "Pachulí"
+     ]
+    ]
+   ],
+   "productos": [
+    {
+     "foto": "recortes/bleu-exclusif.png",
+     "nombre": "L'Exclusif",
+     "detalle": "Chanel · Parfum",
+     "escala": 1.1
+    }
+   ],
+   "cta": "Link en la bio para comprar"
+  },
+  {
+   "linea": "Top 2027 · Nº 15",
+   "titulo": [
+    "Sauvage Extrait"
+   ],
+   "tam_titulo": 0.85,
+   "bajada": "Amaderado y cuero",
+   "notas": [
+    [
+     "Salida",
+     [
+      "Bergamota",
+      "Lavanda"
+     ]
+    ],
+    [
+     "Corazón",
+     [
+      "Cuero",
+      "Oud"
+     ]
+    ],
+    [
+     "Fondo",
+     [
+      "Pachulí",
+      "Vetiver",
+      "Cedro"
+     ]
+    ]
+   ],
+   "productos": [
+    {
+     "foto": "recortes/sauvage-extrait.png",
+     "nombre": "Sauvage Extrait",
+     "detalle": "Dior · Extrait",
+     "escala": 1.15
+    }
+   ],
+   "cta": "Link en la bio para comprar"
+  },
+  {
+   "linea": "Top 2027 · Nº 16",
+   "titulo": [
+    "Miss Dior Essence"
+   ],
+   "tam_titulo": 0.85,
+   "bajada": "Frutal y amaderado",
+   "notas": [
+    [
+     "Salida",
+     [
+      "Mora",
+      "Flor de saúco"
+     ]
+    ],
+    [
+     "Corazón",
+     [
+      "Jazmín sambac"
+     ]
+    ],
+    [
+     "Fondo",
+     [
+      "Roble"
+     ]
+    ]
+   ],
+   "productos": [
+    {
+     "foto": "recortes/miss-dior-essence.png",
+     "nombre": "Essence",
+     "detalle": "Dior · Essence de Parfum",
+     "escala": 1.2
+    }
+   ],
+   "cta": "Link en la bio para comprar"
+  }
+ ]
+}
