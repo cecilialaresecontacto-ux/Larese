@@ -1,0 +1,57 @@
+{
+ "formato": "historia",
+ "slides": [
+  {
+   "linea": "Giorgio Armani · Para él",
+   "titulo": [
+    "Acqua di Giò"
+   ],
+   "tam_titulo": 0.95,
+   "bajada": "Parfum · 100 ml",
+   "acordes": [
+    [
+     "acuático",
+     "#4FB8D6",
+     100
+    ],
+    [
+     "fresco",
+     "#9FE3EC",
+     90
+    ],
+    [
+     "cítrico",
+     "#F3F58A",
+     80
+    ],
+    [
+     "fresco especiado",
+     "#86C232",
+     70
+    ],
+    [
+     "verde",
+     "#2E9E3E",
+     60
+    ],
+    [
+     "aromático",
+     "#37A089",
+     52
+    ]
+   ],
+   "productos": [
+    {
+     "foto": "notas-recorte.png",
+     "nombre": "Parfum",
+     "precio": 710000,
+     "escala": 1.12,
+     "sin_borde": true
+    }
+   ],
+   "pildoras": [],
+   "cta": "Pedí el tuyo por WhatsApp",
+   "tam_acordes": 0.72
+  }
+ ]
+}
