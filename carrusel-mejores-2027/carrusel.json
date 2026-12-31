@@ -656,6 +656,44 @@
     }
    ],
    "cta": "Link en la bio para comprar"
+  },
+  {
+   "linea": "Top 2027 · Nº 17",
+   "titulo": [
+    "La Vie Est Belle",
+    "Very Cherry"
+   ],
+   "tam_titulo": 0.8,
+   "bajada": "Frutal goloso y amaderado",
+   "notas": [
+    [
+     "Salida",
+     [
+      "Cereza negra"
+     ]
+    ],
+    [
+     "Corazón",
+     [
+      "Hoja de violeta"
+     ]
+    ],
+    [
+     "Fondo",
+     [
+      "Oud"
+     ]
+    ]
+   ],
+   "productos": [
+    {
+     "foto": "recortes/vie-est-belle-very-cherry.png",
+     "nombre": "Very Cherry",
+     "detalle": "Lancôme · L'Elixir · Eau de Parfum",
+     "escala": 1.15
+    }
+   ],
+   "cta": "Link en la bio para comprar"
   }
  ]
 }
