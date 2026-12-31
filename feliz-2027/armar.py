@@ -11,6 +11,8 @@ from PIL import Image, ImageDraw, ImageFilter
 RAIZ = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 sys.path.insert(0, os.path.join(RAIZ, "herramientas/pieza-fondo-blanco/scripts"))
 import crear_pieza as cp  # noqa: E402
+sys.path.insert(0, os.path.join(RAIZ, "herramientas/pieza-granate"))
+import crear_granate as g  # noqa: E402
 
 AQUI = os.path.dirname(os.path.abspath(__file__))
 ORO_CLARO, ORO_OSCURO = (232, 200, 130), (176, 128, 58)
@@ -60,14 +62,14 @@ def fuegos(img, cx, cy, radio, rayos, color, semilla):
     img.alpha_composite(capa)
 
 
-def confeti(img, zonas, semilla):
+def confeti(img, zonas, semilla, tercero=cp.GRANATE):
     rng = np.random.default_rng(semilla)
     capa = Image.new("RGBA", img.size, (0, 0, 0, 0))
     d = ImageDraw.Draw(capa)
     for (x0, y0, x1, y1, n) in zonas:
         for _ in range(n):
             x, y = rng.uniform(x0, x1), rng.uniform(y0, y1)
-            c = [ORO_CLARO, ORO_OSCURO, cp.GRANATE][rng.integers(0, 3)]
+            c = [ORO_CLARO, ORO_OSCURO, tercero][rng.integers(0, 3)]
             tipo = rng.integers(0, 3)
             if tipo == 0:
                 destello(d, x, y, rng.uniform(8, 18), c + (int(rng.uniform(150, 240)),))
@@ -82,9 +84,10 @@ def confeti(img, zonas, semilla):
     img.alpha_composite(capa)
 
 
-def pieza(W, H, salida):
+def pieza(W, H, salida, bordo=False):
     h = H > 1500
-    img = cp.fondo(W, H, cp.FONDO).convert("RGBA")
+    img = g.fondo_granate(W, H).convert("RGBA") if bordo else cp.fondo(W, H, cp.FONDO).convert("RGBA")
+    tx, sub, lg = (g.CREMA, g.ROSADO, g.CREMA) if bordo else (cp.TEXTO, ROSADO, cp.GRANATE)
     cx = W / 2
     fuegos(img, 120, 150 if h else 105, 105 if h else 85, 22, ORO_OSCURO, 1)
     fuegos(img, W - 120, 175 if h else 115, 90 if h else 72, 18, ORO_CLARO, 2)
@@ -94,14 +97,14 @@ def pieza(W, H, salida):
     d = ImageDraw.Draw(img)
     logo = cp.logo_mascara("texto", 260 if h else 210)
     y = 200 if h else 70
-    img.alpha_composite(cp.capa_color(logo, cp.GRANATE), (int(cx - logo.width / 2), y))
+    img.alpha_composite(cp.capa_color(logo, lg), (int(cx - logo.width / 2), y))
     y += logo.height + (120 if h else 55)
     fc = cp.fuente(92 if h else 74, "Cursiva")
-    cp.txt(d, cx, y, "Larese Store te desea un", fc, ROSADO)
+    cp.txt(d, cx, y, "Larese Store te desea un", fc, sub)
     y += cp.alto_linea(fc, 1.05) + (40 if h else 18)
     ft = cp.fuente(118 if h else 92, "Bold")
     for linea in ("FELIZ Y", "PRÓSPERO", "AÑO NUEVO"):
-        cp.txt(d, cx, y, linea, ft, cp.TEXTO, esp=ft.size * 0.02)
+        cp.txt(d, cx, y, linea, ft, tx, esp=ft.size * 0.02)
         y += cp.alto_linea(ft, 1.02)
     fy = cp.fuente(290 if h else 205, "Serif")
     y -= int(fy.size * 0.22)
@@ -113,18 +116,23 @@ def pieza(W, H, salida):
     fm = cp.fuente(38 if h else 32, "Light")
     for r in ("Gracias por elegirnos y confiar en nosotros.", "Que este año venga lleno de momentos",
               "lindos, amor y tu perfume favorito."):
-        cp.txt(d, cx, y, r, fm, cp.TEXTO)
+        cp.txt(d, cx, y, r, fm, tx)
         y += cp.alto_linea(fm, 1.3)
     y += 40 if h else 22
     fd = cp.fuente(30 if h else 26, "Medium")
-    cp.txt(d, cx, y, "CON CARIÑO, EL EQUIPO DE LARESE STORE", fd, ROSADO, esp=fd.size * 0.18)
+    cp.txt(d, cx, y, "CON CARIÑO, EL EQUIPO DE LARESE STORE", fd, sub, esp=fd.size * 0.18)
     y += cp.alto_linea(fd) + (60 if h else 40)
-    cp.pie(img, y, 30 if h else 26, cp.GRANATE)
+    if bordo:
+        g.pie(img, y, 30 if h else 26)
+    else:
+        cp.pie(img, y, 30 if h else 26, cp.GRANATE)
     confeti(img, [(30, 30, W - 30, 90 if h else 70, 22), (20, 400, 75, H - 400, 8),
-                  (W - 75, 400, W - 20, H - 400, 8), (30, H - 70, W - 30, H - 20, 14)], 2027)
+                  (W - 75, 400, W - 20, H - 400, 8), (30, H - 70, W - 30, H - 20, 14)], 2027, g.CREMA if bordo else cp.GRANATE)
     img.convert("RGB").save(os.path.join(AQUI, salida), quality=95)
 
 
 if __name__ == "__main__":
     pieza(1080, 1350, "feliz-2027-post.png")
     pieza(1080, 1920, "feliz-2027-historia.png")
+    pieza(1080, 1350, "feliz-2027-bordo-post.png", bordo=True)
+    pieza(1080, 1920, "feliz-2027-bordo-historia.png", bordo=True)
