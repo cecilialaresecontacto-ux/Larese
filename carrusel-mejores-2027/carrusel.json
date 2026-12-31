@@ -1356,6 +1356,533 @@
     }
    ],
    "cta": "Link en la bio para comprar"
+  },
+  {
+   "linea": "Top 2027 · Nº 34",
+   "titulo": [
+    "Figue Érotique"
+   ],
+   "tam_titulo": 0.85,
+   "bajada": "Frutal y goloso",
+   "notas": [
+    [
+     "Salida",
+     [
+      "Higo Kadota",
+      "Bergamota verde"
+     ]
+    ],
+    [
+     "Corazón",
+     [
+      "Azúcar mascabo",
+      "Hoja de higuera"
+     ]
+    ],
+    [
+     "Fondo",
+     [
+      "Ylang-ylang",
+      "Vetiver"
+     ]
+    ]
+   ],
+   "productos": [
+    {
+     "foto": "recortes/figue-erotique.png",
+     "nombre": "Figue Érotique",
+     "detalle": "Tom Ford · Eau de Parfum",
+     "escala": 1.15
+    }
+   ],
+   "cta": "Link en la bio para comprar"
+  },
+  {
+   "linea": "Top 2027 · Nº 35",
+   "titulo": [
+    "Scandal Absolu"
+   ],
+   "tam_titulo": 0.85,
+   "bajada": "Chipre ambarado",
+   "notas": [
+    [
+     "Salida",
+     [
+      "Higo negro"
+     ]
+    ],
+    [
+     "Corazón",
+     [
+      "Tuberosa"
+     ]
+    ],
+    [
+     "Fondo",
+     [
+      "Sándalo"
+     ]
+    ]
+   ],
+   "productos": [
+    {
+     "foto": "recortes/scandal-absolu.png",
+     "nombre": "Scandal Absolu",
+     "detalle": "Jean Paul Gaultier · Parfum Concentré",
+     "escala": 1.15
+    }
+   ],
+   "cta": "Link en la bio para comprar"
+  },
+  {
+   "linea": "Top 2027 · Nº 36",
+   "titulo": [
+    "Fame Intense"
+   ],
+   "tam_titulo": 1.0,
+   "bajada": "Amaderado y solar",
+   "notas": [
+    [
+     "Salida",
+     [
+      "Agua de coco",
+      "Bergamota",
+      "Pimienta rosa"
+     ]
+    ],
+    [
+     "Corazón",
+     [
+      "Incienso",
+      "Ylang-ylang",
+      "Jazmín"
+     ]
+    ],
+    [
+     "Fondo",
+     [
+      "Sándalo",
+      "Almizcle mineral",
+      "Cedro"
+     ]
+    ]
+   ],
+   "productos": [
+    {
+     "foto": "recortes/fame-intense.png",
+     "nombre": "Fame Intense",
+     "detalle": "Rabanne · Eau de Parfum Intense",
+     "escala": 1.15
+    }
+   ],
+   "cta": "Link en la bio para comprar"
+  },
+  {
+   "linea": "Top 2027 · Nº 37",
+   "titulo": [
+    "Yara"
+   ],
+   "tam_titulo": 1.0,
+   "bajada": "Dulce y cremoso",
+   "notas": [
+    [
+     "Salida",
+     [
+      "Orquídea",
+      "Heliotropo",
+      "Mandarina"
+     ]
+    ],
+    [
+     "Corazón",
+     [
+      "Acorde goloso",
+      "Frutas tropicales"
+     ]
+    ],
+    [
+     "Fondo",
+     [
+      "Vainilla",
+      "Almizcle",
+      "Sándalo"
+     ]
+    ]
+   ],
+   "productos": [
+    {
+     "foto": "recortes/yara.png",
+     "nombre": "Yara",
+     "detalle": "Lattafa · Eau de Parfum",
+     "escala": 1.15
+    }
+   ],
+   "cta": "Link en la bio para comprar"
+  },
+  {
+   "linea": "Top 2027 · Nº 38",
+   "titulo": [
+    "Hawas Diva"
+   ],
+   "tam_titulo": 1.0,
+   "bajada": "Dulce y seductor",
+   "notas": [
+    [
+     "Salida",
+     [
+      "Frutos rojos",
+      "Ruibarbo",
+      "Lichi"
+     ]
+    ],
+    [
+     "Corazón",
+     [
+      "Rosa",
+      "Incienso",
+      "Cedro"
+     ]
+    ],
+    [
+     "Fondo",
+     [
+      "Vainilla",
+      "Ámbar gris",
+      "Almizcle"
+     ]
+    ]
+   ],
+   "productos": [
+    {
+     "foto": "recortes/hawas-diva.png",
+     "nombre": "Hawas Diva",
+     "detalle": "Rasasi · Eau de Parfum",
+     "escala": 1.15
+    }
+   ],
+   "cta": "Link en la bio para comprar"
+  },
+  {
+   "linea": "Top 2027 · Nº 39",
+   "titulo": [
+    "Black Opium Over Red"
+   ],
+   "tam_titulo": 0.72,
+   "bajada": "Goloso y frutal",
+   "notas": [
+    [
+     "Salida",
+     [
+      "Cereza",
+      "Mandarina",
+      "Casis"
+     ]
+    ],
+    [
+     "Corazón",
+     [
+      "Jazmín",
+      "Té negro",
+      "Azahar"
+     ]
+    ],
+    [
+     "Fondo",
+     [
+      "Café",
+      "Vainilla",
+      "Pachulí"
+     ]
+    ]
+   ],
+   "productos": [
+    {
+     "foto": "recortes/black-opium-over-red.png",
+     "nombre": "Over Red",
+     "detalle": "Yves Saint Laurent · Eau de Parfum",
+     "escala": 1.15
+    }
+   ],
+   "cta": "Link en la bio para comprar"
+  },
+  {
+   "linea": "Top 2027 · Nº 40",
+   "titulo": [
+    "Purple Melancholia"
+   ],
+   "tam_titulo": 0.85,
+   "bajada": "Floral cálido",
+   "notas": [
+    [
+     "Salida",
+     [
+      "Ciruela"
+     ]
+    ],
+    [
+     "Corazón",
+     [
+      "Osmanto",
+      "Jazmín"
+     ]
+    ],
+    [
+     "Fondo",
+     [
+      "Vainilla",
+      "Cashmeran",
+      "Guayaco"
+     ]
+    ]
+   ],
+   "productos": [
+    {
+     "foto": "recortes/purple-melancholia-donna.png",
+     "nombre": "Purple Melancholia",
+     "detalle": "Valentino · Donna Born in Roma",
+     "escala": 1.15
+    }
+   ],
+   "cta": "Link en la bio para comprar"
+  },
+  {
+   "linea": "Top 2027 · Nº 41",
+   "titulo": [
+    "Existence"
+   ],
+   "tam_titulo": 1.0,
+   "bajada": "Floral luminoso",
+   "notas": [
+    [
+     "Salida",
+     [
+      "Lirio de los valles",
+      "Rosa"
+     ]
+    ],
+    [
+     "Corazón",
+     [
+      "Incienso",
+      "Láudano"
+     ]
+    ],
+    [
+     "Fondo",
+     [
+      "Ámbar gris",
+      "Almizcle blanco",
+      "Benjuí"
+     ]
+    ]
+   ],
+   "productos": [
+    {
+     "foto": "recortes/existence.png",
+     "nombre": "Existence",
+     "detalle": "Amouage · Eau de Parfum",
+     "escala": 1.15
+    }
+   ],
+   "cta": "Link en la bio para comprar"
+  },
+  {
+   "linea": "Top 2027 · Nº 42",
+   "titulo": [
+    "Gorgeous Gardenia",
+    "Intense"
+   ],
+   "tam_titulo": 0.85,
+   "bajada": "Floral goloso amaderado",
+   "notas": [
+    [
+     "Salida",
+     [
+      "Mandarina"
+     ]
+    ],
+    [
+     "Corazón",
+     [
+      "Gardenia",
+      "Hedione"
+     ]
+    ],
+    [
+     "Fondo",
+     [
+      "Sándalo"
+     ]
+    ]
+   ],
+   "productos": [
+    {
+     "foto": "recortes/flora-gardenia-intense.png",
+     "nombre": "Gardenia Intense",
+     "detalle": "Gucci Flora · Eau de Parfum Intense",
+     "escala": 1.15
+    }
+   ],
+   "cta": "Link en la bio para comprar"
+  },
+  {
+   "linea": "Top 2027 · Nº 43",
+   "titulo": [
+    "Libre L'Absolu",
+    "Platine"
+   ],
+   "tam_titulo": 0.85,
+   "bajada": "Floral fresco",
+   "notas": [
+    [
+     "Salida",
+     [
+      "Aldehídos",
+      "Bergamota",
+      "Mandarina"
+     ]
+    ],
+    [
+     "Corazón",
+     [
+      "Azahar",
+      "Lavanda blanca"
+     ]
+    ],
+    [
+     "Fondo",
+     [
+      "Vainilla Bourbon",
+      "Ámbar gris"
+     ]
+    ]
+   ],
+   "productos": [
+    {
+     "foto": "recortes/libre-platine.png",
+     "nombre": "L'Absolu Platine",
+     "detalle": "Yves Saint Laurent · Eau de Parfum",
+     "escala": 1.15
+    }
+   ],
+   "cta": "Link en la bio para comprar"
+  },
+  {
+   "linea": "Top 2027 · Nº 44",
+   "titulo": [
+    "Le Male In Blue"
+   ],
+   "tam_titulo": 0.85,
+   "bajada": "Aromático fresco",
+   "notas": [
+    [
+     "Salida",
+     [
+      "Anís"
+     ]
+    ],
+    [
+     "Corazón",
+     [
+      "Lavanda azul"
+     ]
+    ],
+    [
+     "Fondo",
+     [
+      "Benjuí"
+     ]
+    ]
+   ],
+   "productos": [
+    {
+     "foto": "recortes/le-male-in-blue.png",
+     "nombre": "Le Male In Blue",
+     "detalle": "Jean Paul Gaultier · Eau de Parfum",
+     "escala": 1.15
+    }
+   ],
+   "cta": "Link en la bio para comprar"
+  },
+  {
+   "linea": "Top 2027 · Nº 45",
+   "titulo": [
+    "The One"
+   ],
+   "tam_titulo": 1.0,
+   "bajada": "Especiado y ambarado",
+   "notas": [
+    [
+     "Salida",
+     [
+      "Pomelo",
+      "Albahaca"
+     ]
+    ],
+    [
+     "Corazón",
+     [
+      "Jengibre",
+      "Cardamomo"
+     ]
+    ],
+    [
+     "Fondo",
+     [
+      "Tabaco",
+      "Ámbar"
+     ]
+    ]
+   ],
+   "productos": [
+    {
+     "foto": "recortes/the-one.png",
+     "nombre": "The One",
+     "detalle": "Dolce & Gabbana · For Men",
+     "escala": 1.15
+    }
+   ],
+   "cta": "Link en la bio para comprar"
+  },
+  {
+   "linea": "Top 2027 · Nº 46",
+   "titulo": [
+    "Acqua di Giò Elixir"
+   ],
+   "tam_titulo": 0.72,
+   "bajada": "Acuático amaderado",
+   "notas": [
+    [
+     "Salida",
+     [
+      "Bergamota",
+      "Mandarina verde"
+     ]
+    ],
+    [
+     "Corazón",
+     [
+      "Acorde acuático",
+      "Violeta"
+     ]
+    ],
+    [
+     "Fondo",
+     [
+      "Pachulí",
+      "Cuero"
+     ]
+    ]
+   ],
+   "productos": [
+    {
+     "foto": "recortes/acqua-di-gio-elixir.png",
+     "nombre": "Acqua di Giò Elixir",
+     "detalle": "Giorgio Armani · Parfum",
+     "escala": 1.15
+    }
+   ],
+   "cta": "Link en la bio para comprar"
   }
  ]
 }
