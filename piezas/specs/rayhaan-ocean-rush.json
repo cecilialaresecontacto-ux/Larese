@@ -1,0 +1,13 @@
+{
+  "titulo": "Ocean Rush",
+  "marca": "Rayhaan",
+  "tipo": "Eau de Parfum 100 ml",
+  "para": "Para él",
+  "imagen": "../fotos/rayhaan-ocean-rush.png",
+  "precio": 165000,
+  "notas": [
+    ["Salida", ["Bergamota", "Mandarina verde", "Notas marinas"]],
+    ["Corazón", ["Lavanda", "Lentisco", "Romero", "Ciprés"]],
+    ["Fondo", ["Almizcle", "Pachulí", "Ámbar mineral"]]
+  ]
+}

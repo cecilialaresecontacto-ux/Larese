@@ -1,0 +1,35 @@
+{
+  "titulo": "Irresistible",
+  "marca": "Givenchy",
+  "tipo": "Set EDP 80 ml + loción 75 ml + 12,5 ml",
+  "para": "Para ella",
+  "linea": "Set de regalo · Especial Navidad",
+  "etiqueta": "Especial Navidad",
+  "imagen": "../fotos/givenchy-irresistible-set-navidad.png",
+  "precio": null,
+  "notas": [
+    [
+      "Salida",
+      [
+        "Pera",
+        "Ambreta"
+      ]
+    ],
+    [
+      "Corazón",
+      [
+        "Rosa",
+        "Iris"
+      ]
+    ],
+    [
+      "Fondo",
+      [
+        "Cedro",
+        "Madera rubia"
+      ]
+    ]
+  ],
+  "color": "#5A1020",
+  "shopify_id": 15710187323605
+}

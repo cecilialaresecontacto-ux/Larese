@@ -1,0 +1,34 @@
+{
+  "titulo": "Stronger With You Powerfully",
+  "marca": "Emporio Armani",
+  "tipo": "Eau de Parfum 100 ml",
+  "para": "Para él",
+  "imagen": "../fotos/emporio-armani-stronger-with-you-powerfully.png",
+  "precio": 783000,
+  "notas": [
+    [
+      "Salida",
+      [
+        "Cereza",
+        "Mandarina"
+      ]
+    ],
+    [
+      "Corazón",
+      [
+        "Lavanda",
+        "Especias"
+      ]
+    ],
+    [
+      "Fondo",
+      [
+        "Vainilla",
+        "Castaña confitada",
+        "Maderas ambaradas"
+      ]
+    ]
+  ],
+  "color": "#5A1020",
+  "shopify_id": 15507764674773
+}

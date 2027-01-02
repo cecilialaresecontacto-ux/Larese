@@ -1,0 +1,38 @@
+{
+  "titulo": "L'Eau d'Issey Pour Homme",
+  "marca": "Issey Miyake",
+  "tipo": "Set EDT 125 ml + 40 ml",
+  "para": "Para él",
+  "imagen": "../fotos/issey-miyake-leau-dissey-pour-homme-duo-nomade.png",
+  "precio": 465000,
+  "notas": [
+    [
+      "Salida",
+      [
+        "Yuzu",
+        "Mandarina",
+        "Ciprés",
+        "Salvia"
+      ]
+    ],
+    [
+      "Corazón",
+      [
+        "Nenúfar azul",
+        "Nuez moscada",
+        "Azafrán"
+      ]
+    ],
+    [
+      "Fondo",
+      [
+        "Vetiver",
+        "Sándalo",
+        "Tabaco",
+        "Almizcle"
+      ]
+    ]
+  ],
+  "color": "#5A1020",
+  "shopify_id": 15713510031573
+}

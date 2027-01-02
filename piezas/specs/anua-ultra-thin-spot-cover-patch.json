@@ -1,0 +1,15 @@
+{
+  "marca": "Anua",
+  "titulo": "Spot Cover Patch",
+  "subtitulo": "Parches para granitos · 75 u.",
+  "frase": "Ceramidas + cica",
+  "imagen": "../fotos/anua-ultra-thin-spot-cover-patch.png",
+  "beneficios": [
+    ["brillo", "Ultra finos e **invisibles** (0,25 mm)"],
+    ["gota", "**Calman** y protegen el granito"],
+    ["ondas", "Se usan **de día y de noche**"],
+    ["masaje", "Skincare **coreano**, 75 parches"]
+  ],
+  "precio": 110250,
+  "cta": "¡Pedí el tuyo!"
+}

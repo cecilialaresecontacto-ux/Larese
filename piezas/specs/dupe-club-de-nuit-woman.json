@@ -1,0 +1,7 @@
+{
+  "linea": "Si te gusta el importado, probá su dupe",
+  "importado": {"nombre": "Coco Mademoiselle", "marca": "Chanel", "imagen": "../fotos/coco-mademoiselle-intense.jpg", "precio": 1204000},
+  "dupe": {"nombre": "Club de Nuit Woman", "marca": "Armaf", "imagen": "../fotos/club-de-nuit-woman.png"},
+  "precio": 215000,
+  "cta": "¡Pedí el tuyo!"
+}

@@ -1,0 +1,15 @@
+{
+  "titulo": "Eau d'Ombré Leather",
+  "marca": "Tom Ford",
+  "tipo": "Eau de Toilette 100 ml",
+  "para": "Para él",
+  "imagen": "../fotos/tom-ford-eau-dombre-leather.png",
+  "precio": 1200000,
+  "notas": [
+    ["Salida", ["Jengibre", "Cilantro", "Cardamomo"]],
+    ["Corazón", ["Cuero", "Vainilla"]],
+    ["Fondo", ["Vetiver", "Ámbar", "Almizcle", "Sándalo"]]
+  ],
+  "color": "#5A1020",
+  "shopify_id": 15713433485525
+}

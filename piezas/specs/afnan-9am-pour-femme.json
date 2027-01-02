@@ -1,0 +1,35 @@
+{
+  "titulo": "9am Pour Femme",
+  "marca": "Afnan",
+  "tipo": "Eau de Parfum 100 ml",
+  "para": "Para ella",
+  "imagen": "../fotos/afnan-9am-pour-femme.png",
+  "precio": 244800,
+  "notas": [
+    [
+      "Salida",
+      [
+        "Mandarina",
+        "Bergamota",
+        "Pomelo"
+      ]
+    ],
+    [
+      "Corazón",
+      [
+        "Grosella negra",
+        "Frambuesa"
+      ]
+    ],
+    [
+      "Fondo",
+      [
+        "Almizcle",
+        "Ámbar",
+        "Naranja"
+      ]
+    ]
+  ],
+  "color": "#5A1020",
+  "shopify_id": 15775781060821
+}

@@ -1,0 +1,15 @@
+{
+  "titulo": "Born in Roma Ruby",
+  "marca": "Valentino",
+  "tipo": "Uomo · Eau de Toilette 100 ml",
+  "para": "Para él",
+  "imagen": "../fotos/valentino-born-in-roma-ruby-uomo.png",
+  "precio": 860000,
+  "notas": [
+    ["Salida", ["Frambuesa"]],
+    ["Corazón", ["Lavanda"]],
+    ["Fondo", ["Maderas cremosas"]]
+  ],
+  "color": "#5A1020",
+  "shopify_id": 15764164247765
+}

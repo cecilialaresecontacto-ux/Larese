@@ -1,0 +1,30 @@
+{
+  "marca": "Medicube",
+  "titulo": "Ribbon Cherry",
+  "subtitulo": "Glass Hair Brush",
+  "frase": "Cabello más liso, brillante y saludable",
+  "imagen": "../fotos/medicube-ribbon-cherry.png",
+  "beneficios": [
+    [
+      "brillo",
+      "Efecto **glass hair** con más brillo"
+    ],
+    [
+      "ondas",
+      "Controla el **frizz** y la estática"
+    ],
+    [
+      "peine",
+      "**Desenreda** sin dolor y con menos quiebre"
+    ],
+    [
+      "gota",
+      "Distribuye los **aceites** y las cremas"
+    ],
+    [
+      "masaje",
+      "**Masaje** suave en el cuero cabelludo"
+    ]
+  ],
+  "cta": "¡Pedí el tuyo!"
+}

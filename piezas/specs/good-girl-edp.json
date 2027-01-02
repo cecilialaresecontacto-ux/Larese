@@ -1,0 +1,13 @@
+{
+  "titulo": "Good Girl",
+  "marca": "Carolina Herrera",
+  "tipo": "Eau de Parfum 80 ml",
+  "para": "Para ella",
+  "imagen": "../fotos/good-girl-edp.jpg",
+  "precio": 584000,
+  "notas": [
+    ["Salida", ["Almendra", "Café", "Bergamota"]],
+    ["Corazón", ["Nardo", "Jazmín sambac", "Rosa búlgara"]],
+    ["Fondo", ["Haba tonka", "Cacao", "Vainilla", "Sándalo"]]
+  ]
+}

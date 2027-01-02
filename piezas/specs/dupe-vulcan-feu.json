@@ -1,0 +1,7 @@
+{
+  "linea": "Si te gusta el importado, probá su dupe",
+  "importado": {"nombre": "God of Fire", "marca": "Stéphane Humbert Lucas", "imagen": "../fotos/god-of-fire.png"},
+  "dupe": {"nombre": "Vulcan Feu", "marca": "French Avenue", "imagen": "../fotos/vulcan-feu.png"},
+  "precio": 185600,
+  "cta": "¡Pedí el tuyo!"
+}

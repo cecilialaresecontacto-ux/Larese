@@ -1,0 +1,35 @@
+{
+  "titulo": "Hawas Black",
+  "marca": "Rasasi",
+  "tipo": "Eau de Parfum 100 ml",
+  "para": "Para él",
+  "imagen": "../fotos/rasasi-hawas-black.jpg",
+  "precio": 182600,
+  "notas": [
+    [
+      "Salida",
+      [
+        "Bergamota",
+        "Ananá",
+        "Pomelo"
+      ]
+    ],
+    [
+      "Corazón",
+      [
+        "Pachulí",
+        "Cedro",
+        "Jazmín"
+      ]
+    ],
+    [
+      "Fondo",
+      [
+        "Musgo de roble",
+        "Maderas",
+        "Ámbar"
+      ]
+    ]
+  ],
+  "color": "#8E6E58"
+}

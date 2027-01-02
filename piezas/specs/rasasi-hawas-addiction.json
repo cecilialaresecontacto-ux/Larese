@@ -1,0 +1,13 @@
+{
+  "titulo": "Hawas Addiction",
+  "marca": "Rasasi",
+  "tipo": "Eau de Parfum 100 ml",
+  "para": "Unisex",
+  "imagen": "../fotos/rasasi-hawas-addiction.jpg",
+  "precio": 274400,
+  "notas": [
+    ["Salida", ["Caramelo", "Algodón de azúcar", "Malvavisco"]],
+    ["Corazón", ["Leche de coco", "Vainilla", "Leche"]],
+    ["Fondo", ["Ámbar", "Musgo", "Cedro"]]
+  ]
+}

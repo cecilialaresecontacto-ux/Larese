@@ -1,0 +1,15 @@
+{
+  "titulo": "Odyssey Aoud",
+  "marca": "Armaf",
+  "tipo": "Perfume Body Spray 200 ml",
+  "para": "Para él",
+  "linea": "Body Spray · Para él",
+  "imagen": "../fotos/armaf-odyssey-aoud-body-spray.jpg",
+  "precio": 55800,
+  "notas": [
+    ["Salida", ["Azafrán", "Nuez moscada", "Lavanda"]],
+    ["Corazón", ["Oud", "Maderas"]],
+    ["Fondo", ["Ambroxan", "Almizcle", "Pachulí"]]
+  ],
+  "color": "#8A4E2C"
+}

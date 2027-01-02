@@ -1,0 +1,35 @@
+{
+  "titulo": "Invictus",
+  "marca": "Rabanne",
+  "tipo": "Set EDT 100 ml + desodorante 150 ml",
+  "para": "Para él",
+  "linea": "Set de regalo · Especial Navidad",
+  "etiqueta": "Especial Navidad",
+  "imagen": "../fotos/rabanne-invictus-set-navidad.png",
+  "precio": null,
+  "notas": [
+    [
+      "Salida",
+      [
+        "Pomelo",
+        "Notas marinas"
+      ]
+    ],
+    [
+      "Corazón",
+      [
+        "Laurel",
+        "Jazmín"
+      ]
+    ],
+    [
+      "Fondo",
+      [
+        "Ámbar gris",
+        "Guayaco"
+      ]
+    ]
+  ],
+  "color": "#5A1020",
+  "shopify_id": 15710184997077
+}

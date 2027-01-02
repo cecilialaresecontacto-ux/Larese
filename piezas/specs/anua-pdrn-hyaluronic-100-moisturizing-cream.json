@@ -1,0 +1,15 @@
+{
+  "marca": "Anua",
+  "titulo": "PDRN 100+",
+  "subtitulo": "Crema hidratante · 60 ml",
+  "frase": "PDRN + ácido hialurónico",
+  "imagen": "../fotos/anua-pdrn-hyaluronic-100-moisturizing-cream.png",
+  "beneficios": [
+    ["gota", "**Hidratación** profunda por horas"],
+    ["brillo", "Piel suave, con **efecto glow**"],
+    ["ondas", "Textura **liviana** que no engrasa"],
+    ["masaje", "Skincare **coreano** para todo tipo de piel"]
+  ],
+  "precio": 120650,
+  "cta": "¡Pedí el tuyo!"
+}

@@ -1,0 +1,14 @@
+{
+  "titulo": "Hawas Reina",
+  "marca": "Rasasi",
+  "tipo": "Eau de Parfum 100 ml",
+  "para": "Para ella",
+  "imagen": "../fotos/rasasi-hawas-reina.jpg",
+  "precio": 269000,
+  "notas": [
+    ["Salida", ["Damasco", "Pera", "Canela"]],
+    ["Corazón", ["Jazmín", "Frangipani", "Azahar", "Coco", "Café"]],
+    ["Fondo", ["Vainilla", "Almizcle blanco", "Sándalo", "Ámbar"]]
+  ],
+  "color": "#6B2A8C"
+}

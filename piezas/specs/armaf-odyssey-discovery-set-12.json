@@ -1,0 +1,33 @@
+{
+  "titulo": "Discovery Set",
+  "marca": "Armaf Odyssey",
+  "tipo": "Eau de Parfum · 12 x 10 ml",
+  "linea": "Set de regalo · 12 perfumes",
+  "imagen": "../fotos/armaf-odyssey-discovery-set-12.png",
+  "precio": 389000,
+  "notas": [
+    [
+      "Incluye",
+      [
+        "Homme",
+        "Homme White",
+        "Mandarin Sky",
+        "Mega",
+        "Tyrant",
+        "Wild One"
+      ]
+    ],
+    [
+      "Y además",
+      [
+        "Aqua",
+        "Femme",
+        "Aoud",
+        "Candee",
+        "Spectra",
+        "Limoni"
+      ]
+    ]
+  ],
+  "color": "#0E8E99"
+}

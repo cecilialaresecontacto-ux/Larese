@@ -1,0 +1,38 @@
+{
+  "titulo": "Dylan Blue",
+  "marca": "Versace",
+  "tipo": "Set de regalo 3 piezas con neceser",
+  "para": "Para él",
+  "linea": "Set de regalo · Especial Navidad",
+  "etiqueta": "Especial Navidad",
+  "imagen": "../fotos/versace-dylan-blue-set-navidad.png",
+  "precio": null,
+  "notas": [
+    [
+      "Salida",
+      [
+        "Bergamota",
+        "Pomelo",
+        "Hoja de higo"
+      ]
+    ],
+    [
+      "Corazón",
+      [
+        "Hoja de violeta",
+        "Pimienta negra",
+        "Pachulí"
+      ]
+    ],
+    [
+      "Fondo",
+      [
+        "Incienso",
+        "Haba tonka",
+        "Azafrán"
+      ]
+    ]
+  ],
+  "color": "#5A1020",
+  "shopify_id": 15710187356373
+}

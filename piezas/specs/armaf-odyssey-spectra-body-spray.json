@@ -1,0 +1,15 @@
+{
+  "titulo": "Odyssey Spectra",
+  "marca": "Armaf",
+  "tipo": "Perfume Body Spray 200 ml",
+  "para": "Unisex",
+  "linea": "Body Spray · Unisex",
+  "imagen": "../fotos/armaf-odyssey-spectra-body-spray.png",
+  "precio": 56700,
+  "notas": [
+    ["Salida", ["Manzana", "Bergamota", "Canela"]],
+    ["Corazón", ["Lavanda", "Azahar", "Lirio de los valles"]],
+    ["Fondo", ["Tabaco", "Haba tonka", "Vainilla"]]
+  ],
+  "color": "#3F2A6B"
+}

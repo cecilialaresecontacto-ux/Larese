@@ -1,0 +1,15 @@
+{
+  "titulo": "9pm Elixir",
+  "marca": "Afnan",
+  "tipo": "Parfum Intense 100 ml",
+  "para": "Unisex",
+  "imagen": "../fotos/afnan-9pm-elixir.png",
+  "precio": 234000,
+  "notas": [
+    ["Salida", ["Cardamomo", "Nuez moscada", "Elemi"]],
+    ["Corazón", ["Pimienta de Jamaica", "Cuero", "Lavanda"]],
+    ["Fondo", ["Vainilla", "Pachulí", "Ládano"]]
+  ],
+  "color": "#5A1020",
+  "shopify_id": 15775655526613
+}

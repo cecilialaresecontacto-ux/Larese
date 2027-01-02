@@ -1,0 +1,14 @@
+{
+  "titulo": "Private Luceo",
+  "marca": "Rasasi Hawas",
+  "tipo": "Extrait de Parfum 100 ml",
+  "para": "Unisex",
+  "imagen": "../fotos/rasasi-hawas-private-luceo.jpg",
+  "precio": 419000,
+  "notas": [
+    ["Salida", ["Jengibre", "Bergamota", "Limón"]],
+    ["Corazón", ["Cardamomo", "Nuez moscada", "Magnolia"]],
+    ["Fondo", ["Pachulí", "Vetiver", "Cedro", "Ámbar"]]
+  ],
+  "color": "#1E6B66"
+}

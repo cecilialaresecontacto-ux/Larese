@@ -1,0 +1,13 @@
+{
+  "titulo": "Black Opium",
+  "marca": "Yves Saint Laurent",
+  "tipo": "Eau de Parfum 90 ml",
+  "para": "Para ella",
+  "imagen": "../fotos/ysl-black-opium.png",
+  "precio": 668400,
+  "notas": [
+    ["Salida", ["Pera", "Pimienta rosa", "Flor de azahar"]],
+    ["Corazón", ["Café", "Jazmín", "Almendra amarga", "Regaliz"]],
+    ["Fondo", ["Vainilla", "Pachulí", "Cedro", "Cachemira"]]
+  ]
+}

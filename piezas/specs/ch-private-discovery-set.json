@@ -1,0 +1,11 @@
+{
+  "titulo": "Discovery Set Private Collection",
+  "marca": "Carolina Herrera",
+  "tipo": "Eau de Parfum · 5 perfumes",
+  "linea": "Set de regalo · Unisex",
+  "imagen": "../fotos/ch-private-discovery-set.png",
+  "precio": 680000,
+  "notas": [
+    ["Incluye", ["True Oud", "Gold Incense", "Sandal Ruby", "Stallion Leather", "Mystery Tobacco"]]
+  ]
+}

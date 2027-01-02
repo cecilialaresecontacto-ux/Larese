@@ -1,0 +1,29 @@
+{
+  "titulo": "Wood Sage & Sea Salt",
+  "marca": "Jo Malone London",
+  "tipo": "Cologne 100 ml",
+  "para": "Unisex",
+  "imagen": "../fotos/jo-malone-wood-sage-sea-salt.png",
+  "precio": 873000,
+  "notas": [
+    [
+      "Salida",
+      [
+        "Semillas de ambreta"
+      ]
+    ],
+    [
+      "Corazón",
+      [
+        "Sal marina"
+      ]
+    ],
+    [
+      "Fondo",
+      [
+        "Salvia"
+      ]
+    ]
+  ],
+  "color": "#5A1020"
+}

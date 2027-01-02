@@ -1,0 +1,2183 @@
+[
+ {
+  "slug": "pharaoh-rayhaan",
+  "input": {
+   "title": "RAYHAAN PHARAOH EDP 100 ML",
+   "vendor": "Rayhaan",
+   "productType": "Árabes Premium",
+   "tags": [
+    "Botella entera",
+    "Familia: Oriental",
+    "Unisex"
+   ],
+   "status": "ACTIVE",
+   "descriptionHtml": "<p><strong>Precio contado:</strong> 96.000 Gs<br><strong>En 2 cuotas:</strong> 2 pagos de 52.800 Gs (total 105.600 Gs, incluye 10% de interés)</p><p>Pharaoh de Rayhaan es un ámbar especiado, cálido y con carácter: abre con azafrán y cardamomo, pasa a un corazón de café tostado y gamuza, y termina en maderas, haba tonka y vainilla.</p><p><strong>Notas olfativas</strong></p><ul><li><strong>Salida:</strong> Azafrán, Cardamomo, Aceite de cade, Notas licorosas.</li><li><strong>Corazón:</strong> Café tostado, Benjuí, Gamuza.</li><li><strong>Fondo:</strong> Madera de guayaco, Haba tonka, Ládano, Vainilla, Madera ambarada.</li></ul><p>Perfume 100% original. Envíos a todo Paraguay.</p>",
+   "productOptions": [
+    {
+     "name": "Tamaño",
+     "values": [
+      {
+       "name": "100 ml"
+      }
+     ]
+    },
+    {
+     "name": "Forma de pago",
+     "values": [
+      {
+       "name": "Contado"
+      },
+      {
+       "name": "2 cuotas de 52.800 Gs"
+      }
+     ]
+    }
+   ],
+   "variants": [
+    {
+     "optionValues": [
+      {
+       "optionName": "Tamaño",
+       "name": "100 ml"
+      },
+      {
+       "optionName": "Forma de pago",
+       "name": "Contado"
+      }
+     ],
+     "price": "96000",
+     "sku": "pharaoh-rayhaan-100ml-contado",
+     "taxable": true,
+     "inventoryPolicy": "DENY",
+     "inventoryItem": {
+      "tracked": false,
+      "requiresShipping": true
+     }
+    },
+    {
+     "optionValues": [
+      {
+       "optionName": "Tamaño",
+       "name": "100 ml"
+      },
+      {
+       "optionName": "Forma de pago",
+       "name": "2 cuotas de 52.800 Gs"
+      }
+     ],
+     "price": "105600",
+     "sku": "pharaoh-rayhaan-100ml-2cuotas",
+     "taxable": true,
+     "inventoryPolicy": "DENY",
+     "inventoryItem": {
+      "tracked": false,
+      "requiresShipping": true
+     }
+    }
+   ]
+  }
+ },
+ {
+  "slug": "now-women-rave",
+  "input": {
+   "title": "RAVE NOW WOMEN EDP 100 ML",
+   "vendor": "Rave",
+   "productType": "Árabes Premium",
+   "tags": [
+    "Botella entera",
+    "Estilo: Dulce floral",
+    "Familia: Floral",
+    "Femenino"
+   ],
+   "status": "ACTIVE",
+   "descriptionHtml": "<p><strong>Precio contado:</strong> 102.500 Gs<br><strong>En 2 cuotas:</strong> 2 pagos de 56.400 Gs (total 112.800 Gs, incluye 10% de interés)</p><p>Now Women de Rave (Lattafa) es un floral frutal gourmand: frutos rojos y naranja de entrada, un corazón suave de malvavisco y flores blancas, y un fondo cremoso de vainilla y almizcle.</p><p><strong>Notas olfativas</strong></p><ul><li><strong>Salida:</strong> Frutos rojos, Naranja.</li><li><strong>Corazón:</strong> Malvavisco, Lirio de los valles, Jazmín.</li><li><strong>Fondo:</strong> Vainilla, Musgo, Almizcle.</li></ul><p>Perfume 100% original. Envíos a todo Paraguay.</p>",
+   "productOptions": [
+    {
+     "name": "Tamaño",
+     "values": [
+      {
+       "name": "100 ml"
+      }
+     ]
+    },
+    {
+     "name": "Forma de pago",
+     "values": [
+      {
+       "name": "Contado"
+      },
+      {
+       "name": "2 cuotas de 56.400 Gs"
+      }
+     ]
+    }
+   ],
+   "variants": [
+    {
+     "optionValues": [
+      {
+       "optionName": "Tamaño",
+       "name": "100 ml"
+      },
+      {
+       "optionName": "Forma de pago",
+       "name": "Contado"
+      }
+     ],
+     "price": "102500",
+     "sku": "now-women-rave-100ml-contado",
+     "taxable": true,
+     "inventoryPolicy": "DENY",
+     "inventoryItem": {
+      "tracked": false,
+      "requiresShipping": true
+     }
+    },
+    {
+     "optionValues": [
+      {
+       "optionName": "Tamaño",
+       "name": "100 ml"
+      },
+      {
+       "optionName": "Forma de pago",
+       "name": "2 cuotas de 56.400 Gs"
+      }
+     ],
+     "price": "112800",
+     "sku": "now-women-rave-100ml-2cuotas",
+     "taxable": true,
+     "inventoryPolicy": "DENY",
+     "inventoryItem": {
+      "tracked": false,
+      "requiresShipping": true
+     }
+    }
+   ]
+  }
+ },
+ {
+  "slug": "now-white-rave",
+  "input": {
+   "title": "RAVE NOW WHITE EDP 100 ML",
+   "vendor": "Rave",
+   "productType": "Árabes Premium",
+   "tags": [
+    "Botella entera",
+    "Estilo: Fresco",
+    "Familia: Fresca",
+    "Unisex"
+   ],
+   "status": "ACTIVE",
+   "descriptionHtml": "<p><strong>Precio contado:</strong> 103.500 Gs<br><strong>En 2 cuotas:</strong> 2 pagos de 56.950 Gs (total 113.900 Gs, incluye 10% de interés)</p><p>Now White de Rave (Lattafa) es un cítrico fresco y limpio: pomelo y bergamota, manzana verde, y un fondo suave de almizcle, cashmeran y ámbar. Ideal para el día y el calor.</p><p><strong>Notas olfativas</strong></p><ul><li><strong>Salida:</strong> Pomelo, Bergamota.</li><li><strong>Corazón:</strong> Manzana verde, Pachulí.</li><li><strong>Fondo:</strong> Almizcle, Cashmeran, Ámbar.</li></ul><p>Perfume 100% original. Envíos a todo Paraguay.</p>",
+   "productOptions": [
+    {
+     "name": "Tamaño",
+     "values": [
+      {
+       "name": "100 ml"
+      }
+     ]
+    },
+    {
+     "name": "Forma de pago",
+     "values": [
+      {
+       "name": "Contado"
+      },
+      {
+       "name": "2 cuotas de 56.950 Gs"
+      }
+     ]
+    }
+   ],
+   "variants": [
+    {
+     "optionValues": [
+      {
+       "optionName": "Tamaño",
+       "name": "100 ml"
+      },
+      {
+       "optionName": "Forma de pago",
+       "name": "Contado"
+      }
+     ],
+     "price": "103500",
+     "sku": "now-white-rave-100ml-contado",
+     "taxable": true,
+     "inventoryPolicy": "DENY",
+     "inventoryItem": {
+      "tracked": false,
+      "requiresShipping": true
+     }
+    },
+    {
+     "optionValues": [
+      {
+       "optionName": "Tamaño",
+       "name": "100 ml"
+      },
+      {
+       "optionName": "Forma de pago",
+       "name": "2 cuotas de 56.950 Gs"
+      }
+     ],
+     "price": "113900",
+     "sku": "now-white-rave-100ml-2cuotas",
+     "taxable": true,
+     "inventoryPolicy": "DENY",
+     "inventoryItem": {
+      "tracked": false,
+      "requiresShipping": true
+     }
+    }
+   ]
+  }
+ },
+ {
+  "slug": "tommy-hilfiger-tommy",
+  "input": {
+   "title": "TOMMY HILFIGER TOMMY EDT 100 ML · TESTER",
+   "vendor": "Tommy Hilfiger",
+   "productType": "Testers",
+   "tags": [
+    "Botella entera",
+    "Estilo: Fresco",
+    "Familia: Fresca",
+    "Masculino"
+   ],
+   "status": "ACTIVE",
+   "descriptionHtml": "<p><strong>Precio contado:</strong> 106.450 Gs<br><strong>En 2 cuotas:</strong> 2 pagos de 58.550 Gs (total 117.100 Gs, incluye 10% de interés)</p><p><strong>Tester original · Eau de Toilette 100 ml</strong>. Mismo perfume que la versión de tienda, a mejor precio.</p><p>Tommy es el clásico fresco de Tommy Hilfiger: menta, bergamota y lavanda, un corazón de manzana verde y arándano, y un fondo limpio de flor de algodón y ámbar.</p><p><strong>Notas olfativas</strong></p><ul><li><strong>Salida:</strong> Menta, Bergamota, Pomelo, Lavanda.</li><li><strong>Corazón:</strong> Manzana verde, Arándano rojo, Rosa.</li><li><strong>Fondo:</strong> Flor de algodón, Cactus, Ámbar.</li></ul><p>Perfume 100% original. Envíos a todo Paraguay.</p>",
+   "productOptions": [
+    {
+     "name": "Tamaño",
+     "values": [
+      {
+       "name": "100 ml"
+      }
+     ]
+    },
+    {
+     "name": "Forma de pago",
+     "values": [
+      {
+       "name": "Contado"
+      },
+      {
+       "name": "2 cuotas de 58.550 Gs"
+      }
+     ]
+    }
+   ],
+   "variants": [
+    {
+     "optionValues": [
+      {
+       "optionName": "Tamaño",
+       "name": "100 ml"
+      },
+      {
+       "optionName": "Forma de pago",
+       "name": "Contado"
+      }
+     ],
+     "price": "106450",
+     "sku": "tommy-hilfiger-tommy-100ml-contado",
+     "taxable": true,
+     "inventoryPolicy": "DENY",
+     "inventoryItem": {
+      "tracked": false,
+      "requiresShipping": true
+     }
+    },
+    {
+     "optionValues": [
+      {
+       "optionName": "Tamaño",
+       "name": "100 ml"
+      },
+      {
+       "optionName": "Forma de pago",
+       "name": "2 cuotas de 58.550 Gs"
+      }
+     ],
+     "price": "117100",
+     "sku": "tommy-hilfiger-tommy-100ml-2cuotas",
+     "taxable": true,
+     "inventoryPolicy": "DENY",
+     "inventoryItem": {
+      "tracked": false,
+      "requiresShipping": true
+     }
+    }
+   ]
+  }
+ },
+ {
+  "slug": "tommy-now-girl",
+  "input": {
+   "title": "TOMMY HILFIGER TOMMY NOW GIRL EDT 100 ML · TESTER",
+   "vendor": "Tommy Hilfiger",
+   "productType": "Testers",
+   "tags": [
+    "Botella entera",
+    "Estilo: Fresco",
+    "Familia: Floral",
+    "Femenino"
+   ],
+   "status": "ACTIVE",
+   "descriptionHtml": "<p><strong>Precio contado:</strong> 141.800 Gs<br><strong>En 2 cuotas:</strong> 2 pagos de 78.000 Gs (total 156.000 Gs, incluye 10% de interés)</p><p><strong>Tester original · Eau de Toilette 100 ml</strong>. Mismo perfume que la versión de tienda, a mejor precio.</p><p>Tommy Now Girl es un floral fresco y alegre: bergamota y mandarina, magnolia con un toque de menta, y un fondo suave de cashmeran y almizcle.</p><p><strong>Notas olfativas</strong></p><ul><li><strong>Salida:</strong> Bergamota, Mandarina.</li><li><strong>Corazón:</strong> Magnolia, Menta.</li><li><strong>Fondo:</strong> Cashmeran, Almizcle.</li></ul><p>Perfume 100% original. Envíos a todo Paraguay.</p>",
+   "productOptions": [
+    {
+     "name": "Tamaño",
+     "values": [
+      {
+       "name": "100 ml"
+      }
+     ]
+    },
+    {
+     "name": "Forma de pago",
+     "values": [
+      {
+       "name": "Contado"
+      },
+      {
+       "name": "2 cuotas de 78.000 Gs"
+      }
+     ]
+    }
+   ],
+   "variants": [
+    {
+     "optionValues": [
+      {
+       "optionName": "Tamaño",
+       "name": "100 ml"
+      },
+      {
+       "optionName": "Forma de pago",
+       "name": "Contado"
+      }
+     ],
+     "price": "141800",
+     "sku": "tommy-now-girl-100ml-contado",
+     "taxable": true,
+     "inventoryPolicy": "DENY",
+     "inventoryItem": {
+      "tracked": false,
+      "requiresShipping": true
+     }
+    },
+    {
+     "optionValues": [
+      {
+       "optionName": "Tamaño",
+       "name": "100 ml"
+      },
+      {
+       "optionName": "Forma de pago",
+       "name": "2 cuotas de 78.000 Gs"
+      }
+     ],
+     "price": "156000",
+     "sku": "tommy-now-girl-100ml-2cuotas",
+     "taxable": true,
+     "inventoryPolicy": "DENY",
+     "inventoryItem": {
+      "tracked": false,
+      "requiresShipping": true
+     }
+    }
+   ]
+  }
+ },
+ {
+  "slug": "euphoria-calvin-klein",
+  "input": {
+   "title": "CALVIN KLEIN EUPHORIA EDP",
+   "vendor": "Calvin Klein",
+   "productType": "Botellas Enteras",
+   "tags": [
+    "Botella entera",
+    "Familia: Oriental",
+    "Femenino"
+   ],
+   "status": "ACTIVE",
+   "descriptionHtml": "<p><strong>Precio contado:</strong> 312.830 Gs<br><strong>En 2 cuotas:</strong> 2 pagos de 172.050 Gs (total 344.100 Gs, incluye 10% de interés)</p><p>Euphoria de Calvin Klein es un ámbar floral sensual y misterioso: granada y caqui de salida, orquídea negra y flor de loto en el corazón, y un fondo de caoba, ámbar y violeta.</p><p><strong>Notas olfativas</strong></p><ul><li><strong>Salida:</strong> Granada, Caqui, Notas verdes.</li><li><strong>Corazón:</strong> Orquídea negra, Flor de loto, Champaca.</li><li><strong>Fondo:</strong> Madera de caoba, Ámbar, Violeta negra, Acorde cremoso.</li></ul><p>Perfume 100% original. Envíos a todo Paraguay.</p>",
+   "productOptions": [
+    {
+     "name": "Forma de pago",
+     "values": [
+      {
+       "name": "Contado"
+      },
+      {
+       "name": "2 cuotas de 172.050 Gs"
+      }
+     ]
+    }
+   ],
+   "variants": [
+    {
+     "optionValues": [
+      {
+       "optionName": "Forma de pago",
+       "name": "Contado"
+      }
+     ],
+     "price": "312830",
+     "sku": "euphoria-calvin-klein-contado",
+     "taxable": true,
+     "inventoryPolicy": "DENY",
+     "inventoryItem": {
+      "tracked": false,
+      "requiresShipping": true
+     }
+    },
+    {
+     "optionValues": [
+      {
+       "optionName": "Forma de pago",
+       "name": "2 cuotas de 172.050 Gs"
+      }
+     ],
+     "price": "344100",
+     "sku": "euphoria-calvin-klein-2cuotas",
+     "taxable": true,
+     "inventoryPolicy": "DENY",
+     "inventoryItem": {
+      "tracked": false,
+      "requiresShipping": true
+     }
+    }
+   ]
+  }
+ },
+ {
+  "slug": "the-one-dolce-gabbana",
+  "input": {
+   "title": "DOLCE & GABBANA THE ONE EDP",
+   "vendor": "Dolce & Gabbana",
+   "productType": "Botellas Enteras",
+   "tags": [
+    "Botella entera",
+    "Estilo: Dulce floral",
+    "Familia: Oriental",
+    "Femenino"
+   ],
+   "status": "ACTIVE",
+   "descriptionHtml": "<p><strong>Precio contado:</strong> 290.250 Gs<br><strong>En 2 cuotas:</strong> 2 pagos de 159.650 Gs (total 319.300 Gs, incluye 10% de interés)</p><p>The One de Dolce &amp; Gabbana es un ámbar floral luminoso y elegante: bergamota, lichi y durazno, un corazón de azucena y jazmín, y un fondo cálido de vainilla, ámbar y almizcle.</p><p><strong>Notas olfativas</strong></p><ul><li><strong>Salida:</strong> Bergamota, Mandarina, Lichi, Durazno blanco.</li><li><strong>Corazón:</strong> Azucena, Jazmín, Ciruela.</li><li><strong>Fondo:</strong> Vainilla, Vetiver, Ámbar, Almizcle.</li></ul><p>Perfume 100% original. Envíos a todo Paraguay.</p>",
+   "productOptions": [
+    {
+     "name": "Forma de pago",
+     "values": [
+      {
+       "name": "Contado"
+      },
+      {
+       "name": "2 cuotas de 159.650 Gs"
+      }
+     ]
+    }
+   ],
+   "variants": [
+    {
+     "optionValues": [
+      {
+       "optionName": "Forma de pago",
+       "name": "Contado"
+      }
+     ],
+     "price": "290250",
+     "sku": "the-one-dolce-gabbana-contado",
+     "taxable": true,
+     "inventoryPolicy": "DENY",
+     "inventoryItem": {
+      "tracked": false,
+      "requiresShipping": true
+     }
+    },
+    {
+     "optionValues": [
+      {
+       "optionName": "Forma de pago",
+       "name": "2 cuotas de 159.650 Gs"
+      }
+     ],
+     "price": "319300",
+     "sku": "the-one-dolce-gabbana-2cuotas",
+     "taxable": true,
+     "inventoryPolicy": "DENY",
+     "inventoryItem": {
+      "tracked": false,
+      "requiresShipping": true
+     }
+    }
+   ]
+  }
+ },
+ {
+  "slug": "the-one-for-men",
+  "input": {
+   "title": "DOLCE & GABBANA THE ONE FOR MEN EDP 100 ML · TESTER",
+   "vendor": "Dolce & Gabbana",
+   "productType": "Testers",
+   "tags": [
+    "Botella entera",
+    "Familia: Oriental",
+    "Masculino"
+   ],
+   "status": "ACTIVE",
+   "descriptionHtml": "<p><strong>Precio contado:</strong> 309.600 Gs<br><strong>En 2 cuotas:</strong> 2 pagos de 170.300 Gs (total 340.600 Gs, incluye 10% de interés)</p><p><strong>Tester original · Eau de Parfum 100 ml</strong>. Mismo perfume que la versión de tienda, a mejor precio.</p><p>The One for Men es un clásico especiado y elegante: pomelo, cilantro y albahaca, un corazón cálido de cardamomo y jengibre, y un fondo de tabaco, ámbar y cedro.</p><p><strong>Notas olfativas</strong></p><ul><li><strong>Salida:</strong> Pomelo, Cilantro, Albahaca.</li><li><strong>Corazón:</strong> Cardamomo, Jengibre, Azahar.</li><li><strong>Fondo:</strong> Tabaco, Ámbar, Cedro.</li></ul><p>Perfume 100% original. Envíos a todo Paraguay.</p>",
+   "productOptions": [
+    {
+     "name": "Tamaño",
+     "values": [
+      {
+       "name": "100 ml"
+      }
+     ]
+    },
+    {
+     "name": "Forma de pago",
+     "values": [
+      {
+       "name": "Contado"
+      },
+      {
+       "name": "2 cuotas de 170.300 Gs"
+      }
+     ]
+    }
+   ],
+   "variants": [
+    {
+     "optionValues": [
+      {
+       "optionName": "Tamaño",
+       "name": "100 ml"
+      },
+      {
+       "optionName": "Forma de pago",
+       "name": "Contado"
+      }
+     ],
+     "price": "309600",
+     "sku": "the-one-for-men-100ml-contado",
+     "taxable": true,
+     "inventoryPolicy": "DENY",
+     "inventoryItem": {
+      "tracked": false,
+      "requiresShipping": true
+     }
+    },
+    {
+     "optionValues": [
+      {
+       "optionName": "Tamaño",
+       "name": "100 ml"
+      },
+      {
+       "optionName": "Forma de pago",
+       "name": "2 cuotas de 170.300 Gs"
+      }
+     ],
+     "price": "340600",
+     "sku": "the-one-for-men-100ml-2cuotas",
+     "taxable": true,
+     "inventoryPolicy": "DENY",
+     "inventoryItem": {
+      "tracked": false,
+      "requiresShipping": true
+     }
+    }
+   ]
+  }
+ },
+ {
+  "slug": "pour-homme-dolce-gabbana",
+  "input": {
+   "title": "DOLCE & GABBANA POUR HOMME EDT · TESTER",
+   "vendor": "Dolce & Gabbana",
+   "productType": "Testers",
+   "tags": [
+    "Botella entera",
+    "Familia: Aromática",
+    "Masculino"
+   ],
+   "status": "ACTIVE",
+   "descriptionHtml": "<p><strong>Precio contado:</strong> 361.200 Gs<br><strong>En 2 cuotas:</strong> 2 pagos de 198.650 Gs (total 397.300 Gs, incluye 10% de interés)</p><p><strong>Tester original · Eau de Toilette</strong>. Mismo perfume que la versión de tienda, a mejor precio.</p><p>Dolce &amp; Gabbana Pour Homme es un fougère clásico: neroli, mandarina y bergamota, un corazón aromático de lavanda y salvia, y un fondo de tabaco, cedro y haba tonka.</p><p><strong>Notas olfativas</strong></p><ul><li><strong>Salida:</strong> Neroli, Mandarina, Bergamota.</li><li><strong>Corazón:</strong> Lavanda, Salvia, Pimienta.</li><li><strong>Fondo:</strong> Tabaco, Cedro, Haba tonka.</li></ul><p>Perfume 100% original. Envíos a todo Paraguay.</p>",
+   "productOptions": [
+    {
+     "name": "Forma de pago",
+     "values": [
+      {
+       "name": "Contado"
+      },
+      {
+       "name": "2 cuotas de 198.650 Gs"
+      }
+     ]
+    }
+   ],
+   "variants": [
+    {
+     "optionValues": [
+      {
+       "optionName": "Forma de pago",
+       "name": "Contado"
+      }
+     ],
+     "price": "361200",
+     "sku": "pour-homme-dolce-gabbana-contado",
+     "taxable": true,
+     "inventoryPolicy": "DENY",
+     "inventoryItem": {
+      "tracked": false,
+      "requiresShipping": true
+     }
+    },
+    {
+     "optionValues": [
+      {
+       "optionName": "Forma de pago",
+       "name": "2 cuotas de 198.650 Gs"
+      }
+     ],
+     "price": "397300",
+     "sku": "pour-homme-dolce-gabbana-2cuotas",
+     "taxable": true,
+     "inventoryPolicy": "DENY",
+     "inventoryItem": {
+      "tracked": false,
+      "requiresShipping": true
+     }
+    }
+   ]
+  }
+ },
+ {
+  "slug": "club-de-nuit-maleka",
+  "input": {
+   "title": "ARMAF CLUB DE NUIT MALEKA EDP 105 ML",
+   "vendor": "Armaf",
+   "productType": "Árabes Premium",
+   "tags": [
+    "Botella entera",
+    "Estilo: Dulce floral",
+    "Familia: Floral",
+    "Femenino"
+   ],
+   "status": "ACTIVE",
+   "descriptionHtml": "<p><strong>Precio contado:</strong> 172.800 Gs<br><strong>En 2 cuotas:</strong> 2 pagos de 95.050 Gs (total 190.100 Gs, incluye 10% de interés)</p><p>Club de Nuit Maleka de Armaf es un floral gourmand delicado: lichi, bergamota y pimienta rosa, un corazón empolvado de iris, y un fondo dulce de praliné, sándalo y ambroxan.</p><p><strong>Notas olfativas</strong></p><ul><li><strong>Salida:</strong> Lichi, Bergamota, Pimienta rosa.</li><li><strong>Corazón:</strong> Iris, Geranio, Olíbano.</li><li><strong>Fondo:</strong> Praliné, Sándalo, Ambroxan.</li></ul><p>Perfume 100% original. Envíos a todo Paraguay.</p>",
+   "productOptions": [
+    {
+     "name": "Tamaño",
+     "values": [
+      {
+       "name": "105 ml"
+      }
+     ]
+    },
+    {
+     "name": "Forma de pago",
+     "values": [
+      {
+       "name": "Contado"
+      },
+      {
+       "name": "2 cuotas de 95.050 Gs"
+      }
+     ]
+    }
+   ],
+   "variants": [
+    {
+     "optionValues": [
+      {
+       "optionName": "Tamaño",
+       "name": "105 ml"
+      },
+      {
+       "optionName": "Forma de pago",
+       "name": "Contado"
+      }
+     ],
+     "price": "172800",
+     "sku": "club-de-nuit-maleka-105ml-contado",
+     "taxable": true,
+     "inventoryPolicy": "DENY",
+     "inventoryItem": {
+      "tracked": false,
+      "requiresShipping": true
+     }
+    },
+    {
+     "optionValues": [
+      {
+       "optionName": "Tamaño",
+       "name": "105 ml"
+      },
+      {
+       "optionName": "Forma de pago",
+       "name": "2 cuotas de 95.050 Gs"
+      }
+     ],
+     "price": "190100",
+     "sku": "club-de-nuit-maleka-105ml-2cuotas",
+     "taxable": true,
+     "inventoryPolicy": "DENY",
+     "inventoryItem": {
+      "tracked": false,
+      "requiresShipping": true
+     }
+    }
+   ]
+  }
+ },
+ {
+  "slug": "urban-man-elixir",
+  "input": {
+   "title": "ARMAF CLUB DE NUIT URBAN MAN ELIXIR EDP 105 ML",
+   "vendor": "Armaf",
+   "productType": "Árabes Premium",
+   "tags": [
+    "Botella entera",
+    "Familia: Aromática",
+    "Masculino"
+   ],
+   "status": "ACTIVE",
+   "descriptionHtml": "<p><strong>Precio contado:</strong> 182.400 Gs<br><strong>En 2 cuotas:</strong> 2 pagos de 100.300 Gs (total 200.600 Gs, incluye 10% de interés)</p><p>Club de Nuit Urban Man Elixir de Armaf es fresco, especiado y con mucha proyección: bergamota y pimienta rosa, lavanda y geranio, y un fondo de ambroxan, pachulí y cedro. Inspirado en Dior Sauvage.</p><p><strong>Notas olfativas</strong></p><ul><li><strong>Salida:</strong> Bergamota, Pimienta rosa, Jazmín, Azahar.</li><li><strong>Corazón:</strong> Lavanda, Geranio, Elemí, Vetiver, Azafrán.</li><li><strong>Fondo:</strong> Ambroxan, Pachulí, Ámbar, Cedro, Ládano.</li></ul><p>Perfume 100% original. Envíos a todo Paraguay.</p>",
+   "productOptions": [
+    {
+     "name": "Tamaño",
+     "values": [
+      {
+       "name": "105 ml"
+      }
+     ]
+    },
+    {
+     "name": "Forma de pago",
+     "values": [
+      {
+       "name": "Contado"
+      },
+      {
+       "name": "2 cuotas de 100.300 Gs"
+      }
+     ]
+    }
+   ],
+   "variants": [
+    {
+     "optionValues": [
+      {
+       "optionName": "Tamaño",
+       "name": "105 ml"
+      },
+      {
+       "optionName": "Forma de pago",
+       "name": "Contado"
+      }
+     ],
+     "price": "182400",
+     "sku": "urban-man-elixir-105ml-contado",
+     "taxable": true,
+     "inventoryPolicy": "DENY",
+     "inventoryItem": {
+      "tracked": false,
+      "requiresShipping": true
+     }
+    },
+    {
+     "optionValues": [
+      {
+       "optionName": "Tamaño",
+       "name": "105 ml"
+      },
+      {
+       "optionName": "Forma de pago",
+       "name": "2 cuotas de 100.300 Gs"
+      }
+     ],
+     "price": "200600",
+     "sku": "urban-man-elixir-105ml-2cuotas",
+     "taxable": true,
+     "inventoryPolicy": "DENY",
+     "inventoryItem": {
+      "tracked": false,
+      "requiresShipping": true
+     }
+    }
+   ]
+  }
+ },
+ {
+  "slug": "paradoxe-virtual-flower",
+  "input": {
+   "title": "PRADA PARADOXE VIRTUAL FLOWER EDP",
+   "vendor": "Prada",
+   "productType": "Botellas Enteras",
+   "tags": [
+    "Botella entera",
+    "Estilo: Floral",
+    "Familia: Floral",
+    "Femenino"
+   ],
+   "status": "ACTIVE",
+   "descriptionHtml": "<p><strong>Precio contado:</strong> 684.800 Gs<br><strong>En 2 cuotas:</strong> 2 pagos de 376.650 Gs (total 753.300 Gs, incluye 10% de interés)</p><p>Paradoxe Virtual Flower de Prada es un floral almizclado, luminoso y limpio: bergamota verde italiana, jazmín y neroli, y un fondo de almizcle y ambreta.</p><p><strong>Notas olfativas</strong></p><ul><li><strong>Salida:</strong> Bergamota verde, italiana.</li><li><strong>Corazón:</strong> Jazmín, Neroli.</li><li><strong>Fondo:</strong> Almizcle, Ambreta.</li></ul><p>Perfume 100% original. Envíos a todo Paraguay.</p>",
+   "productOptions": [
+    {
+     "name": "Forma de pago",
+     "values": [
+      {
+       "name": "Contado"
+      },
+      {
+       "name": "2 cuotas de 376.650 Gs"
+      }
+     ]
+    }
+   ],
+   "variants": [
+    {
+     "optionValues": [
+      {
+       "optionName": "Forma de pago",
+       "name": "Contado"
+      }
+     ],
+     "price": "684800",
+     "sku": "paradoxe-virtual-flower-contado",
+     "taxable": true,
+     "inventoryPolicy": "DENY",
+     "inventoryItem": {
+      "tracked": false,
+      "requiresShipping": true
+     }
+    },
+    {
+     "optionValues": [
+      {
+       "optionName": "Forma de pago",
+       "name": "2 cuotas de 376.650 Gs"
+      }
+     ],
+     "price": "753300",
+     "sku": "paradoxe-virtual-flower-2cuotas",
+     "taxable": true,
+     "inventoryPolicy": "DENY",
+     "inventoryItem": {
+      "tracked": false,
+      "requiresShipping": true
+     }
+    }
+   ]
+  }
+ },
+ {
+  "slug": "paradoxe-intense",
+  "input": {
+   "title": "PRADA PARADOXE INTENSE EDP",
+   "vendor": "Prada",
+   "productType": "Botellas Enteras",
+   "tags": [
+    "Botella entera",
+    "Estilo: Floral",
+    "Familia: Floral",
+    "Femenino"
+   ],
+   "status": "ACTIVE",
+   "descriptionHtml": "<p><strong>Precio contado:</strong> 768.000 Gs<br><strong>En 2 cuotas:</strong> 2 pagos de 422.400 Gs (total 844.800 Gs, incluye 10% de interés)</p><p>Paradoxe Intense de Prada es un floral ambarado intenso: neroli, jazmín y ámbar, con un fondo envolvente de musgo, vainilla bourbon y almizcle blanco.</p><p><strong>Notas olfativas</strong></p><ul><li><strong>Salida:</strong> Neroli.</li><li><strong>Corazón:</strong> Jazmín, Ámbar.</li><li><strong>Fondo:</strong> Musgo, Vainilla bourbon, Almizcle blanco.</li></ul><p>Perfume 100% original. Envíos a todo Paraguay.</p>",
+   "productOptions": [
+    {
+     "name": "Forma de pago",
+     "values": [
+      {
+       "name": "Contado"
+      },
+      {
+       "name": "2 cuotas de 422.400 Gs"
+      }
+     ]
+    }
+   ],
+   "variants": [
+    {
+     "optionValues": [
+      {
+       "optionName": "Forma de pago",
+       "name": "Contado"
+      }
+     ],
+     "price": "768000",
+     "sku": "paradoxe-intense-contado",
+     "taxable": true,
+     "inventoryPolicy": "DENY",
+     "inventoryItem": {
+      "tracked": false,
+      "requiresShipping": true
+     }
+    },
+    {
+     "optionValues": [
+      {
+       "optionName": "Forma de pago",
+       "name": "2 cuotas de 422.400 Gs"
+      }
+     ],
+     "price": "844800",
+     "sku": "paradoxe-intense-2cuotas",
+     "taxable": true,
+     "inventoryPolicy": "DENY",
+     "inventoryItem": {
+      "tracked": false,
+      "requiresShipping": true
+     }
+    }
+   ]
+  }
+ },
+ {
+  "slug": "haya-lattafa",
+  "input": {
+   "title": "LATTAFA HAYA EDP 100 ML",
+   "vendor": "Lattafa",
+   "productType": "Árabes Premium",
+   "tags": [
+    "Botella entera",
+    "Estilo: Dulce floral",
+    "Familia: Floral",
+    "Femenino"
+   ],
+   "status": "ACTIVE",
+   "descriptionHtml": "<p><strong>Precio contado:</strong> 141.900 Gs<br><strong>En 2 cuotas:</strong> 2 pagos de 78.050 Gs (total 156.100 Gs, incluye 10% de interés)</p><p>Haya de Lattafa es un floral frutal burbujeante: naranja sanguina, frutilla y champagne, un corazón de gardenia y jazmín, y un fondo cálido de castaña, sándalo y ámbar.</p><p><strong>Notas olfativas</strong></p><ul><li><strong>Salida:</strong> Naranja sanguina, Frutilla, Rosa, Champagne, Mandarina.</li><li><strong>Corazón:</strong> Gardenia, Jazmín, Orquídea de vainilla.</li><li><strong>Fondo:</strong> Castaña, Sándalo, Ámbar.</li></ul><p>Perfume 100% original. Envíos a todo Paraguay.</p>",
+   "productOptions": [
+    {
+     "name": "Tamaño",
+     "values": [
+      {
+       "name": "100 ml"
+      }
+     ]
+    },
+    {
+     "name": "Forma de pago",
+     "values": [
+      {
+       "name": "Contado"
+      },
+      {
+       "name": "2 cuotas de 78.050 Gs"
+      }
+     ]
+    }
+   ],
+   "variants": [
+    {
+     "optionValues": [
+      {
+       "optionName": "Tamaño",
+       "name": "100 ml"
+      },
+      {
+       "optionName": "Forma de pago",
+       "name": "Contado"
+      }
+     ],
+     "price": "141900",
+     "sku": "haya-lattafa-100ml-contado",
+     "taxable": true,
+     "inventoryPolicy": "DENY",
+     "inventoryItem": {
+      "tracked": false,
+      "requiresShipping": true
+     }
+    },
+    {
+     "optionValues": [
+      {
+       "optionName": "Tamaño",
+       "name": "100 ml"
+      },
+      {
+       "optionName": "Forma de pago",
+       "name": "2 cuotas de 78.050 Gs"
+      }
+     ],
+     "price": "156100",
+     "sku": "haya-lattafa-100ml-2cuotas",
+     "taxable": true,
+     "inventoryPolicy": "DENY",
+     "inventoryItem": {
+      "tracked": false,
+      "requiresShipping": true
+     }
+    }
+   ]
+  }
+ },
+ {
+  "slug": "tharwah-gold-set",
+  "input": {
+   "title": "LATTAFA PRIDE THARWAH GOLD SET DE REGALO",
+   "vendor": "Lattafa Pride",
+   "productType": "Árabes Premium",
+   "tags": [
+    "Botella entera",
+    "Familia: Oriental",
+    "Unisex"
+   ],
+   "status": "ACTIVE",
+   "descriptionHtml": "<p><strong>Precio contado:</strong> 298.000 Gs<br><strong>En 2 cuotas:</strong> 2 pagos de 163.900 Gs (total 327.800 Gs, incluye 10% de interés)</p><p>Set de regalo Tharwah Gold de Lattafa Pride: Eau de Parfum 100 ml, Eau de Parfum 20 ml, spray perfumado 200 ml y atomizador de viaje. Un floral cálido con lavanda, bergamota, azahar, jazmín y un fondo de vainilla, vetiver y ámbar.</p><p><strong>Notas olfativas</strong></p><ul><li><strong>Salida:</strong> Lavanda, Bergamota.</li><li><strong>Corazón:</strong> Azahar, Jazmín.</li><li><strong>Fondo:</strong> Vainilla, Vetiver, Ámbar.</li></ul><p>Perfume 100% original. Envíos a todo Paraguay.</p>",
+   "productOptions": [
+    {
+     "name": "Tamaño",
+     "values": [
+      {
+       "name": "Set"
+      }
+     ]
+    },
+    {
+     "name": "Forma de pago",
+     "values": [
+      {
+       "name": "Contado"
+      },
+      {
+       "name": "2 cuotas de 163.900 Gs"
+      }
+     ]
+    }
+   ],
+   "variants": [
+    {
+     "optionValues": [
+      {
+       "optionName": "Tamaño",
+       "name": "Set"
+      },
+      {
+       "optionName": "Forma de pago",
+       "name": "Contado"
+      }
+     ],
+     "price": "298000",
+     "sku": "tharwah-gold-set-Set-contado",
+     "taxable": true,
+     "inventoryPolicy": "DENY",
+     "inventoryItem": {
+      "tracked": false,
+      "requiresShipping": true
+     }
+    },
+    {
+     "optionValues": [
+      {
+       "optionName": "Tamaño",
+       "name": "Set"
+      },
+      {
+       "optionName": "Forma de pago",
+       "name": "2 cuotas de 163.900 Gs"
+      }
+     ],
+     "price": "327800",
+     "sku": "tharwah-gold-set-Set-2cuotas",
+     "taxable": true,
+     "inventoryPolicy": "DENY",
+     "inventoryItem": {
+      "tracked": false,
+      "requiresShipping": true
+     }
+    }
+   ]
+  }
+ },
+ {
+  "slug": "very-good-girl-glam",
+  "input": {
+   "title": "CAROLINA HERRERA VERY GOOD GIRL GLAM PARFUM 80 ML",
+   "vendor": "Carolina Herrera",
+   "productType": "Botellas Enteras",
+   "tags": [
+    "Botella entera",
+    "Estilo: Dulce floral",
+    "Familia: Floral",
+    "Femenino"
+   ],
+   "status": "ACTIVE",
+   "descriptionHtml": "<p><strong>Precio contado:</strong> 524.000 Gs<br><strong>En 2 cuotas:</strong> 2 pagos de 288.200 Gs (total 576.400 Gs, incluye 10% de interés)</p><p>Very Good Girl Glam de Carolina Herrera es un floral frutal glamoroso: cereza negra y almendra amarga, rosa y lirio, y un fondo de vainilla bourbon y vetiver.</p><p><strong>Notas olfativas</strong></p><ul><li><strong>Salida:</strong> Cereza negra, Almendra amarga.</li><li><strong>Corazón:</strong> Rosa, Lirio.</li><li><strong>Fondo:</strong> Vainilla bourbon, Vetiver.</li></ul><p>Perfume 100% original. Envíos a todo Paraguay.</p>",
+   "productOptions": [
+    {
+     "name": "Tamaño",
+     "values": [
+      {
+       "name": "80 ml"
+      }
+     ]
+    },
+    {
+     "name": "Forma de pago",
+     "values": [
+      {
+       "name": "Contado"
+      },
+      {
+       "name": "2 cuotas de 288.200 Gs"
+      }
+     ]
+    }
+   ],
+   "variants": [
+    {
+     "optionValues": [
+      {
+       "optionName": "Tamaño",
+       "name": "80 ml"
+      },
+      {
+       "optionName": "Forma de pago",
+       "name": "Contado"
+      }
+     ],
+     "price": "524000",
+     "sku": "very-good-girl-glam-80ml-contado",
+     "taxable": true,
+     "inventoryPolicy": "DENY",
+     "inventoryItem": {
+      "tracked": false,
+      "requiresShipping": true
+     }
+    },
+    {
+     "optionValues": [
+      {
+       "optionName": "Tamaño",
+       "name": "80 ml"
+      },
+      {
+       "optionName": "Forma de pago",
+       "name": "2 cuotas de 288.200 Gs"
+      }
+     ],
+     "price": "576400",
+     "sku": "very-good-girl-glam-80ml-2cuotas",
+     "taxable": true,
+     "inventoryPolicy": "DENY",
+     "inventoryItem": {
+      "tracked": false,
+      "requiresShipping": true
+     }
+    }
+   ]
+  }
+ },
+ {
+  "slug": "very-good-girl-elixir",
+  "input": {
+   "title": "CAROLINA HERRERA VERY GOOD GIRL ELIXIR EDP 80 ML",
+   "vendor": "Carolina Herrera",
+   "productType": "Botellas Enteras",
+   "tags": [
+    "Botella entera",
+    "Estilo: Dulce floral",
+    "Familia: Floral",
+    "Femenino"
+   ],
+   "status": "ACTIVE",
+   "descriptionHtml": "<p><strong>Precio contado:</strong> 588.800 Gs<br><strong>En 2 cuotas:</strong> 2 pagos de 323.850 Gs (total 647.700 Gs, incluye 10% de interés)</p><p>Very Good Girl Elixir de Carolina Herrera es un floral gourmand intenso: cereza negra y almendra amarga, rosa roja y nardo, y un fondo de vainilla y cacao.</p><p><strong>Notas olfativas</strong></p><ul><li><strong>Salida:</strong> Cereza negra, Almendra amarga.</li><li><strong>Corazón:</strong> Rosa roja, Nardo.</li><li><strong>Fondo:</strong> Vainilla, Cacao.</li></ul><p>Perfume 100% original. Envíos a todo Paraguay.</p>",
+   "productOptions": [
+    {
+     "name": "Tamaño",
+     "values": [
+      {
+       "name": "80 ml"
+      }
+     ]
+    },
+    {
+     "name": "Forma de pago",
+     "values": [
+      {
+       "name": "Contado"
+      },
+      {
+       "name": "2 cuotas de 323.850 Gs"
+      }
+     ]
+    }
+   ],
+   "variants": [
+    {
+     "optionValues": [
+      {
+       "optionName": "Tamaño",
+       "name": "80 ml"
+      },
+      {
+       "optionName": "Forma de pago",
+       "name": "Contado"
+      }
+     ],
+     "price": "588800",
+     "sku": "very-good-girl-elixir-80ml-contado",
+     "taxable": true,
+     "inventoryPolicy": "DENY",
+     "inventoryItem": {
+      "tracked": false,
+      "requiresShipping": true
+     }
+    },
+    {
+     "optionValues": [
+      {
+       "optionName": "Tamaño",
+       "name": "80 ml"
+      },
+      {
+       "optionName": "Forma de pago",
+       "name": "2 cuotas de 323.850 Gs"
+      }
+     ],
+     "price": "647700",
+     "sku": "very-good-girl-elixir-80ml-2cuotas",
+     "taxable": true,
+     "inventoryPolicy": "DENY",
+     "inventoryItem": {
+      "tracked": false,
+      "requiresShipping": true
+     }
+    }
+   ]
+  }
+ },
+ {
+  "slug": "ameerat-al-arab-sugar-crown",
+  "input": {
+   "title": "ASDAAF AMEERAT AL ARAB SUGAR CROWN EDP 100 ML",
+   "vendor": "Asdaaf",
+   "productType": "Árabes Premium",
+   "tags": [
+    "Botella entera",
+    "Estilo: Dulce",
+    "Familia: Gourmand",
+    "Femenino"
+   ],
+   "status": "ACTIVE",
+   "descriptionHtml": "<p><strong>Precio contado:</strong> 140.000 Gs<br><strong>En 2 cuotas:</strong> 2 pagos de 77.000 Gs (total 154.000 Gs, incluye 10% de interés)</p><p>Ameerat Al Arab Sugar Crown de Asdaaf (Lattafa) es un gourmand dulce y alegre: naranja confitada y pera, jazmín y algodón de azúcar, y un fondo de crema de vainilla, haba tonka y pachulí.</p><p><strong>Notas olfativas</strong></p><ul><li><strong>Salida:</strong> Naranja confitada, Pera.</li><li><strong>Corazón:</strong> Jazmín, Algodón de azúcar.</li><li><strong>Fondo:</strong> Crema de vainilla, Ládano, Haba tonka, Pachulí.</li></ul><p>Perfume 100% original. Envíos a todo Paraguay.</p>",
+   "productOptions": [
+    {
+     "name": "Tamaño",
+     "values": [
+      {
+       "name": "100 ml"
+      }
+     ]
+    },
+    {
+     "name": "Forma de pago",
+     "values": [
+      {
+       "name": "Contado"
+      },
+      {
+       "name": "2 cuotas de 77.000 Gs"
+      }
+     ]
+    }
+   ],
+   "variants": [
+    {
+     "optionValues": [
+      {
+       "optionName": "Tamaño",
+       "name": "100 ml"
+      },
+      {
+       "optionName": "Forma de pago",
+       "name": "Contado"
+      }
+     ],
+     "price": "140000",
+     "sku": "ameerat-al-arab-sugar-crown-100ml-contado",
+     "taxable": true,
+     "inventoryPolicy": "DENY",
+     "inventoryItem": {
+      "tracked": false,
+      "requiresShipping": true
+     }
+    },
+    {
+     "optionValues": [
+      {
+       "optionName": "Tamaño",
+       "name": "100 ml"
+      },
+      {
+       "optionName": "Forma de pago",
+       "name": "2 cuotas de 77.000 Gs"
+      }
+     ],
+     "price": "154000",
+     "sku": "ameerat-al-arab-sugar-crown-100ml-2cuotas",
+     "taxable": true,
+     "inventoryPolicy": "DENY",
+     "inventoryItem": {
+      "tracked": false,
+      "requiresShipping": true
+     }
+    }
+   ]
+  }
+ },
+ {
+  "slug": "khamrah-lattafa",
+  "input": {
+   "title": "LATTAFA KHAMRAH EDP 100 ML",
+   "vendor": "Lattafa",
+   "productType": "Árabes Premium",
+   "tags": [
+    "Botella entera",
+    "Estilo: Dulce",
+    "Familia: Oriental",
+    "Unisex"
+   ],
+   "status": "ACTIVE",
+   "descriptionHtml": "<p><strong>Precio contado:</strong> 153.600 Gs<br><strong>En 2 cuotas:</strong> 2 pagos de 84.500 Gs (total 169.000 Gs, incluye 10% de interés)</p><p>Khamrah de Lattafa es un oriental especiado y dulce, ideal para la noche: canela, nuez moscada y bergamota, dátiles y praliné, y un fondo de vainilla, haba tonka, mirra y benjuí.</p><p><strong>Notas olfativas</strong></p><ul><li><strong>Salida:</strong> Canela, Nuez moscada, Bergamota.</li><li><strong>Corazón:</strong> Dátiles, Praliné, Nardo.</li><li><strong>Fondo:</strong> Vainilla, Haba tonka, Madera ambarada, Mirra, Benjuí.</li></ul><p>Perfume 100% original. Envíos a todo Paraguay.</p>",
+   "productOptions": [
+    {
+     "name": "Tamaño",
+     "values": [
+      {
+       "name": "100 ml"
+      }
+     ]
+    },
+    {
+     "name": "Forma de pago",
+     "values": [
+      {
+       "name": "Contado"
+      },
+      {
+       "name": "2 cuotas de 84.500 Gs"
+      }
+     ]
+    }
+   ],
+   "variants": [
+    {
+     "optionValues": [
+      {
+       "optionName": "Tamaño",
+       "name": "100 ml"
+      },
+      {
+       "optionName": "Forma de pago",
+       "name": "Contado"
+      }
+     ],
+     "price": "153600",
+     "sku": "khamrah-lattafa-100ml-contado",
+     "taxable": true,
+     "inventoryPolicy": "DENY",
+     "inventoryItem": {
+      "tracked": false,
+      "requiresShipping": true
+     }
+    },
+    {
+     "optionValues": [
+      {
+       "optionName": "Tamaño",
+       "name": "100 ml"
+      },
+      {
+       "optionName": "Forma de pago",
+       "name": "2 cuotas de 84.500 Gs"
+      }
+     ],
+     "price": "169000",
+     "sku": "khamrah-lattafa-100ml-2cuotas",
+     "taxable": true,
+     "inventoryPolicy": "DENY",
+     "inventoryItem": {
+      "tracked": false,
+      "requiresShipping": true
+     }
+    }
+   ]
+  }
+ },
+ {
+  "slug": "hayaati-gold-elixir",
+  "input": {
+   "title": "LATTAFA HAYAATI GOLD ELIXIR EDP 100 ML",
+   "vendor": "Lattafa",
+   "productType": "Árabes Premium",
+   "tags": [
+    "Botella entera",
+    "Familia: Oriental",
+    "Unisex"
+   ],
+   "status": "ACTIVE",
+   "descriptionHtml": "<p><strong>Precio contado:</strong> 83.200 Gs<br><strong>En 2 cuotas:</strong> 2 pagos de 45.750 Gs (total 91.500 Gs, incluye 10% de interés)</p><p>Hayaati Gold Elixir de Lattafa es cálido y luminoso: bergamota, pomelo y cassis, un corazón de cuero, durazno y azafrán, y un fondo de vainilla, ámbar, almizcle y vetiver.</p><p><strong>Notas olfativas</strong></p><ul><li><strong>Salida:</strong> Bergamota, Pomelo, Cassis.</li><li><strong>Corazón:</strong> Cuero, Durazno, Azafrán.</li><li><strong>Fondo:</strong> Vainilla, Ámbar, Almizcle, Vetiver.</li></ul><p>Perfume 100% original. Envíos a todo Paraguay.</p>",
+   "productOptions": [
+    {
+     "name": "Tamaño",
+     "values": [
+      {
+       "name": "100 ml"
+      }
+     ]
+    },
+    {
+     "name": "Forma de pago",
+     "values": [
+      {
+       "name": "Contado"
+      },
+      {
+       "name": "2 cuotas de 45.750 Gs"
+      }
+     ]
+    }
+   ],
+   "variants": [
+    {
+     "optionValues": [
+      {
+       "optionName": "Tamaño",
+       "name": "100 ml"
+      },
+      {
+       "optionName": "Forma de pago",
+       "name": "Contado"
+      }
+     ],
+     "price": "83200",
+     "sku": "hayaati-gold-elixir-100ml-contado",
+     "taxable": true,
+     "inventoryPolicy": "DENY",
+     "inventoryItem": {
+      "tracked": false,
+      "requiresShipping": true
+     }
+    },
+    {
+     "optionValues": [
+      {
+       "optionName": "Tamaño",
+       "name": "100 ml"
+      },
+      {
+       "optionName": "Forma de pago",
+       "name": "2 cuotas de 45.750 Gs"
+      }
+     ],
+     "price": "91500",
+     "sku": "hayaati-gold-elixir-100ml-2cuotas",
+     "taxable": true,
+     "inventoryPolicy": "DENY",
+     "inventoryItem": {
+      "tracked": false,
+      "requiresShipping": true
+     }
+    }
+   ]
+  }
+ },
+ {
+  "slug": "narissa-for-her",
+  "input": {
+   "title": "MAISON ALHAMBRA NARISSA FOR HER EDP 100 ML",
+   "vendor": "Maison Alhambra",
+   "productType": "Árabes Premium",
+   "tags": [
+    "Botella entera",
+    "Estilo: Floral",
+    "Familia: Floral",
+    "Femenino"
+   ],
+   "status": "ACTIVE",
+   "descriptionHtml": "<p><strong>Precio contado:</strong> 110.000 Gs<br><strong>En 2 cuotas:</strong> 2 pagos de 60.500 Gs (total 121.000 Gs, incluye 10% de interés)</p><p>Narissa for Her de Maison Alhambra es un floral almizclado elegante, inspirado en Narciso Rodriguez For Her: pimienta rosa, durazno y pera, rosa, nardo y jazmín, y un fondo de almizcle, cedro y vainilla.</p><p><strong>Notas olfativas</strong></p><ul><li><strong>Salida:</strong> Pimienta rosa, Durazno, Pera.</li><li><strong>Corazón:</strong> Rosa, Nardo, Jazmín.</li><li><strong>Fondo:</strong> Almizcle, Cedro, Sándalo, Vainilla.</li></ul><p>Perfume 100% original. Envíos a todo Paraguay.</p>",
+   "productOptions": [
+    {
+     "name": "Tamaño",
+     "values": [
+      {
+       "name": "100 ml"
+      }
+     ]
+    },
+    {
+     "name": "Forma de pago",
+     "values": [
+      {
+       "name": "Contado"
+      },
+      {
+       "name": "2 cuotas de 60.500 Gs"
+      }
+     ]
+    }
+   ],
+   "variants": [
+    {
+     "optionValues": [
+      {
+       "optionName": "Tamaño",
+       "name": "100 ml"
+      },
+      {
+       "optionName": "Forma de pago",
+       "name": "Contado"
+      }
+     ],
+     "price": "110000",
+     "sku": "narissa-for-her-100ml-contado",
+     "taxable": true,
+     "inventoryPolicy": "DENY",
+     "inventoryItem": {
+      "tracked": false,
+      "requiresShipping": true
+     }
+    },
+    {
+     "optionValues": [
+      {
+       "optionName": "Tamaño",
+       "name": "100 ml"
+      },
+      {
+       "optionName": "Forma de pago",
+       "name": "2 cuotas de 60.500 Gs"
+      }
+     ],
+     "price": "121000",
+     "sku": "narissa-for-her-100ml-2cuotas",
+     "taxable": true,
+     "inventoryPolicy": "DENY",
+     "inventoryItem": {
+      "tracked": false,
+      "requiresShipping": true
+     }
+    }
+   ]
+  }
+ },
+ {
+  "slug": "club-de-nuit-untold",
+  "input": {
+   "title": "ARMAF CLUB DE NUIT UNTOLD EDP 105 ML",
+   "vendor": "Armaf",
+   "productType": "Árabes Premium",
+   "tags": [
+    "Botella entera",
+    "Familia: Amaderada",
+    "Unisex"
+   ],
+   "status": "ACTIVE",
+   "descriptionHtml": "<p><strong>Precio contado:</strong> 193.800 Gs<br><strong>En 2 cuotas:</strong> 2 pagos de 106.600 Gs (total 213.200 Gs, incluye 10% de interés)</p><p>Club de Nuit Untold de Armaf es un ámbar amaderado envolvente: azafrán y jazmín, madera ambarada y ámbar gris, y un fondo de resina de abeto y cedro. Comparado con Baccarat Rouge 540.</p><p><strong>Notas olfativas</strong></p><ul><li><strong>Salida:</strong> Azafrán, Jazmín.</li><li><strong>Corazón:</strong> Madera ambarada, Ámbar gris.</li><li><strong>Fondo:</strong> Resina de abeto, Cedro.</li></ul><p>Perfume 100% original. Envíos a todo Paraguay.</p>",
+   "productOptions": [
+    {
+     "name": "Tamaño",
+     "values": [
+      {
+       "name": "105 ml"
+      }
+     ]
+    },
+    {
+     "name": "Forma de pago",
+     "values": [
+      {
+       "name": "Contado"
+      },
+      {
+       "name": "2 cuotas de 106.600 Gs"
+      }
+     ]
+    }
+   ],
+   "variants": [
+    {
+     "optionValues": [
+      {
+       "optionName": "Tamaño",
+       "name": "105 ml"
+      },
+      {
+       "optionName": "Forma de pago",
+       "name": "Contado"
+      }
+     ],
+     "price": "193800",
+     "sku": "club-de-nuit-untold-105ml-contado",
+     "taxable": true,
+     "inventoryPolicy": "DENY",
+     "inventoryItem": {
+      "tracked": false,
+      "requiresShipping": true
+     }
+    },
+    {
+     "optionValues": [
+      {
+       "optionName": "Tamaño",
+       "name": "105 ml"
+      },
+      {
+       "optionName": "Forma de pago",
+       "name": "2 cuotas de 106.600 Gs"
+      }
+     ],
+     "price": "213200",
+     "sku": "club-de-nuit-untold-105ml-2cuotas",
+     "taxable": true,
+     "inventoryPolicy": "DENY",
+     "inventoryItem": {
+      "tracked": false,
+      "requiresShipping": true
+     }
+    }
+   ]
+  }
+ },
+ {
+  "slug": "so-candid-pour-homme",
+  "input": {
+   "title": "MAISON ALHAMBRA SO CANDID POUR HOMME EDP 100 ML",
+   "vendor": "Maison Alhambra",
+   "productType": "Árabes Premium",
+   "tags": [
+    "Botella entera",
+    "Familia: Oriental",
+    "Masculino"
+   ],
+   "status": "ACTIVE",
+   "descriptionHtml": "<p><strong>Precio contado:</strong> 122.400 Gs<br><strong>En 2 cuotas:</strong> 2 pagos de 67.300 Gs (total 134.600 Gs, incluye 10% de interés)</p><p>So Candid Pour Homme de Maison Alhambra es un perfume masculino dulce y seductor, inspirado en Scandal Pour Homme de Jean Paul Gaultier. Eau de Parfum 100 ml.</p><p>Perfume 100% original. Envíos a todo Paraguay.</p>",
+   "productOptions": [
+    {
+     "name": "Tamaño",
+     "values": [
+      {
+       "name": "100 ml"
+      }
+     ]
+    },
+    {
+     "name": "Forma de pago",
+     "values": [
+      {
+       "name": "Contado"
+      },
+      {
+       "name": "2 cuotas de 67.300 Gs"
+      }
+     ]
+    }
+   ],
+   "variants": [
+    {
+     "optionValues": [
+      {
+       "optionName": "Tamaño",
+       "name": "100 ml"
+      },
+      {
+       "optionName": "Forma de pago",
+       "name": "Contado"
+      }
+     ],
+     "price": "122400",
+     "sku": "so-candid-pour-homme-100ml-contado",
+     "taxable": true,
+     "inventoryPolicy": "DENY",
+     "inventoryItem": {
+      "tracked": false,
+      "requiresShipping": true
+     }
+    },
+    {
+     "optionValues": [
+      {
+       "optionName": "Tamaño",
+       "name": "100 ml"
+      },
+      {
+       "optionName": "Forma de pago",
+       "name": "2 cuotas de 67.300 Gs"
+      }
+     ],
+     "price": "134600",
+     "sku": "so-candid-pour-homme-100ml-2cuotas",
+     "taxable": true,
+     "inventoryPolicy": "DENY",
+     "inventoryItem": {
+      "tracked": false,
+      "requiresShipping": true
+     }
+    }
+   ]
+  }
+ },
+ {
+  "slug": "odyssey-mandarin-sky",
+  "input": {
+   "title": "ARMAF ODYSSEY MANDARIN SKY EDP 100 ML",
+   "vendor": "Armaf",
+   "productType": "Árabes Premium",
+   "tags": [
+    "Botella entera",
+    "Familia: Oriental",
+    "Masculino"
+   ],
+   "status": "ACTIVE",
+   "descriptionHtml": "<p><strong>Precio contado:</strong> 137.200 Gs<br><strong>En 2 cuotas:</strong> 2 pagos de 75.450 Gs (total 150.900 Gs, incluye 10% de interés)</p><p>Odyssey Mandarin Sky de Armaf es un masculino dulce y cítrico, con mandarina y caramelo, inspirado en Scandal Pour Homme de Jean Paul Gaultier. Edición limitada, Eau de Parfum 100 ml.</p><p>Perfume 100% original. Envíos a todo Paraguay.</p>",
+   "productOptions": [
+    {
+     "name": "Tamaño",
+     "values": [
+      {
+       "name": "100 ml"
+      }
+     ]
+    },
+    {
+     "name": "Forma de pago",
+     "values": [
+      {
+       "name": "Contado"
+      },
+      {
+       "name": "2 cuotas de 75.450 Gs"
+      }
+     ]
+    }
+   ],
+   "variants": [
+    {
+     "optionValues": [
+      {
+       "optionName": "Tamaño",
+       "name": "100 ml"
+      },
+      {
+       "optionName": "Forma de pago",
+       "name": "Contado"
+      }
+     ],
+     "price": "137200",
+     "sku": "odyssey-mandarin-sky-100ml-contado",
+     "taxable": true,
+     "inventoryPolicy": "DENY",
+     "inventoryItem": {
+      "tracked": false,
+      "requiresShipping": true
+     }
+    },
+    {
+     "optionValues": [
+      {
+       "optionName": "Tamaño",
+       "name": "100 ml"
+      },
+      {
+       "optionName": "Forma de pago",
+       "name": "2 cuotas de 75.450 Gs"
+      }
+     ],
+     "price": "150900",
+     "sku": "odyssey-mandarin-sky-100ml-2cuotas",
+     "taxable": true,
+     "inventoryPolicy": "DENY",
+     "inventoryItem": {
+      "tracked": false,
+      "requiresShipping": true
+     }
+    }
+   ]
+  }
+ },
+ {
+  "slug": "vulcan-feu",
+  "input": {
+   "title": "FRENCH AVENUE VULCAN FEU EDP 100 ML",
+   "vendor": "French Avenue",
+   "productType": "Árabes Premium",
+   "tags": [
+    "Botella entera",
+    "Familia: Frutal",
+    "Unisex"
+   ],
+   "status": "ACTIVE",
+   "descriptionHtml": "<p><strong>Precio contado:</strong> 185.600 Gs<br><strong>En 2 cuotas:</strong> 2 pagos de 102.100 Gs (total 204.200 Gs, incluye 10% de interés)</p><p>Vulcan Feu de French Avenue es un perfume frutal y especiado, inspirado en God of Fire de Stéphane Humbert Lucas. Eau de Parfum 100 ml.</p><p>Perfume 100% original. Envíos a todo Paraguay.</p>",
+   "productOptions": [
+    {
+     "name": "Tamaño",
+     "values": [
+      {
+       "name": "100 ml"
+      }
+     ]
+    },
+    {
+     "name": "Forma de pago",
+     "values": [
+      {
+       "name": "Contado"
+      },
+      {
+       "name": "2 cuotas de 102.100 Gs"
+      }
+     ]
+    }
+   ],
+   "variants": [
+    {
+     "optionValues": [
+      {
+       "optionName": "Tamaño",
+       "name": "100 ml"
+      },
+      {
+       "optionName": "Forma de pago",
+       "name": "Contado"
+      }
+     ],
+     "price": "185600",
+     "sku": "vulcan-feu-100ml-contado",
+     "taxable": true,
+     "inventoryPolicy": "DENY",
+     "inventoryItem": {
+      "tracked": false,
+      "requiresShipping": true
+     }
+    },
+    {
+     "optionValues": [
+      {
+       "optionName": "Tamaño",
+       "name": "100 ml"
+      },
+      {
+       "optionName": "Forma de pago",
+       "name": "2 cuotas de 102.100 Gs"
+      }
+     ],
+     "price": "204200",
+     "sku": "vulcan-feu-100ml-2cuotas",
+     "taxable": true,
+     "inventoryPolicy": "DENY",
+     "inventoryItem": {
+      "tracked": false,
+      "requiresShipping": true
+     }
+    }
+   ]
+  }
+ },
+ {
+  "slug": "rayhaan-azul",
+  "input": {
+   "title": "RAYHAAN AZUL EDP 100 ML",
+   "vendor": "Rayhaan",
+   "productType": "Árabes Premium",
+   "tags": [
+    "Botella entera",
+    "Estilo: Fresco",
+    "Familia: Fresca",
+    "Masculino"
+   ],
+   "status": "ACTIVE",
+   "descriptionHtml": "<p><strong>Precio contado:</strong> 180.000 Gs<br><strong>En 2 cuotas:</strong> 2 pagos de 99.000 Gs (total 198.000 Gs, incluye 10% de interés)</p><p>Azul de Rayhaan es un masculino fresco, limpio y elegante, inspirado en Dior Homme Cologne. Eau de Parfum 100 ml.</p><p>Perfume 100% original. Envíos a todo Paraguay.</p>",
+   "productOptions": [
+    {
+     "name": "Tamaño",
+     "values": [
+      {
+       "name": "100 ml"
+      }
+     ]
+    },
+    {
+     "name": "Forma de pago",
+     "values": [
+      {
+       "name": "Contado"
+      },
+      {
+       "name": "2 cuotas de 99.000 Gs"
+      }
+     ]
+    }
+   ],
+   "variants": [
+    {
+     "optionValues": [
+      {
+       "optionName": "Tamaño",
+       "name": "100 ml"
+      },
+      {
+       "optionName": "Forma de pago",
+       "name": "Contado"
+      }
+     ],
+     "price": "180000",
+     "sku": "rayhaan-azul-100ml-contado",
+     "taxable": true,
+     "inventoryPolicy": "DENY",
+     "inventoryItem": {
+      "tracked": false,
+      "requiresShipping": true
+     }
+    },
+    {
+     "optionValues": [
+      {
+       "optionName": "Tamaño",
+       "name": "100 ml"
+      },
+      {
+       "optionName": "Forma de pago",
+       "name": "2 cuotas de 99.000 Gs"
+      }
+     ],
+     "price": "198000",
+     "sku": "rayhaan-azul-100ml-2cuotas",
+     "taxable": true,
+     "inventoryPolicy": "DENY",
+     "inventoryItem": {
+      "tracked": false,
+      "requiresShipping": true
+     }
+    }
+   ]
+  }
+ },
+ {
+  "slug": "club-de-nuit-woman",
+  "input": {
+   "title": "ARMAF CLUB DE NUIT WOMAN EDP 105 ML",
+   "vendor": "Armaf",
+   "productType": "Árabes Premium",
+   "tags": [
+    "Botella entera",
+    "Estilo: Dulce floral",
+    "Familia: Oriental",
+    "Femenino"
+   ],
+   "status": "ACTIVE",
+   "descriptionHtml": "<p><strong>Precio contado:</strong> 215.000 Gs<br><strong>En 2 cuotas:</strong> 2 pagos de 118.250 Gs (total 236.500 Gs, incluye 10% de interés)</p><p>Club de Nuit Woman de Armaf es un oriental floral elegante, con cítricos, rosa, jazmín y pachulí, inspirado en Coco Mademoiselle de Chanel. Eau de Parfum 105 ml.</p><p>Perfume 100% original. Envíos a todo Paraguay.</p>",
+   "productOptions": [
+    {
+     "name": "Tamaño",
+     "values": [
+      {
+       "name": "105 ml"
+      }
+     ]
+    },
+    {
+     "name": "Forma de pago",
+     "values": [
+      {
+       "name": "Contado"
+      },
+      {
+       "name": "2 cuotas de 118.250 Gs"
+      }
+     ]
+    }
+   ],
+   "variants": [
+    {
+     "optionValues": [
+      {
+       "optionName": "Tamaño",
+       "name": "105 ml"
+      },
+      {
+       "optionName": "Forma de pago",
+       "name": "Contado"
+      }
+     ],
+     "price": "215000",
+     "sku": "club-de-nuit-woman-105ml-contado",
+     "taxable": true,
+     "inventoryPolicy": "DENY",
+     "inventoryItem": {
+      "tracked": false,
+      "requiresShipping": true
+     }
+    },
+    {
+     "optionValues": [
+      {
+       "optionName": "Tamaño",
+       "name": "105 ml"
+      },
+      {
+       "optionName": "Forma de pago",
+       "name": "2 cuotas de 118.250 Gs"
+      }
+     ],
+     "price": "236500",
+     "sku": "club-de-nuit-woman-105ml-2cuotas",
+     "taxable": true,
+     "inventoryPolicy": "DENY",
+     "inventoryItem": {
+      "tracked": false,
+      "requiresShipping": true
+     }
+    }
+   ]
+  }
+ },
+ {
+  "slug": "cedrus-blanc",
+  "input": {
+   "title": "RAYHAAN CEDRUS BLANC EDP 100 ML",
+   "vendor": "Rayhaan",
+   "productType": "Árabes Premium",
+   "tags": [
+    "Botella entera",
+    "Familia: Amaderada",
+    "Unisex"
+   ],
+   "status": "ACTIVE",
+   "descriptionHtml": "<p><strong>Precio contado:</strong> 285.000 Gs<br><strong>En 2 cuotas:</strong> 2 pagos de 156.750 Gs (total 313.500 Gs, incluye 10% de interés)</p><p>Cedrus Blanc de Rayhaan es un amaderado blanco, cremoso y elegante, inspirado en Cedar Chic de Carolina Herrera. Eau de Parfum 100 ml.</p><p>Perfume 100% original. Envíos a todo Paraguay.</p>",
+   "productOptions": [
+    {
+     "name": "Tamaño",
+     "values": [
+      {
+       "name": "100 ml"
+      }
+     ]
+    },
+    {
+     "name": "Forma de pago",
+     "values": [
+      {
+       "name": "Contado"
+      },
+      {
+       "name": "2 cuotas de 156.750 Gs"
+      }
+     ]
+    }
+   ],
+   "variants": [
+    {
+     "optionValues": [
+      {
+       "optionName": "Tamaño",
+       "name": "100 ml"
+      },
+      {
+       "optionName": "Forma de pago",
+       "name": "Contado"
+      }
+     ],
+     "price": "285000",
+     "sku": "cedrus-blanc-100ml-contado",
+     "taxable": true,
+     "inventoryPolicy": "DENY",
+     "inventoryItem": {
+      "tracked": false,
+      "requiresShipping": true
+     }
+    },
+    {
+     "optionValues": [
+      {
+       "optionName": "Tamaño",
+       "name": "100 ml"
+      },
+      {
+       "optionName": "Forma de pago",
+       "name": "2 cuotas de 156.750 Gs"
+      }
+     ],
+     "price": "313500",
+     "sku": "cedrus-blanc-100ml-2cuotas",
+     "taxable": true,
+     "inventoryPolicy": "DENY",
+     "inventoryItem": {
+      "tracked": false,
+      "requiresShipping": true
+     }
+    }
+   ]
+  }
+ },
+ {
+  "slug": "combo-afnan-9",
+  "input": {
+   "title": "COMBO 4 PERFUMES AFNAN | 9 AM DIVE | 9 PM REBEL | 9 PM ELIXIR | 9 PM NIGHT OUT",
+   "vendor": "Afnan",
+   "productType": "Árabes Premium",
+   "tags": [
+    "Botella entera",
+    "Masculino"
+   ],
+   "status": "ACTIVE",
+   "descriptionHtml": "<p><strong>Precio contado:</strong> 872.300 Gs<br><strong>En 2 cuotas:</strong> 2 pagos de 479.750 Gs (total 959.500 Gs, incluye 10% de interés)</p><p>Combo de 4 perfumes Afnan de la línea 9, uno de cada uno, en tamaño 100 ml:</p><ul><li><strong>9 AM Dive</strong> · Eau de Parfum 100 ml</li><li><strong>9 PM Rebel</strong> · Eau de Parfum 100 ml</li><li><strong>9 PM Elixir</strong> · Parfum Intense 100 ml</li><li><strong>9 PM Night Out</strong> · Extrait de Parfum 100 ml</li></ul><p>Perfumes 100% originales. Envíos a todo Paraguay.</p>",
+   "productOptions": [
+    {
+     "name": "Forma de pago",
+     "values": [
+      {
+       "name": "Contado"
+      },
+      {
+       "name": "2 cuotas de 479.750 Gs"
+      }
+     ]
+    }
+   ],
+   "variants": [
+    {
+     "optionValues": [
+      {
+       "optionName": "Forma de pago",
+       "name": "Contado"
+      }
+     ],
+     "price": "872300",
+     "sku": "combo-afnan-9-contado",
+     "taxable": true,
+     "inventoryPolicy": "DENY",
+     "inventoryItem": {
+      "tracked": false,
+      "requiresShipping": true
+     }
+    },
+    {
+     "optionValues": [
+      {
+       "optionName": "Forma de pago",
+       "name": "2 cuotas de 479.750 Gs"
+      }
+     ],
+     "price": "959500",
+     "sku": "combo-afnan-9-2cuotas",
+     "taxable": true,
+     "inventoryPolicy": "DENY",
+     "inventoryItem": {
+      "tracked": false,
+      "requiresShipping": true
+     }
+    }
+   ]
+  }
+ }
+]

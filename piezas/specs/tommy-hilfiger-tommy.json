@@ -1,0 +1,43 @@
+{
+  "titulo": "Tommy",
+  "marca": "Tommy Hilfiger",
+  "detalle": "Tester EDT 100 ml",
+  "imagen": "../fotos/tommy-hilfiger-tommy.jpg",
+  "recorte": [
+    250,
+    0,
+    745,
+    2016
+  ],
+  "precio": 106450,
+  "notas": [
+    [
+      "Salida",
+      [
+        "Menta",
+        "Bergamota",
+        "Pomelo",
+        "Lavanda"
+      ]
+    ],
+    [
+      "Corazón",
+      [
+        "Manzana verde",
+        "Arándano rojo",
+        "Rosa"
+      ]
+    ],
+    [
+      "Fondo",
+      [
+        "Flor de algodón",
+        "Cactus",
+        "Ámbar"
+      ]
+    ]
+  ],
+  "tipo": "Eau de Toilette 100 ml",
+  "para": "Para él",
+  "tester": true
+}

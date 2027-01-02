@@ -1,0 +1,15 @@
+{
+  "marca": "Alluvi Labs",
+  "titulo": "Glow",
+  "subtitulo": "Sérum facial · 30 ml",
+  "frase": "Péptido de cobre + colágeno",
+  "imagen": "../fotos/alluvi-glow-copper-peptide-face-serum.png",
+  "beneficios": [
+    ["brillo", "Piel más **luminosa** y descansada"],
+    ["ondas", "Suaviza las **líneas finas**"],
+    ["gota", "Textura **liviana** que se absorbe rápido"],
+    ["masaje", "Aplicar **2 a 3 gotas** mañana y noche"]
+  ],
+  "precio": 190500,
+  "cta": "¡Pedí el tuyo!"
+}

@@ -1,0 +1,32 @@
+{
+  "titulo": "Paradoxe Virtual Flower",
+  "marca": "Prada",
+  "detalle": "EDP · Floral almizclado",
+  "imagen": "../fotos/paradoxe-virtual-flower.jpg",
+  "precio": 684800,
+  "notas": [
+    [
+      "Salida",
+      [
+        "Bergamota verde",
+        "italiana"
+      ]
+    ],
+    [
+      "Corazón",
+      [
+        "Jazmín",
+        "Neroli"
+      ]
+    ],
+    [
+      "Fondo",
+      [
+        "Almizcle",
+        "Ambreta"
+      ]
+    ]
+  ],
+  "tipo": "Eau de Parfum",
+  "para": "Para ella"
+}

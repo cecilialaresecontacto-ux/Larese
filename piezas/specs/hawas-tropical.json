@@ -1,0 +1,13 @@
+{
+  "titulo": "Hawas Tropical",
+  "marca": "Rasasi",
+  "tipo": "Eau de Parfum 100 ml",
+  "para": "Para él",
+  "imagen": "../fotos/hawas-tropical.jpg",
+  "precio": 190000,
+  "notas": [
+    ["Salida", ["Agua de coco", "Hoja de higo", "Jengibre"]],
+    ["Corazón", ["Higo", "Coco", "Menta"]],
+    ["Fondo", ["Sándalo", "Haba tonka", "Almizcle"]]
+  ]
+}

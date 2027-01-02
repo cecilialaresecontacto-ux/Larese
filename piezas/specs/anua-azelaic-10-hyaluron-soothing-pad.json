@@ -1,0 +1,15 @@
+{
+  "marca": "Anua",
+  "titulo": "Soothing Pad",
+  "subtitulo": "Discos calmantes · 90 pads",
+  "frase": "Ácido azelaico 10% + hialurónico",
+  "imagen": "../fotos/anua-azelaic-10-hyaluron-soothing-pad.png",
+  "beneficios": [
+    ["gota", "**Calma** las rojeces y la irritación"],
+    ["brillo", "Ayuda a **emparejar** el tono"],
+    ["ondas", "Cuida los **poros** e hidrata"],
+    ["masaje", "Skincare **coreano** para pieles sensibles"]
+  ],
+  "precio": 114300,
+  "cta": "¡Pedí el tuyo!"
+}

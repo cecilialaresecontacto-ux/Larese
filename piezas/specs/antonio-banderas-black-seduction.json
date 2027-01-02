@@ -1,0 +1,15 @@
+{
+  "titulo": "Black Seduction",
+  "marca": "Antonio Banderas",
+  "tipo": "Eau de Toilette 100 ml",
+  "para": "Para él",
+  "imagen": "../fotos/antonio-banderas-black-seduction.png",
+  "precio": 120000,
+  "notas": [
+    ["Salida", ["Bergamota", "Grosella negra"]],
+    ["Corazón", ["Cilantro", "Cardamomo", "Nuez moscada"]],
+    ["Fondo", ["Cedro", "Haba tonka", "Ámbar", "Almizcle"]]
+  ],
+  "color": "#5A1020",
+  "shopify_id": 15775740920021
+}

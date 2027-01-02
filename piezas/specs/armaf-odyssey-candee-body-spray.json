@@ -1,0 +1,15 @@
+{
+  "titulo": "Odyssey Candee",
+  "marca": "Armaf",
+  "tipo": "Perfume Body Spray 200 ml",
+  "para": "Para ella",
+  "linea": "Body Spray · Para ella",
+  "imagen": "../fotos/armaf-odyssey-candee-body-spray.jpg",
+  "precio": 53800,
+  "notas": [
+    ["Salida", ["Frutilla", "Frambuesa", "Durazno"]],
+    ["Corazón", ["Caramelo", "Jazmín", "Maracuyá"]],
+    ["Fondo", ["Pachulí", "Almizcle", "Ámbar"]]
+  ],
+  "color": "#E0675A"
+}

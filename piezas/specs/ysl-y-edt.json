@@ -1,0 +1,13 @@
+{
+  "titulo": "Y",
+  "marca": "Yves Saint Laurent",
+  "tipo": "Eau de Toilette 100 ml",
+  "para": "Para él",
+  "imagen": "../fotos/ysl-y-edt.jpg",
+  "precio": 678000,
+  "notas": [
+    ["Salida", ["Bergamota", "Aldehídos", "Jengibre"]],
+    ["Corazón", ["Lavanda", "Geranio", "Salvia"]],
+    ["Fondo", ["Cedro", "Olíbano", "Ámbar gris"]]
+  ]
+}

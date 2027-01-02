@@ -1,0 +1,15 @@
+{
+  "titulo": "Candy Musk",
+  "marca": "Al Wataniah",
+  "tipo": "Perfume Body Mist 250 ml",
+  "para": "Unisex",
+  "linea": "Body Mist · Musk Collection",
+  "imagen": "../fotos/al-wataniah-candy-musk-body-mist.png",
+  "precio": 78000,
+  "notas": [
+    ["Salida", ["Bergamota", "Jazmín", "Rosa"]],
+    ["Corazón", ["Iris", "Sándalo", "Ámbar gris"]],
+    ["Fondo", ["Almizcle", "Vainilla", "Caramelo"]]
+  ],
+  "color": "#7D6AA8"
+}

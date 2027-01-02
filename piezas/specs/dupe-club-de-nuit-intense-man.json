@@ -1,0 +1,7 @@
+{
+  "linea": "Si te gusta el importado, probá su dupe",
+  "importado": {"nombre": "Aventus", "marca": "Creed", "imagen": "../fotos/creed-aventus.png"},
+  "dupe": {"nombre": "Club de Nuit Intense Man", "marca": "Armaf", "imagen": "../fotos/club-de-nuit-intense-man.jpg"},
+  "precio": 290000,
+  "cta": "¡Pedí el tuyo!"
+}

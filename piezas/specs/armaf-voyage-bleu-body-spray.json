@@ -1,0 +1,15 @@
+{
+  "titulo": "Voyage Bleu",
+  "marca": "Armaf",
+  "tipo": "Perfume Body Spray 200 ml",
+  "para": "Para él",
+  "linea": "Body Spray · Para él",
+  "imagen": "../fotos/armaf-voyage-bleu-body-spray.jpg",
+  "precio": 46700,
+  "notas": [
+    ["Salida", ["Bergamota", "Pomelo", "Pimienta rosa"]],
+    ["Corazón", ["Menta", "Nuez moscada", "Jengibre"]],
+    ["Fondo", ["Cedro", "Pachulí", "Vetiver"]]
+  ],
+  "color": "#1E3A6E"
+}

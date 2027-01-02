@@ -1,0 +1,14 @@
+{
+  "titulo": "Milky Way",
+  "marca": "Maison Asrar",
+  "tipo": "Eau de Parfum 100 ml",
+  "para": "Unisex",
+  "imagen": "../fotos/maison-asrar-milky-way.png",
+  "precio": 289800,
+  "notas": [
+    ["Salida", ["Caramelo", "Ciruela", "Leche"]],
+    ["Corazón", ["Madera de cashmere", "Jazmín", "Ylang-ylang", "Iris"]],
+    ["Fondo", ["Vainilla", "Haba tonka", "Sándalo"]]
+  ],
+  "color": "#5A1020"
+}

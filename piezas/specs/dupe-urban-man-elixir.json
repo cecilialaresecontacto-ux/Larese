@@ -1,0 +1,7 @@
+{
+  "linea": "Si te gusta el importado, probá su dupe",
+  "importado": {"nombre": "Sauvage", "marca": "Dior", "imagen": "../fotos/dior-sauvage.jpg"},
+  "dupe": {"nombre": "Club de Nuit Urban Man Elixir", "marca": "Armaf", "imagen": "../fotos/urban-man-elixir-frasco.png"},
+  "precio": 182400,
+  "cta": "¡Pedí el tuyo!"
+}

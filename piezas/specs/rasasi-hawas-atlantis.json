@@ -1,0 +1,13 @@
+{
+  "titulo": "Hawas Atlantis",
+  "marca": "Rasasi",
+  "tipo": "Eau de Parfum 100 ml",
+  "para": "Para él",
+  "imagen": "../fotos/rasasi-hawas-atlantis.jpg",
+  "precio": 257000,
+  "notas": [
+    ["Salida", ["Bergamota", "Gálbano", "Jengibre"]],
+    ["Corazón", ["Notas minerales", "Notas saladas"]],
+    ["Fondo", ["Sándalo", "Cedro"]]
+  ]
+}
