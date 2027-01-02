@@ -1,0 +1,42 @@
+{
+ "formato": "historia",
+ "etiqueta": "Perfume · Para ella",
+ "titulo": "Garden of Eden",
+ "subtitulo": "Al Wataniah · Sabah Al Ward · EDP 100 ml",
+ "precio": 165000,
+ "imagen": "producto.png",
+ "cta": "¡Pedí el tuyo!",
+ "acordes": [
+  [
+   "floral",
+   "#FF8FB0",
+   100
+  ],
+  [
+   "acuático",
+   "#4FB3E8",
+   78
+  ],
+  [
+   "atalcado",
+   "#E4D6E8",
+   66
+  ],
+  [
+   "vainilla",
+   "#FFFEC0",
+   58
+  ],
+  [
+   "frutal",
+   "#FC4B2A",
+   50
+  ],
+  [
+   "amaderado",
+   "#774414",
+   42
+  ]
+ ],
+ "acordes_abajo": true
+}
