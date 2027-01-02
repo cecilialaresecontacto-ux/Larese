@@ -1,0 +1,55 @@
+{
+ "formato": "historia",
+ "slides": [
+  {
+   "linea": "Dolce & Gabbana · Para ella",
+   "titulo": [
+    "L'Impératrice"
+   ],
+   "bajada": "Eau de Toilette · 100 ml",
+   "productos": [
+    {
+     "foto": "producto.png",
+     "nombre": "L'Impératrice",
+     "precio": 320000,
+     "escala": 1.18
+    }
+   ],
+   "pildoras": [],
+   "cta": "Pedí el tuyo por WhatsApp",
+   "tam_titulo": 0.85,
+   "acordes": [
+    [
+     "frutal",
+     "#FC4B2A",
+     100
+    ],
+    [
+     "floral",
+     "#FF8FB0",
+     82
+    ],
+    [
+     "verde",
+     "#0E8C1D",
+     66
+    ],
+    [
+     "fresco",
+     "#9BE5AA",
+     58
+    ],
+    [
+     "amaderado",
+     "#774414",
+     48
+    ],
+    [
+     "almizclado",
+     "#E6E1F0",
+     40
+    ]
+   ]
+  }
+ ]
+}
