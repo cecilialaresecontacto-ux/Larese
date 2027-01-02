@@ -1,0 +1,42 @@
+{
+ "formato": "post",
+ "etiqueta": "Perfume · Para ella",
+ "titulo": "Purple Melancholia",
+ "subtitulo": "Valentino · Donna Born in Roma · EDP 50 ml",
+ "precio": 883400,
+ "imagen": "producto.png",
+ "cta": "¡Pedí el tuyo!",
+ "acordes": [
+  [
+   "floral",
+   "#FF8FB0",
+   100
+  ],
+  [
+   "frutal",
+   "#FC4B2A",
+   82
+  ],
+  [
+   "vainilla",
+   "#FFFEC0",
+   70
+  ],
+  [
+   "amaderado",
+   "#774414",
+   58
+  ],
+  [
+   "dulce",
+   "#EE3F8B",
+   50
+  ],
+  [
+   "almizclado",
+   "#E6E1F0",
+   42
+  ]
+ ],
+ "acordes_abajo": true
+}
