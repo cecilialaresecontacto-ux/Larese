@@ -1,0 +1,56 @@
+{
+ "formato": "post",
+ "slides": [
+  {
+   "linea": "Valentino · Para él",
+   "titulo": [
+    "Coral Fantasy"
+   ],
+   "bajada": "Uomo Born in Roma · EDT 100 ml",
+   "productos": [
+    {
+     "foto": "producto.png",
+     "nombre": "Coral Fantasy",
+     "precio": 713000,
+     "escala": 1.18
+    }
+   ],
+   "pildoras": [],
+   "cta": "Pedí el tuyo por WhatsApp",
+   "tam_titulo": 0.85,
+   "acordes": [
+    [
+     "ámbar",
+     "#BC4D10",
+     100
+    ],
+    [
+     "frutal",
+     "#FC4B2A",
+     84
+    ],
+    [
+     "aromático",
+     "#37A089",
+     70
+    ],
+    [
+     "tabaco",
+     "#A0793F",
+     60
+    ],
+    [
+     "atalcado",
+     "#E4D6E8",
+     48
+    ],
+    [
+     "amaderado",
+     "#774414",
+     42
+    ]
+   ],
+   "acordes_abajo": true
+  }
+ ]
+}
